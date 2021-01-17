@@ -1,6 +1,8 @@
-## SW Desing
-* Desing Diagrams: https://diagrams.mingrammer.com/
+## SW Design
+* Design Diagrams: https://diagrams.mingrammer.com/
 * UML Diagrams: https://plantuml.com/
+* API Best Practices: https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
+* Kubernetes API Conventions: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
 
 ## Message Queues:
 * Theory: https://sudhir.io/the-big-little-guide-to-message-queues/?utm_source=programmingdigest&utm_medium=email&utm_campaign=401
