@@ -15,3 +15,6 @@
 
 ## Guitar
 * Beginner Chords: https://www.guitartricks.com/redesign/graphics/beginner_chord_chart_guitartricks.pdf
+* Easy Riffs:
+  * https://www.andyguitar.co.uk/online-lessons/lessons/i-love-rock-and-roll-joan-jett-and-the-blackhearts
+  * https://www.andyguitar.co.uk/online-lessons/tags/improver-level-3/lessons/georgia-satellites-keep-your-hands-to-yourself
