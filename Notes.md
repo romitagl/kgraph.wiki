@@ -4,6 +4,9 @@
 * API Best Practices: https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
 * Kubernetes API Conventions: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
 
+## Linux
+* Bash: https://github.com/denysdovhan/bash-handbook
+
 ## Message Queues:
 * Theory: https://sudhir.io/the-big-little-guide-to-message-queues/?utm_source=programmingdigest&utm_medium=email&utm_campaign=401
 
