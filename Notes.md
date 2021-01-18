@@ -4,6 +4,9 @@
 * API Best Practices: https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
 * Kubernetes API Conventions: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
 
+## Git & Markdown
+* Mastering Markdown: https://guides.github.com/features/mastering-markdown/
+
 ## Linux
 * Bash: https://github.com/denysdovhan/bash-handbook
 
