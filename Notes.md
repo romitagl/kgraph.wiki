@@ -10,6 +10,9 @@
 ## Linux
 * Bash: https://github.com/denysdovhan/bash-handbook
 
+## Containers
+* Install runtime (for Kubernetes): https://kubernetes.io/docs/setup/production-environment/container-runtimes/
+
 ## Message Queues:
 * Theory: https://sudhir.io/the-big-little-guide-to-message-queues/?utm_source=programmingdigest&utm_medium=email&utm_campaign=401
 
