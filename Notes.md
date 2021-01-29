@@ -28,3 +28,5 @@
 * Easy Riffs:
   * https://www.andyguitar.co.uk/online-lessons/lessons/i-love-rock-and-roll-joan-jett-and-the-blackhearts
   * https://www.andyguitar.co.uk/online-lessons/tags/improver-level-3/lessons/georgia-satellites-keep-your-hands-to-yourself
+  * https://www.andyguitar.co.uk/online-lessons/lessons/the-faces-ohh-la-la
+  * https://www.andyguitar.co.uk/online-lessons/lessons/lesson-2-knockin-on-heavens-door
