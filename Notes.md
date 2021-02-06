@@ -31,3 +31,4 @@
   * https://www.andyguitar.co.uk/online-lessons/lessons/the-faces-ohh-la-la
   * https://www.andyguitar.co.uk/online-lessons/lessons/lesson-2-knockin-on-heavens-door
   * https://www.andyguitar.co.uk/online-lessons/tags/songs-for-level-5/lessons/lesson-3-sweet-home-alabama-by-lynyrd-skynyrd
+  * https://www.andyguitar.co.uk/online-lessons/tags/songs-for-level-4/lessons/rem-everybody-hurts
