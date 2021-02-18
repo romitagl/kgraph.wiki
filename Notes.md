@@ -9,6 +9,7 @@
 
 ## Linux
 * Bash: https://github.com/denysdovhan/bash-handbook
+* Commands: http://www.pixelbeat.org/cmdline.html
 
 ## Containers
 * Install runtime (for Kubernetes): https://kubernetes.io/docs/setup/production-environment/container-runtimes/
