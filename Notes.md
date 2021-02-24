@@ -24,6 +24,9 @@
 ## TLS - Certificate Authority
 * Let’s Encrypt: https://letsencrypt.org/
 
+## Tools
+* Download YouTube Video: https://github.com/ytdl-org/youtube-dl
+
 ## Guitar
 * Beginner Chords: https://www.guitartricks.com/redesign/graphics/beginner_chord_chart_guitartricks.pdf
 * Easy Riffs:
