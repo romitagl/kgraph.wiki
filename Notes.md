@@ -30,11 +30,11 @@
 
 ## Guitar
 * Beginner Chords: https://www.guitartricks.com/redesign/graphics/beginner_chord_chart_guitartricks.pdf
-* Easy Riffs:
-  * https://www.andyguitar.co.uk/online-lessons/lessons/i-love-rock-and-roll-joan-jett-and-the-blackhearts
-  * https://www.andyguitar.co.uk/online-lessons/tags/improver-level-3/lessons/georgia-satellites-keep-your-hands-to-yourself
-  * https://www.andyguitar.co.uk/online-lessons/lessons/the-faces-ohh-la-la
-  * https://www.andyguitar.co.uk/online-lessons/lessons/lesson-2-knockin-on-heavens-door
-  * https://www.andyguitar.co.uk/online-lessons/tags/songs-for-level-5/lessons/lesson-3-sweet-home-alabama-by-lynyrd-skynyrd, https://www.youtube.com/watch?v=FOh9-f_o_MM&feature=youtu.be, https://www.youtube.com/watch?v=SgpFiptUYpc
-  * https://www.andyguitar.co.uk/online-lessons/tags/songs-for-level-4/lessons/rem-everybody-hurts
-  * https://www.youtube.com/watch?v=ICDsihiVIPA, https://www.youtube.com/watch?v=9iHalHt2JDg
+* Riffs:
+  * I Love Rock And Roll - Joan Jett and the Blackhearts: https://www.andyguitar.co.uk/online-lessons/lessons/i-love-rock-and-roll-joan-jett-and-the-blackhearts
+  * Georgia Satellites - Keep Your Hands To Yourself: https://www.andyguitar.co.uk/online-lessons/tags/improver-level-3/lessons/georgia-satellites-keep-your-hands-to-yourself
+  * The Faces - Ooh La La: https://www.andyguitar.co.uk/online-lessons/lessons/the-faces-ohh-la-la
+  * Bob Dylan - Knockin' on Heavens Door: https://www.andyguitar.co.uk/online-lessons/lessons/lesson-2-knockin-on-heavens-door
+  * Sweet Home Alabama - Lynyrd Skynyrd: https://www.andyguitar.co.uk/online-lessons/tags/songs-for-level-5/lessons/lesson-3-sweet-home-alabama-by-lynyrd-skynyrd, https://www.youtube.com/watch?v=FOh9-f_o_MM&feature=youtu.be, https://www.youtube.com/watch?v=SgpFiptUYpc
+  * R.E.M. - Everybody Hurts: https://www.andyguitar.co.uk/online-lessons/tags/songs-for-level-4/lessons/rem-everybody-hurts
+  * El Perdedor - Enrique Iglesias: https://www.youtube.com/watch?v=ICDsihiVIPA, https://www.youtube.com/watch?v=9iHalHt2JDg
