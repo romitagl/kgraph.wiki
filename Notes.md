@@ -37,3 +37,4 @@
   * https://www.andyguitar.co.uk/online-lessons/lessons/lesson-2-knockin-on-heavens-door
   * https://www.andyguitar.co.uk/online-lessons/tags/songs-for-level-5/lessons/lesson-3-sweet-home-alabama-by-lynyrd-skynyrd, https://www.youtube.com/watch?v=FOh9-f_o_MM&feature=youtu.be, https://www.youtube.com/watch?v=SgpFiptUYpc
   * https://www.andyguitar.co.uk/online-lessons/tags/songs-for-level-4/lessons/rem-everybody-hurts
+  * https://www.youtube.com/watch?v=ICDsihiVIPA, https://www.youtube.com/watch?v=9iHalHt2JDg
