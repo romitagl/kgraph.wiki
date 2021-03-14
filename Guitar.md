@@ -14,3 +14,4 @@
 ## Rock
 * 10 Rock Songs Every Beginner Guitar Player Should Know: https://www.youtube.com/watch?v=M5t6E3T6sKk
 * Highway To Hell: https://www.andyguitar.co.uk/online-lessons/tags/top-song-tutorials/lessons/lesson-9-highway-to-hell
+* BLINK 182 - ALL THE SMALL THINGS: https://youtu.be/HzVcm8hCDqI
