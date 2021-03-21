@@ -19,3 +19,7 @@
 ## Licks
 * Course: https://www.martymusic.com/products/essential-licks/categories/270578
 * Making Licks Your Own: https://www.youtube.com/watch?v=E3MIPGLtg4c&list=PLP3kvqg_Ut86XgZ4tCOskjU9Ov4mB33DH&index=223
+
+## Scales
+* E Minor Pentatonic Scale: https://youtu.be/eEJpypexUDg
+* C Major Scale: https://youtu.be/i4zGDoRvn5o
