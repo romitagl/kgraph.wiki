@@ -26,5 +26,9 @@
 ## TLS - Certificate Authority
 * Let’s Encrypt: https://letsencrypt.org/
 
+## Code Examples
+* Prometheus: https://github.com/in4it/prometheus-course
+* Kubernetes setup: https://github.com/wardviaene/on-prem-or-cloud-agnostic-kubernetes
+
 ## Tools
 * Download YouTube Video: https://github.com/ytdl-org/youtube-dl
