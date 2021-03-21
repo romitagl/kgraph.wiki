@@ -17,4 +17,5 @@
 * BLINK 182 - ALL THE SMALL THINGS: https://youtu.be/HzVcm8hCDqI
 
 ## Licks
+* Course: https://www.martymusic.com/products/essential-licks/categories/270578
 * Making Licks Your Own: https://www.youtube.com/watch?v=E3MIPGLtg4c&list=PLP3kvqg_Ut86XgZ4tCOskjU9Ov4mB33DH&index=223
