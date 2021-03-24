@@ -14,6 +14,9 @@
 ## Containers
 * Install runtime (for Kubernetes): https://kubernetes.io/docs/setup/production-environment/container-runtimes/
 
+## Kubernetes
+* https://github.com/kodekloudhub/certified-kubernetes-administrator-course
+
 ## Message Queues:
 * Theory: https://sudhir.io/the-big-little-guide-to-message-queues/?utm_source=programmingdigest&utm_medium=email&utm_campaign=401
 * Real-time streaming Kafka replacement: https://github.com/vectorizedio/redpanda
