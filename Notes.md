@@ -10,6 +10,7 @@
 
 ## DevOps
 * Course: https://kodekloud.com/p/kodekloud-engineer
+* Free Course: https://www.udemy.com/course/learn-devops/learn/lecture/10642018
 * Prometheus: https://github.com/in4it/prometheus-course
 
 ### Kubernetes
