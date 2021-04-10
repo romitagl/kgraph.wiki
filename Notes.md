@@ -12,6 +12,7 @@
 * Course: https://kodekloud.com/p/kodekloud-engineer
 * Free Course: https://www.udemy.com/course/learn-devops/learn/lecture/10642018
 * Prometheus: https://github.com/in4it/prometheus-course
+* Docker: https://docs.microsoft.com/en-us/visualstudio/docker/tutorials/image-building-best-practices
 
 ### Kubernetes
 * Course: https://github.com/kodekloudhub/certified-kubernetes-administrator-course
