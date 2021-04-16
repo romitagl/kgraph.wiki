@@ -43,4 +43,5 @@
 * https://www.practical-go-lessons.com/
 
 ## Tools
+* Frontend development toolkit: https://www.fetoolkit.io/
 * Download YouTube Video: https://github.com/ytdl-org/youtube-dl
