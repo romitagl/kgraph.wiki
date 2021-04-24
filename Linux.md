@@ -9,6 +9,7 @@
 - process information from PID: `ps -p $PID -o pid,vsz=MEMORY -o user,group=GROUP -o comm,args=ARGS`
 - sort Linux ‘ps’ output by memory (RAM), from high to low: `ps aux --sort -rss`
 - search in the process command + args: `pgrep -f "string"`
+- debugging: `pstack <pid>`
 
 ### SSH
 
