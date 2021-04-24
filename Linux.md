@@ -70,6 +70,7 @@ done <file.txt
 ## Curl
 
 - data from file: `curl -X POST localhost:8080/admin/schema -d '@schema.graphql'`
+- authentication: `curl -u user:pass -O ftp://remote_url/file-to-download.zip`
 
 ### GraphQL
 
@@ -78,6 +79,15 @@ done <file.txt
 ### Prometheus
 
 - query for errors: `curl -g 'localhost:9090/api/v1/query?' --data-urlencode 'query=metric{result="error"}' | jq`
+
+### Elasticsearch
+
+- `curl http://127.0.0.1:9200/_cat/indices`
+- `curl http://localhost:9200/_aliases`
+- `curl -XGET http://localhost:9200/index/_search?pretty=true&q=*:*`
+- `curl -XGET "localhost:9200/index?pretty=true"`
+- `curl -XGET 'http://localhost:9200/_cluster/health?level=indices'`
+
 
 
 ## Vi
