@@ -8,6 +8,7 @@
 - kill all processes for user: `pkill -u <username>`
 - process information from PID: `ps -p $PID -o pid,vsz=MEMORY -o user,group=GROUP -o comm,args=ARGS`
 - sort Linux ‘ps’ output by memory (RAM), from high to low: `ps aux --sort -rss`
+- search in the process command + args: `pgrep -f "string"`
 
 ### SSH
 
@@ -40,15 +41,66 @@
 - split file in 4G chunks `split -b 4096m CentOS7.tgz CentOS7.tgz-split-`
 - combine splitted file - double question marks(??) match any two-character extension in the file name:	`cat CentOS7.tgz-split-?? > CentOS7.tgz`
 - remove CTRL+M: `sed -e "s/\r//g" file > newfile`
+- apply command to all files `.h` in the folder: `for file in *.h; do <command> $file; done`
 
 ### Date
 
 - yesterday date: yesterday=$(date -v-1d +"%Y-%m-%d")
 
+## Scripts
+
+- make the parent process wait for its child:
+
+```bash
+sleep 30 &
+wait $!
+```
+
+- iterate all lines of a file:
+
+```bash
+while read p; do
+  echo $p
+done <file.txt
+```
+
+- for loop: `for i in {1..3}; do echo 'hello'; done`
 
 
+## Curl
+
+- data from file: `curl -X POST localhost:8080/admin/schema -d '@schema.graphql'`
+
+### GraphQL
+
+- query: `curl --request POST -v -d '{"query": "query {profile {id name} }"}' http://localhost:8080/v1/graphql`
+
+### Prometheus
+
+- query for errors: `curl -g 'localhost:9090/api/v1/query?' --data-urlencode 'query=metric{result="error"}' | jq`
 
 
+## Vi
+
+- delete all lines `:1,$d`
+- display line numbers: `set number`
+- enable syntax highlighting: `syntax on`
+- highlight the current line: `set cursorline`
+- yaml settings	in ~./vimrc - append the following lines:
+
+```text
+set nu
+set ic
+set expandtab
+set shiftwidth=2
+set tabstop=2
+```
 
 
+## Kubernetes
+
+### Pods
+
+- create pod spec: `kubectl run podname --image=busybox -o yaml --dry-run=client --command sleep 4800\; > pod.yaml`
+- check the resources section within the pod’s spec.containers: `kubectl explain pod.spec.containers.resources`
 
