@@ -96,6 +96,22 @@ set shiftwidth=2
 set tabstop=2
 ```
 
+## Networking
+
+### Tcpdump
+
+- `sudo tcpdump -i eth0 'tcp port 8080' -nnvXSs 0`
+- `sudo tcpdump -i lo -s 65535 -A port 8080 -w /tmp/trace.cap`
+- `tcpdump -i eth0 dst platform.clickatell.com`
+
+## Docker
+
+- run as non root user: `sudo groupadd docker; sudo usermod -aG docker $USER`
+- remove unused data: `docker system prune -a`
+- remove all unused local volumes: `docker volume prune -f`
+- remove dangling images: `docker rmi $(docker images --filter "dangling=true" -q --no-trunc)`
+- run as daemon and restart automatically: `docker run -d --restart=always -v $PWD/telegraf.conf:/etc/telegraf/telegraf.conf:ro telegraf`
+
 
 ## Kubernetes
 
