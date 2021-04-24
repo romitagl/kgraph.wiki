@@ -6,7 +6,7 @@
 
 - kill all python processes: `pkill -f "python"` or `for pid in $(ps -C python -o pid=); do kill -9 $pid ; done`
 - kill all processes for user: `pkill -u <username>`
-- progess information from PID: `ps -p $PID -o pid,vsz=MEMORY -o user,group=GROUP -o comm,args=ARGS`
+- process information from PID: `ps -p $PID -o pid,vsz=MEMORY -o user,group=GROUP -o comm,args=ARGS`
 - sort Linux ‘ps’ output by memory (RAM), from high to low: `ps aux --sort -rss`
 
 ### SSH
