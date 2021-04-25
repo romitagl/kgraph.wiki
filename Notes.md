@@ -33,6 +33,7 @@
 
 ### Git & Markdown
 * Mastering Markdown: https://guides.github.com/features/mastering-markdown/
+* Git from the bottom up: https://jwiegley.github.io/git-from-the-bottom-up/
 
 ### Libraries
 * JS Graph Rendering: https://elise-deux.medium.com/the-list-of-graph-visualization-libraries-7a7b89aab6a6#:~:text=Arbor.JS%3A%20a%20JavaScript%20graph%20visualization%20library%20released%20under,or%20positioned%20HTML%20elements.%20Last%20updated%20in%202012.
