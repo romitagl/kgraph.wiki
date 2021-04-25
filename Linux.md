@@ -76,10 +76,12 @@ done <file.txt
 ### GraphQL
 
 - query: `curl --request POST -v -d '{"query": "query {profile {id name} }"}' http://localhost:8080/v1/graphql`
+- mutation with variables: `curl -H "X-Hasura-Admin-Secret:hasura-admin-secret" --data '{ "query" : "mutation Login($username: String!) { Login(loginParams: {password: $username, username: $username}) { token } }", "variables": { "username" : "test1" }}' http://127.0.0.1:8080/v1/graphql`
 
 ### Prometheus
 
 - query for errors: `curl -g 'localhost:9090/api/v1/query?' --data-urlencode 'query=metric{result="error"}' | jq`
+- pushgateway: `echo "metric 1.0" | curl --data-binary @- http://localhost:9091/metrics/job/job_name`
 
 ### Elasticsearch
 
@@ -89,7 +91,9 @@ done <file.txt
 - `curl -XGET "localhost:9200/index?pretty=true"`
 - `curl -XGET 'http://localhost:9200/_cluster/health?level=indices'`
 
+### Telegraf
 
+- `curl -u user:password -G 'https://host:port/query?db=telegraf&pretty=true' --data-urlencode 'q=show measurements'`
 
 ## Vi
 
