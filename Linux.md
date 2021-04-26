@@ -133,5 +133,10 @@ set tabstop=2
 ### Pods
 
 - create pod spec: `kubectl run podname --image=busybox -o yaml --dry-run=client --command sleep 4800\; > pod.yaml`
+- get pods with "Running" status: `kubectl get pods --field-selector=status.phase=Running`
+- get pods with status "!Running": `kubectl get pods --field-selector=status.phase!=Runnig`
+- *DEBUGGING* - get pods with status "!Succeeded": `kubectl get pods --field-selector=status.phase!=Succeeded`
+
+
 - check the resources section within the pod’s spec.containers: `kubectl explain pod.spec.containers.resources`
 
