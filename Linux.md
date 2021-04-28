@@ -13,6 +13,7 @@
 - convert all uppercase filenames to lowercase: `rename 'y/A-Z/a-z/' *`
 - rename using find: `find / -type f -name 'howtouselinux*' -exec mv {} {}_renamed \;`
 - rename all *.bak file as *.txt: `rename .bak .txt *.bak`
+- list services: `systemctl list-units --type=service`
 
 
 ### SSH
