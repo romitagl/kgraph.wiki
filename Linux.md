@@ -145,6 +145,13 @@ set tabstop=2
 - get pods with status "!Running": `kubectl get pods --field-selector=status.phase!=Runnig`
 - *DEBUGGING* - get pods with status "!Succeeded": `kubectl get pods --field-selector=status.phase!=Succeeded`
 
-
 - check the resources section within the pod’s spec.containers: `kubectl explain pod.spec.containers.resources`
 
+### Dashboard
+
+- login to localhost:12345: `kubectl port-forward svc/kubernetes-dashboard  -n kubernetes-dashboard 12345:80`
+  - to get the auth token:
+   1. list the service accounts: `kubectl get serviceaccounts`
+   2. get the target service account and check the secret name: ` kubectl get serviceaccounts user -o yaml`
+   3. get the secret: `kubectl get secrets gian-token-ghh4l -o yaml`
+   4. decode the token section: `echo -n token | base64 -d`
