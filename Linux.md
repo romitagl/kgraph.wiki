@@ -10,6 +10,10 @@
 - sort Linux ‘ps’ output by memory (RAM), from high to low: `ps aux --sort -rss`
 - search in the process command + args: `pgrep -f "string"`
 - debugging: `pstack <pid>`
+- convert all uppercase filenames to lowercase: `rename 'y/A-Z/a-z/' *`
+- rename using find: `find / -type f -name 'howtouselinux*' -exec mv {} {}_renamed \;`
+- rename all *.bak file as *.txt: `rename .bak .txt *.bak`
+
 
 ### SSH
 
@@ -72,6 +76,10 @@ done <file.txt
 
 - data from file: `curl -X POST localhost:8080/admin/schema -d '@schema.graphql'`
 - authentication: `curl -u user:pass -O ftp://remote_url/file-to-download.zip`
+
+## Wget
+
+- follow original filename: `wget --content-disposition $url`
 
 ### GraphQL
 
