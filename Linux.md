@@ -145,6 +145,8 @@ set tabstop=2
 - get pods with "Running" status: `kubectl get pods --field-selector=status.phase=Running`
 - get pods with status "!Running": `kubectl get pods --field-selector=status.phase!=Runnig`
 - *DEBUGGING* - get pods with status "!Succeeded": `kubectl get pods --field-selector=status.phase!=Succeeded`
+- force delete: `kubectl delete pod nginx-0 --grace-period=0 --force`
+- after force deleting a pod, it might stay in an Unknown state, so a patch to the API server will delete the entry: `kubectl patch pod nginx-0 -p '{"metadata":{"finalizers":null}}'`
 
 - check the resources section within the pod’s spec.containers: `kubectl explain pod.spec.containers.resources`
 
