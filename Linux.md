@@ -6,9 +6,9 @@
 
 - kill all python processes: `pkill -f "python"` or `for pid in $(ps -C python -o pid=); do kill -9 $pid ; done`
 - kill all processes for user: `pkill -u <username>`
-- process information from PID: `ps -p $PID -o pid,vsz=MEMORY -o user,group=GROUP -o comm,args=ARGS`
 - sort Linux ‘ps’ output by memory (RAM), from high to low: `ps aux --sort -rss`
-- search in the process command + args: `pgrep -f "string"`
+- get PID from search in the process command + args: `pgrep -f "string"`
+- process information from PID: `ps -p $PID -o pid,vsz=MEMORY -o user,group=GROUP -o comm,args=ARGS`
 - debugging: `pstack <pid>`
 - convert all uppercase filenames to lowercase: `rename 'y/A-Z/a-z/' *`
 - rename using find: `find / -type f -name 'howtouselinux*' -exec mv {} {}_renamed \;`
