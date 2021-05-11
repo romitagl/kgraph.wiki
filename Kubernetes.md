@@ -71,8 +71,6 @@ spec:
     effect: "NoSchedule"
 EOF
 
-exit 0
-
 # add a label the target node
 kubectl label nodes "$NODENAME" "$LABELKEY"="$LABELVALUE"
 
