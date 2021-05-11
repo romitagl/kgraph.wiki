@@ -95,6 +95,7 @@ done <file.txt
 ### Elasticsearch
 
 - `curl http://127.0.0.1:9200/_cat/indices`
+- get indices and sort by the 7th column: `curl http://127.0.0.1:9200/_cat/indices | sort -s -n -k 7,7`
 - `curl http://localhost:9200/_aliases`
 - `curl -XGET http://localhost:9200/index/_search?pretty=true&q=*:*`
 - `curl -XGET "localhost:9200/index?pretty=true"`
