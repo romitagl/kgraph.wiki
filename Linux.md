@@ -52,6 +52,8 @@
 ### Date
 
 - yesterday date: yesterday=$(date -v-1d +"%Y-%m-%d")
+- get current epoch time: `date +%s`
+- convert a epoch time (1284763671) digit to Coordinated Universal Time: `date -ud@1284763671`
 
 ## Scripts
 
