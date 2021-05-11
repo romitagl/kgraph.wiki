@@ -1,0 +1,119 @@
+# Kubernetes
+
+## Pods
+
+- create pod spec: `kubectl run podname --image=busybox -o yaml --dry-run=client --command sleep 4800\; > pod.yaml`
+- get pods with "Running" status: `kubectl get pods --field-selector=status.phase=Running`
+- get pods with status "!Running": `kubectl get pods --field-selector=status.phase!=Runnig`
+- *DEBUGGING* - get pods with status "!Succeeded": `kubectl get pods --field-selector=status.phase!=Succeeded`
+- force delete: `kubectl delete pod nginx-0 --grace-period=0 --force`
+- after force deleting a pod, it might stay in an Unknown state, so a patch to the API server will delete the entry: `kubectl patch pod nginx-0 -p '{"metadata":{"finalizers":null}}'`
+
+- check the resources section within the pod’s spec.containers: `kubectl explain pod.spec.containers.resources`
+
+## Dashboard
+
+- login to localhost:12345: `kubectl port-forward svc/kubernetes-dashboard  -n kubernetes-dashboard 12345:80`
+  - to get the auth token:
+   1. list the service accounts: `kubectl get serviceaccounts`
+   2. get the target service account and check the secret name: ` kubectl get serviceaccounts user -o yaml`
+   3. get the secret: `kubectl get secrets gian-token-ghh4l -o yaml`
+   4. decode the token section: `echo -n token | base64 -d`
+
+
+## Schedule Pods on preferred nodes
+
+- [x] avoid that non core pods gets executed on the core nodes -> Taint nodes
+- [x] make sure that core pods run on core nodes -> nodeAffinity on pods + Toleration to Taints
+- [x] make sure that core pods can be scheduled on non core nodes if core nodes fail -> nodeAffinity preferredDuringSchedulingIgnoredDuringExecution
+
+```bash
+#!/bin/bash
+
+set -o errexit
+set -o nounset
+set -o pipefail
+
+if [[ $# -ne 3 ]]; then
+  printf "error - wrong input parameters - expected: node-name label-key label-value \n"
+  printf "parameters passed: %s\n" "$*"
+  exit 1
+fi
+
+NODENAME=$1
+LABELKEY=$2
+LABELVALUE=$3
+
+# script depends on docker-compose - check for existence
+cmd=kubectl
+if ! which "${cmd}" >/dev/null; then
+  echo "can't find ${cmd} in PATH, please fix and retry"
+  exit 1
+fi
+
+# generate the template pod spec
+cat <<EOF | cat > pod-spec.yaml
+spec:
+  affinity:
+    nodeAffinity:
+      preferredDuringSchedulingIgnoredDuringExecution:
+      - weight: 100
+        preference:
+          matchExpressions:
+          - key: ${LABELKEY}
+            operator: In
+            values:
+            - ${LABELVALUE}
+  tolerations:
+  - key: "${LABELKEY}"
+    operator: "Equal"
+    value: "${LABELVALUE}"
+    effect: "NoSchedule"
+EOF
+
+exit 0
+
+# add a label the target node
+kubectl label nodes "$NODENAME" "$LABELKEY"="$LABELVALUE"
+
+# add a taint to the target node
+kubectl taint node "$NODENAME" "$LABELKEY"="$LABELVALUE":NoSchedule
+
+# add a taint to all the nodes that have the target label set
+# kubectl taint node -l "$LABELKEY"="$LABELVALUE" "$LABELKEY"="$LABELVALUE":NoSchedule
+```
+
+To test:
+
+```yaml
+apiVersion: v1
+kind: Pod
+metadata:
+  creationTimestamp: null
+  labels:
+    run: test-taint
+  name: test-taint
+spec:
+  containers:
+  - image: bash
+    name: test-taint
+    command: [ "sleep", "600" ]
+  affinity:
+    nodeAffinity:
+      preferredDuringSchedulingIgnoredDuringExecution:
+      - weight: 100
+        preference:
+          matchExpressions:
+          - key: role
+            operator: In
+            values:
+            - core
+  tolerations:
+  - key: "role"
+    operator: "Equal"
+    value: "core"
+    effect: "NoSchedule"
+  dnsPolicy: ClusterFirst
+  restartPolicy: Always
+status: {}
+```
