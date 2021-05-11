@@ -94,12 +94,12 @@ done <file.txt
 
 ### Elasticsearch
 
-- `curl http://127.0.0.1:9200/_cat/indices`
-- get indices and sort by the 7th column: `curl http://127.0.0.1:9200/_cat/indices | sort -s -n -k 7,7`
-- `curl http://localhost:9200/_aliases`
-- `curl -XGET http://localhost:9200/index/_search?pretty=true&q=*:*`
-- `curl -XGET "localhost:9200/index?pretty=true"`
+- list the indices: `curl http://127.0.0.1:9200/_cat/indices`
+  - get indices and sort by the 7th column: `curl http://127.0.0.1:9200/_cat/indices | sort -s -n -k 7,7`
+- get the status of an index: `curl -XGET "localhost:9200/index?pretty=true"`
+- retrieve index data: `curl -XGET http://localhost:9200/index/_search?pretty=true&q=*:*`
 - `curl -XGET 'http://localhost:9200/_cluster/health?level=indices'`
+- `curl http://localhost:9200/_aliases`
 
 ### Telegraf
 
