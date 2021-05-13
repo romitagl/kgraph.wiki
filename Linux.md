@@ -97,6 +97,7 @@ done <file.txt
 
 ### Elasticsearch
 
+- run on Docker: https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html#_c_customized_image
 - list the indices: `curl http://127.0.0.1:9200/_cat/indices`
   - get indices and sort by the 7th column: `curl http://127.0.0.1:9200/_cat/indices | sort -s -n -k 7,7`
 - get the status of an index: `curl -XGET "localhost:9200/index?pretty=true"`
