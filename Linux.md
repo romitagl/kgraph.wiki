@@ -105,6 +105,17 @@ done <file.txt
 - retrieve index data: `curl -XGET http://localhost:9200/index/_search?pretty=true&q=*:*`
 - `curl -XGET 'http://localhost:9200/_cluster/health?level=indices'`
 - `curl http://localhost:9200/_aliases`
+- add a single document:
+```bash
+curl -X POST "localhost:9200/logs-my_app-default/_doc?pretty" -H 'Content-Type: application/json' -d'
+{
+  "@timestamp": "2099-05-06T16:21:15.000Z",
+  "event": {
+    "original": "192.0.2.42 - - [06/May/2099:16:21:15 +0000] \"GET /images/bg.jpg HTTP/1.0\" 200 24736"
+  }
+}
+'
+```
 
 ### Telegraf
 
