@@ -79,7 +79,7 @@ done <file.txt
 
 - post data from file: `curl -X POST localhost:8080/admin/schema -d '@schema.graphql'`
 - authentication: `curl -u user:pass -O ftp://remote_url/file-to-download.zip`
-- download file (e.g. Amazon CLI): `curl "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"`
+- download file (e.g. Amazon CLI): `curl -L "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"`
 
 ## Wget
 
