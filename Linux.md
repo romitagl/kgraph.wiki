@@ -105,6 +105,8 @@ done <file.txt
 - retrieve index data: `curl -XGET http://localhost:9200/index/_search?pretty=true&q=*:*`
 - `curl -XGET 'http://localhost:9200/_cluster/health?level=indices'`
 - `curl http://localhost:9200/_aliases`
+- cluster settings: `http://localhost:9200/_cluster/settings?pretty&include_defaults`
+- node stats: `http://localhost:9200/_nodes/stats?metric=adaptive_selection,breaker,discovery,fs,http,indices,jvm,os,process,thread_pool,transport`
 - add a single document:
 ```bash
 curl -X POST "localhost:9200/logs-my_app-default/_doc?pretty" -H 'Content-Type: application/json' -d'
