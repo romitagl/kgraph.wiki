@@ -56,6 +56,13 @@
 - get current epoch time: `date +%s`
 - convert a epoch time (1284763671) digit to Coordinated Universal Time: `date -ud@1284763671`
 
+### Cron
+
+- view crontab entries of current users: `crontab -l`
+- to add or update jobs in crontab: `crontab -e`
+- schedule a cron to execute at 2am daily: `0 2 * * * /bin/sh backup.sh`
+- schedule tasks to execute daily: `@daily /scripts/script.sh`
+
 ## Scripts
 
 - make the parent process wait for its child:
