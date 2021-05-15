@@ -83,6 +83,25 @@ done <file.txt
 
 - for loop: `for i in {1..3}; do echo 'hello'; done`
 
+- append column from file2 to file1:
+
+```bash
+#!/bin/bash
+
+if [[ $# != 2 ]]; then echo "expected 2 input files"; exit 1; fi
+
+printf "params: %s\n" $*
+
+file1=$(sort $1)
+# take only 2nd column
+file2=$(sort $2 | awk '{ print $2}')
+
+# check that files have the same line count
+if [[ $(wc -l <(echo "$file1") ) !=  $(wc -l <(echo "$file2") ) ]]; then echo "files lines n. mismatch"; exit 1; fi
+
+# concatenate file2 to file1
+paste <(echo "$file1") <(echo "$file2")
+```
 
 ## Curl
 
