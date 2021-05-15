@@ -99,7 +99,7 @@ file2=$(sort $2 | awk '{ print $2}')
 # check that files have the same line count
 if [[ $(wc -l <(echo "$file1") ) !=  $(wc -l <(echo "$file2") ) ]]; then echo "files lines n. mismatch"; exit 1; fi
 
-# concatenate file2 to file1
+# concatenate file2 column to file1 columns
 paste <(echo "$file1") <(echo "$file2")
 ```
 
