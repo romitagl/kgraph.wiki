@@ -49,6 +49,7 @@
 - combine splitted file - double question marks(??) match any two-character extension in the file name:	`cat CentOS7.tgz-split-?? > CentOS7.tgz`
 - remove CTRL+M: `sed -e "s/\r//g" file > newfile`
 - apply command to all files `.h` in the folder: `for file in *.h; do <command> $file; done`
+- append 2nd column from file2 to file1: `paste <(cat file1.txt) <(cat file2.txt | awk '{ print $2}')`
 
 ### Date
 
