@@ -33,7 +33,11 @@ export AWS_SECRET_ACCESS_KEY='your-secret-access-key'
 
 - To add an object to a bucket: `aws --endpoint-url https://play.min.io:9000 s3 cp simplejson-3.3.0.tar.gz s3://mybucket`
 
-- To delete an object from a bucket: `aws --endpoint-url https://play.min.io:9000 s3 rm s3://mybucket/argparse-1.2.1.tar.gz`
+- To delete an object from a bucket: `aws --endpoint-url https://play.min.io:9000 s3 rm s3://mybucket/delete.json` or `aws s3api delete-objects --bucket mybucket --delete file://delete.json`
+
+- To delete recursively a folder from a bucket: `aws --endpoint-url https://play.min.io:9000 s3 rm --recursive s3://mybucket/myfolder`
+
+- To delete multiple objects from a bucket: `aws s3api delete-objects --bucket mybucket --delete '{"Objects":[{"Key":"worksheet.xlsx"},{"Key":"purple.gif"}]}'`
 
 - To remove a bucket: `aws --endpoint-url https://play.min.io:9000 s3 rb s3://mybucket`
 
