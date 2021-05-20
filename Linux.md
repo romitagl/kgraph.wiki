@@ -10,9 +10,6 @@
 - get PID from search in the process command + args: `pgrep -f "string"`
 - process information from PID: `ps -p $PID -o pid,vsz=MEMORY -o user,group=GROUP -o comm,args=ARGS`
 - debugging: `pstack <pid>`
-- convert all uppercase filenames to lowercase: `rename 'y/A-Z/a-z/' *`
-- rename using find: `find / -type f -name 'howtouselinux*' -exec mv {} {}_renamed \;`
-- rename all *.bak file as *.txt: `rename .bak .txt *.bak`
 - list services: `systemctl list-units --type=service`
 
 
@@ -50,6 +47,10 @@
 - remove CTRL+M: `sed -e "s/\r//g" file > newfile`
 - apply command to all files `.h` in the folder: `for file in *.h; do <command> $file; done`
 - append 2nd column from file2 to file1: `paste <(cat file1.txt) <(cat file2.txt | awk '{ print $2}')`
+- convert all uppercase filenames to lowercase: `rename 'y/A-Z/a-z/' *`
+- rename using find: `find / -type f -name 'howtouselinux*' -exec mv {} {}_renamed \;`
+- rename all *.bak file as *.txt: `rename .bak .txt *.bak`
+- convert mystring to uppercase: `echo mystring | tr “[a-z]” “[A-Z]”` or `echo mystring | tr “[:lower:]” “[:upper:]”`
 
 ### Date
 
