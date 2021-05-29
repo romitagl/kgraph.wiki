@@ -22,7 +22,7 @@
 ### Linux
 * Bash: https://github.com/denysdovhan/bash-handbook
 * Commands: http://www.pixelbeat.org/cmdline.html
-* Linux Foundation (free): https://training.linuxfoundation.org/resources/?_sft_content_type=free-course&utm_source=lftraining&utm_medium=twitter&utm_campaign=mooc
+* Linux Foundation (free): https://training.linuxfoundation.org/resources/?_sft_content_type=free-course&utm_source=lftraining
 
 ### TLS - Certificate Authority
 * Let’s Encrypt: https://letsencrypt.org/
