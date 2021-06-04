@@ -11,6 +11,11 @@
 
 - check the resources section within the pod’s spec.containers: `kubectl explain pod.spec.containers.resources`
 
+## Images
+
+- list all images in the target namespace: `kubectl get pods -n namespace -o=jsonpath='{range .items[*]}{"\n"}{range .spec.containers[*]}{.image}{end}{end}' | sort`
+
+
 ## Dashboard
 
 - login to localhost:12345: `kubectl port-forward svc/kubernetes-dashboard  -n kubernetes-dashboard 12345:80`
