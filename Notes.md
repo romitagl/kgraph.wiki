@@ -1,3 +1,11 @@
+# Notes
+
+## Knowledge Graphs
+
+* An introduction to Knowledge Graphs: http://ai.stanford.edu/blog/introduction-to-knowledge-graphs/
+
+  > A knowledge graph is a directed labeled graph in which we have associated domain specific meanings with nodes and edges. Anything can act as a node, for example, people, company, computer, etc. An edge label captures the relationship of interest between the nodes, for example, a friendship relationship between two people, a customer relationship between a company and person, or a network connection between two computers, etc.
+
 ## SW Design
 * Design Diagrams: https://diagrams.mingrammer.com/
 * UML Diagrams: https://plantuml.com/
