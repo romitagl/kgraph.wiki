@@ -1,0 +1,5 @@
+## Tags
+
+- delete a remote Git tag: `git push --delete origin <tag_name>`
+- delete a local Git tag: `git tag -d <tag_name>`
+- list tags: `git tag -l`
