@@ -44,15 +44,21 @@
 * Mastering Markdown: https://guides.github.com/features/mastering-markdown/
 * Git from the bottom up: https://jwiegley.github.io/git-from-the-bottom-up/
 
-### Libraries
+### Front-end
+
+* Awesome Vue: https://github.com/vuejs/awesome-vue
+* React vs Vue: https://flatlogic.com/blog/vue-vs-react-what-is-easier-what-is-trending-detailed-guide-with-all-2021/
+
+#### Libraries
 * JS Graph Rendering: https://elise-deux.medium.com/the-list-of-graph-visualization-libraries-7a7b89aab6a6#:~:text=Arbor.JS%3A%20a%20JavaScript%20graph%20visualization%20library%20released%20under,or%20positioned%20HTML%20elements.%20Last%20updated%20in%202012.
-* Javascript charts and data visualization: https://blog.bitsrc.io/11-javascript-charts-and-data-visualization-libraries-for-2018-f01a283a5727
-* Vue Material Desing: https://github.com/flatlogic/material-vue, https://flatlogic.com/blog/vue-vs-react-what-is-easier-what-is-trending-detailed-guide-with-all-2021/
+* JavaScript charts and data visualization: https://blog.bitsrc.io/11-javascript-charts-and-data-visualization-libraries-for-2018-f01a283a5727
+* Vue Material Design: https://github.com/flatlogic/material-vue
+
 
 ### Go
 * https://www.practical-go-lessons.com/
 
 ## Tools
-* Frontend development toolkit: https://www.fetoolkit.io/
+* Front-end development toolkit: https://www.fetoolkit.io/
 * Download YouTube Video: https://github.com/ytdl-org/youtube-dl
 * LaTeX online: https://www.overleaf.com/
