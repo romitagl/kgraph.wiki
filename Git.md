@@ -1,3 +1,7 @@
+## Log
+
+- show history with graph: `git log --graph --abbrev-commit --decorate`
+
 ## Tags
 
 - delete a remote Git tag: `git push --delete origin <tag_name>`
