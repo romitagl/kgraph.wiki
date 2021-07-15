@@ -7,40 +7,48 @@
   > A knowledge graph is a directed labeled graph in which we have associated domain specific meanings with nodes and edges. Anything can act as a node, for example, people, company, computer, etc. An edge label captures the relationship of interest between the nodes, for example, a friendship relationship between two people, a customer relationship between a company and person, or a network connection between two computers, etc.
 
 ## SW Design
+
 * Design Diagrams: https://diagrams.mingrammer.com/
 * UML Diagrams: https://plantuml.com/
 * API Best Practices: https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
 * Kubernetes API Conventions: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
 
-### Message Queues:
+### Message Queues
+
 * Theory: https://sudhir.io/the-big-little-guide-to-message-queues/?utm_source=programmingdigest&utm_medium=email&utm_campaign=401
 * Real-time streaming Kafka replacement: https://github.com/vectorizedio/redpanda
 
 ## DevOps
+
 * Course: https://kodekloud.com/p/kodekloud-engineer
 * Free Course: https://www.udemy.com/course/learn-devops/learn/lecture/10642018
 * Prometheus: https://github.com/in4it/prometheus-course
 * Docker: https://docs.microsoft.com/en-us/visualstudio/docker/tutorials/image-building-best-practices
 
 ### Kubernetes
+
 * Course: https://github.com/kodekloudhub/certified-kubernetes-administrator-course
 * K8S-Nomad: https://www.hashicorp.com/blog/a-kubernetes-user-s-guide-to-hashicorp-nomad
 * Kubernetes setup: https://github.com/wardviaene/on-prem-or-cloud-agnostic-kubernetes
 
 ### Linux
+
 * Bash: https://github.com/denysdovhan/bash-handbook
 * Commands: http://www.pixelbeat.org/cmdline.html
 * Linux Foundation (free): https://training.linuxfoundation.org/resources/?_sft_content_type=free-course&utm_source=lftraining
 
 ### TLS - Certificate Authority
+
 * Let’s Encrypt: https://letsencrypt.org/
 
 ### Containers
+
 * Install runtime (for Kubernetes): https://kubernetes.io/docs/setup/production-environment/container-runtimes/
 
 ## Programming
 
 ### Git & Markdown
+
 * Mastering Markdown: https://guides.github.com/features/mastering-markdown/
 * Git from the bottom up: https://jwiegley.github.io/git-from-the-bottom-up/
 
@@ -50,15 +58,21 @@
 * React vs Vue: https://flatlogic.com/blog/vue-vs-react-what-is-easier-what-is-trending-detailed-guide-with-all-2021/
 
 #### Libraries
+
 * JS Graph Rendering: https://elise-deux.medium.com/the-list-of-graph-visualization-libraries-7a7b89aab6a6#:~:text=Arbor.JS%3A%20a%20JavaScript%20graph%20visualization%20library%20released%20under,or%20positioned%20HTML%20elements.%20Last%20updated%20in%202012.
 * JavaScript charts and data visualization: https://blog.bitsrc.io/11-javascript-charts-and-data-visualization-libraries-for-2018-f01a283a5727
 * Vue Material Design: https://github.com/flatlogic/material-vue
 
-
 ### Go
+
 * https://www.practical-go-lessons.com/
 
+## Machine Learning
+
+* Machine Learning for Beginners - A Curriculum: https://github.com/microsoft/ML-For-Beginners
+
 ## Tools
+
 * Front-end development toolkit: https://www.fetoolkit.io/
 * Download YouTube Video: https://github.com/ytdl-org/youtube-dl
 * LaTeX online: https://www.overleaf.com/
