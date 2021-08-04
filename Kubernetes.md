@@ -121,3 +121,26 @@ spec:
   restartPolicy: Always
 status: {}
 ```
+
+## Resource Reservation
+
+Kubernetes offers two variables that can be configured as part of kubelet configuration file:
+- systemReserved
+- kubeReserved
+
+When configured, these two variables "tell" kubelet to preserve a certain amount of resources for system processes (kernel, sshd, .etc) and for Kubernetes node components (like kubelet) respectively.
+
+When configuring these variables alongside a third argument that is configured by default ( --enforce-node-allocatable), kubelet limits the amount of resources that can be consumed by pods on the node (Total Amount - kubeReseved - systemReserved), based on a Linux feature called cgroup.
+
+This limitation ensures that in any situation where the total amount of memory consumed by pods on a node grows above the allowed limit, Linux itself will start to evict pods that consume more resources than requested. This way, important processes are guaranteed to have a minimum amount of resources available.
+
+To configure, edit the file `/etc/kubernetes/kubelet-config.yaml` and add the following:
+
+```yaml
+kubeReserved:
+  cpu: 100m
+  memory: 1G
+systemReserved:
+  cpu: 100m
+  memory: 1G
+```
