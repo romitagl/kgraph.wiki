@@ -144,3 +144,22 @@ systemReserved:
   cpu: 100m
   memory: 1G
 ```
+
+## Eviction
+
+Another argument that can be passed to kubelet is evictionHard, which specifies an absolute amount of memory that should always be available on the node. Setting this argument guarantees that critical processes might have extra room to expand above their reserved resources in case they need to and prevent starvation for those processes on the node.
+
+If the amount of memory available on the nodes drops below the configured value, kubelet will start to evict pods on the node.
+
+This enforcement is made by kubelet itself, and therefore less reliable, but it lowers the chance for resource issues on the node, and therefore recommended for use. To configure, please update the file `/etc/kubernetes/kubelet-config.yaml` with the following:
+
+```yaml
+evictionHard:
+  memory.available: "500Mi"
+  # Default value for evictionHard on kubelet
+  nodefs.available: "10%"
+  nodefs.inodesFree: "5%"
+  imagefs.available: "15%"
+```
+
+Please note that specifying values for evictionHard will override the default values on kubelet which are of very high importance. For further reading please refer to [reserve-compute-resources](https://kubernetes.io/docs/tasks/administer-cluster/reserve-compute-resources/).
