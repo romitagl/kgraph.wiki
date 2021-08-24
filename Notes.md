@@ -56,6 +56,7 @@
 
 * Awesome Vue: https://github.com/vuejs/awesome-vue
 * React vs Vue: https://flatlogic.com/blog/vue-vs-react-what-is-easier-what-is-trending-detailed-guide-with-all-2021/
+* Front-end development toolkit: https://www.fetoolkit.io/
 
 #### Libraries
 
@@ -73,7 +74,7 @@
 
 ## Tools
 
-* Front-end development toolkit: https://www.fetoolkit.io/
 * Download YouTube Video: https://github.com/ytdl-org/youtube-dl
 * LaTeX online: https://www.overleaf.com/
 * The Open Source Airtable alternative - Powered by Vue.js: https://github.com/nocodb/nocodb
+* Free app to remove unnecessary files from your computer: https://github.com/qarmin/czkawka
