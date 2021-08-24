@@ -163,3 +163,7 @@ evictionHard:
 ```
 
 Please note that specifying values for evictionHard will override the default values on kubelet which are of very high importance. For further reading please refer to [reserve-compute-resources](https://kubernetes.io/docs/tasks/administer-cluster/reserve-compute-resources/).
+
+## Additional Resources
+
+- SDK for rapidly building and publishing Kubernetes APIs in Go: https://kubebuilder.io/
