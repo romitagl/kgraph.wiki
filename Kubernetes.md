@@ -32,6 +32,15 @@ kubectl proxy
 curl -k -H "Content-Type: application/json" -X PUT --data-binary @/tmp/namespace.json http://127.0.0.1:8001/api/v1/namespaces/developer/finalize
 ```
 
+- to delete hanging resources in general (in this example *crd*):
+
+```bash
+kubectl get crd rayclusters.cluster.ray.io -o json > bad.json
+
+# Make a PUT call removing any finalizer
+cat bad.json | jq '. | setpath(["metadata","finalizers"]; [])' | curl -kD- -H "Content-Type: application/json" -X PUT --data-binary @- "127.0.0.1:8001$(cat bad.json | jq -r '.metadata.selfLink')"
+```
+
 ## Images
 
 - list all images in the target namespace: `kubectl get pods -n namespace -o=jsonpath='{range .items[*]}{"\n"}{range .spec.containers[*]}{.image}{end}{end}' | sort`
