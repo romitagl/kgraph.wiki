@@ -11,6 +11,26 @@
 - after force deleting a pod, it might stay in an Unknown state, so a patch to the API server will delete the entry: `kubectl patch pod nginx-0 -p '{"metadata":{"finalizers":null}}'`
 
 - check the resources section within the pod’s spec.containers: `kubectl explain pod.spec.containers.resources`
+- force deletion of a stuck namespace (in this case `developer`):
+
+```bash
+echo '{
+    "apiVersion": "v1",
+    "kind": "Namespace",
+    "metadata": {
+        "name": "developer"
+    },
+    "spec": {
+        "finalizers": [
+            "kubernetes"
+        ]
+    }
+}' > /tmp/namespace.json
+
+kubectl proxy
+
+curl -k -H "Content-Type: application/json" -X PUT --data-binary @/tmp/namespace.json http://127.0.0.1:8001/api/v1/namespaces/developer/finalize
+```
 
 ## Images
 
