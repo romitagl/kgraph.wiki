@@ -27,7 +27,7 @@ export AWS_SECRET_ACCESS_KEY='your-secret-access-key'
 
 - To list your buckets: `aws --endpoint-url https://play.min.io:9000 s3 ls`
 
-- To list contents inside bucket: `aws --endpoint-url https://play.min.io:9000 s3 ls s3://mybucket`
+- To list contents inside bucket: `aws --endpoint-url https://play.min.io:9000 s3 ls --human-readable --summarize s3://mybucket`
 
 - To make a bucket: `aws --endpoint-url https://play.min.io:9000 s3 mb s3://mybucket`
 
