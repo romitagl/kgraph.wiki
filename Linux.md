@@ -12,6 +12,9 @@
 - debugging: `pstack <pid>`
 - list services: `systemctl list-units --type=service`
 
+### File system
+
+- clone permissions from source folder to destination: `chmod --reference=source destination`
 
 ### SSH
 
