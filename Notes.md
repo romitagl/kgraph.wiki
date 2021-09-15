@@ -27,9 +27,10 @@
 
 ### Kubernetes
 
-* Course: https://github.com/kodekloudhub/certified-kubernetes-administrator-course
+* Course: https://github.com/kodekloudhub/certified-kubernetes-administrator-course, https://kube.academy/
 * K8S-Nomad: https://www.hashicorp.com/blog/a-kubernetes-user-s-guide-to-hashicorp-nomad
 * Kubernetes setup: https://github.com/wardviaene/on-prem-or-cloud-agnostic-kubernetes
+* CKS CKA CKAD Simulator: https://killer.sh/
 
 ### Linux
 
