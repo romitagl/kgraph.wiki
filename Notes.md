@@ -33,6 +33,7 @@
 * K8S-Nomad: https://www.hashicorp.com/blog/a-kubernetes-user-s-guide-to-hashicorp-nomad
 * Kubernetes setup: https://github.com/wardviaene/on-prem-or-cloud-agnostic-kubernetes
 * CKS CKA CKAD Simulator: https://killer.sh/
+* Kubernetes Best Practices 101: https://github.com/diegolnasc/kubernetes-best-practices
 
 ### Linux
 
