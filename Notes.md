@@ -72,6 +72,10 @@
 
 * https://www.practical-go-lessons.com/
 
+### C++
+
+* https://hackingcpp.com/cpp/cheat_sheets.html
+
 ## Machine Learning
 
 * Machine Learning for Beginners - A Curriculum: https://github.com/microsoft/ML-For-Beginners
