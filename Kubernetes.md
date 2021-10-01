@@ -55,6 +55,15 @@ cat bad.json | jq '. | setpath(["metadata","finalizers"]; [])' | curl -kD- -H "C
    3. get the secret: `kubectl get secrets gian-token-ghh4l -o yaml`
    4. decode the token section: `echo -n token | base64 -d`
 
+## ETCD
+
+Note that the examples refer to **etcd** version **3**.
+
+- List all the Kubernetes keys:
+`ETCDCTL_API=3 etcdctl --endpoints 127.0.0.1:2379 --cacert /etc/kubernetes/pki/etcd/ca.crt --cert /etc/kubernetes/pki/etcd/server.crt --key /etc/kubernetes/pki/etcd/server.key get / --prefix --keys-only`
+
+- Delete a key (example `/registry/your-key`):
+`ETCDCTL_API=3 etcdctl --endpoints 127.0.0.1:2379 --cacert /etc/kubernetes/pki/etcd/ca.crt --cert /etc/kubernetes/pki/etcd/server.crt --key /etc/kubernetes/pki/etcd/server.key del /registry/your-key`
 
 ## Schedule Pods on preferred nodes
 
