@@ -76,6 +76,10 @@
 
 * https://hackingcpp.com/cpp/cheat_sheets.html
 
+### Python
+
+* https://docs.microsoft.com/en-us/learn/modules/intro-to-python/
+
 ## Machine Learning
 
 * Machine Learning for Beginners - A Curriculum: https://github.com/microsoft/ML-For-Beginners
