@@ -15,6 +15,7 @@
 ### File system
 
 - clone permissions from source folder to destination: `chmod --reference=source destination`
+- find files greater than 10 MB in size and running a command on those files: `find / -size +10M -exec command {} \;`
 
 ### SSH
 
