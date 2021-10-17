@@ -205,3 +205,4 @@ Please note that specifying values for evictionHard will override the default va
 ## Additional Resources
 
 - SDK for rapidly building and publishing Kubernetes APIs in Go: https://kubebuilder.io/
+- collection of tools to discover, validate and evaluate your kubernetes storage options: https://kubestr.io/
