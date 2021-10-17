@@ -71,6 +71,7 @@
 ### Go
 
 * https://www.practical-go-lessons.com/
+* Learning Go by examples: https://dev.to/aurelievache/series/13751
 
 ### C++
 
