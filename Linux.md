@@ -113,6 +113,7 @@ paste <(echo "$file1") <(echo "$file2")
 - post data from file: `curl -X POST localhost:8080/admin/schema -d '@schema.graphql'`
 - authentication: `curl -u user:pass -O ftp://remote_url/file-to-download.zip`
 - download file (e.g. Amazon CLI): `curl -L "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"`
+- get with parameters: `curl -G --data-urlencode "key=value" --data-urlencode "key2=value2"  http://localhost:8000/endpoint`
 
 ## Wget
 
