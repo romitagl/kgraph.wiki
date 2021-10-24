@@ -47,7 +47,7 @@
 ### Diff
 
 - Diff creating a patch: `diff -Nur originalfile newfile > patchfile`
-- Apply the patch: `patch -p1 < patchfile`
+- Apply the patch: `patch -p1 < patchfile`. Note, the `--dry-run` option can be used.
 
 ### Utils
 
@@ -60,6 +60,7 @@
 - rename using find: `find / -type f -name 'howtouselinux*' -exec mv {} {}_renamed \;`
 - rename all *.bak file as *.txt: `rename .bak .txt *.bak`
 - convert mystring to uppercase: `echo mystring | tr “[a-z]” “[A-Z]”` or `echo mystring | tr “[:lower:]” “[:upper:]”`
+- copy file while converting characters to upper-case: `dd if=/tmp/group of=/tmp/GROUP conv=ucase`
 
 ### Date
 
