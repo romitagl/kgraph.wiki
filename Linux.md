@@ -44,6 +44,11 @@
 - determine whether there is a file system on the volume: `sudo file -s /dev/sdc`. If the output shows simply data there is no file system on the device. and you must create one
 - create a file system on the volume: `sudo mkfs -t xfs /dev/sdc`
 
+### Diff
+
+- Diff creating a patch: `diff -Nur originalfile newfile > patchfile`
+- Apply the patch: `patch -p1 < patchfile`
+
 ### Utils
 
 - split file in 4G chunks `split -b 4096m CentOS7.tgz CentOS7.tgz-split-`
