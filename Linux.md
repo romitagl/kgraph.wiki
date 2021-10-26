@@ -2,6 +2,14 @@
 
 ## Commands
 
+### BASH
+
+Keyboard Shortcuts:
+- **CTRL-A** Goes to the beginning of the line
+- **CTRL-W** Deletes the word before the cursor
+- **CTRL-U** Deletes from beginning of line to cursor position
+- **CTRL-E** Goes to the end of the line
+
 ### Processes
 
 - kill all python processes: `pkill -f "python"` or `for pid in $(ps -C python -o pid=); do kill -9 $pid ; done`
