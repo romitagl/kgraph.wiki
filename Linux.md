@@ -56,6 +56,7 @@ Keyboard Shortcuts:
 
 - Diff creating a patch: `diff -Nur originalfile newfile > patchfile`
 - Apply the patch: `patch -p1 < patchfile`. Note, the `--dry-run` option can be used.
+- Diff compressed files: `zdiff file1.txt.gz file2.txt.gz`, `bzdiff` is associated with bzip2, and `xzdiff` associated with xz
 
 ### Utils
 
@@ -90,6 +91,16 @@ Keyboard Shortcuts:
 ```bash
 sleep 30 &
 wait $!
+```
+
+- multiline text file:
+
+```bash
+cat << EOF > file.txt
+this is
+a text
+file
+EOF
 ```
 
 - iterate all lines of a file:
