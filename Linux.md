@@ -63,6 +63,7 @@ Keyboard Shortcuts:
 - split file in 4G chunks `split -b 4096m CentOS7.tgz CentOS7.tgz-split-`
 - combine splitted file - double question marks(??) match any two-character extension in the file name:	`cat CentOS7.tgz-split-?? > CentOS7.tgz`
 - remove CTRL+M: `sed -e "s/\r//g" file > newfile`
+- convert 01/02/ to JAN/FEB/: `sed -e 's/01/JAN/' -e 's/02/FEB/'`
 - apply command to all files `.h` in the folder: `for file in *.h; do <command> $file; done`
 - append 2nd column from file2 to file1: `paste <(cat file1.txt) <(cat file2.txt | awk '{ print $2}')`
 - convert all uppercase filenames to lowercase: `rename 'y/A-Z/a-z/' *`
