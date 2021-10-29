@@ -66,6 +66,7 @@ Keyboard Shortcuts:
 - convert 01/02/ to JAN/FEB/: `sed -e 's/01/JAN/' -e 's/02/FEB/'`
 - apply command to all files `.h` in the folder: `for file in *.h; do <command> $file; done`
 - append 2nd column from file2 to file1: `paste <(cat file1.txt) <(cat file2.txt | awk '{ print $2}')`
+- print first and seventh field of every line: `awk -F: '{ print $1 $7 }' /etc/passwd`
 - convert all uppercase filenames to lowercase: `rename 'y/A-Z/a-z/' *`
 - rename using find: `find / -type f -name 'howtouselinux*' -exec mv {} {}_renamed \;`
 - rename all *.bak file as *.txt: `rename .bak .txt *.bak`
