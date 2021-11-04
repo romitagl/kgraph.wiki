@@ -85,6 +85,12 @@
 
 * Machine Learning for Beginners - A Curriculum: https://github.com/microsoft/ML-For-Beginners
 
+## Mac
+
+* Homebrew The Missing Package Manager for macOS: https://brew.sh
+* to set **bash** as the default shell on your Mac: `chsh -s /bin/bash`
+* to set **zsh** as the default shell on your Mac: `chsh -s /bin/zsh`
+
 ## Tools
 
 * Download YouTube Video: https://github.com/ytdl-org/youtube-dl
