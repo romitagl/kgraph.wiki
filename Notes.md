@@ -88,8 +88,8 @@
 ## Mac
 
 * Homebrew The Missing Package Manager for macOS: https://brew.sh
-* to set **bash** as the default shell on your Mac: `chsh -s /bin/bash`
-* to set **zsh** as the default shell on your Mac: `chsh -s /bin/zsh`
+* To set **bash** as the default shell on your Mac: `chsh -s /bin/bash`
+* To set **zsh** as the default shell on your Mac: `chsh -s /bin/zsh`
 
 ## Tools
 
