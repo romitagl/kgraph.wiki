@@ -76,6 +76,7 @@ Keyboard Shortcuts:
 ### Date
 
 - yesterday date: yesterday=$(date -v-1d +"%Y-%m-%d")
+- add (180) days to date (2021-05-29) and get new date: `date -d "2021-05-29+180 days"`
 - get current epoch time: `date +%s`
 - convert a epoch time (1284763671) digit to Coordinated Universal Time: `date -ud@1284763671`
 
