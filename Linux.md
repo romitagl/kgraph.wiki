@@ -38,6 +38,7 @@ Keyboard Shortcuts:
 ### Grep
 
 - grep for precise string: `grep -r -w -o <string> .`
+- search for multiple patterns: `grep -e value1 -e value2 files`
 
 ### Systemd
 
@@ -134,6 +135,16 @@ if [[ $(wc -l <(echo "$file1") ) !=  $(wc -l <(echo "$file2") ) ]]; then echo "f
 
 # concatenate file2 column to file1 columns
 paste <(echo "$file1") <(echo "$file2")
+```
+
+# the three commands in the following example will all execute, even if the ones preceding them fail:
+```bash
+make ; make install ; make clean
+```
+
+# you may want to abort subsequent commands when an earlier one fails. You can do this using the && (and) operator as in:
+```bash
+make && make install && make clean
 ```
 
 ## Curl
