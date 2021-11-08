@@ -147,6 +147,12 @@ make ; make install ; make clean
 make && make install && make clean
 ```
 
+Bash provides a set of file conditionals, that can be used with the if statement, including those in the table:
+* `-e` checks if the file exists.
+* `-d` checks if the file is a directory.
+* `-f` checks if the file is a regular file (i.e. not a symbolic link, device node, directory, etc.)
+* `-s` checks if the file is of non-zero size.
+
 ## Curl
 
 - post data from file: `curl -X POST localhost:8080/admin/schema -d '@schema.graphql'`
