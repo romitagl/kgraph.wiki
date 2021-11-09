@@ -10,6 +10,18 @@ Keyboard Shortcuts:
 - **CTRL-U** Deletes from beginning of line to cursor position
 - **CTRL-E** Goes to the end of the line
 
+Strings:
+- to extract all characters in a string after a dot (.): `${string#*.}`
+- get the length of a string: `${#string}`
+
+Debugging:
+- turn on shell debugging: `set -x`
+- turn off shell debugging: `set +x`
+
+Redirection:
+- both stdout and stderr will be dumped into /dev/null: `ls -lR /tmp >& /dev/null`
+
+
 ### Processes
 
 - kill all python processes: `pkill -f "python"` or `for pid in $(ps -C python -o pid=); do kill -9 $pid ; done`
