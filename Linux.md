@@ -245,6 +245,7 @@ set tabstop=2
 - remove unused data: `docker system prune -a`
 - remove all unused local volumes: `docker volume prune -f`
 - remove dangling images: `docker rmi $(docker images --filter "dangling=true" -q --no-trunc)`
+- remove all Docker containers at once: `docker rm -f $(docker ps -a -q)`
 - run as daemon and restart automatically: `docker run -d --restart=always -v $PWD/telegraf.conf:/etc/telegraf/telegraf.conf:ro telegraf`
 
 
