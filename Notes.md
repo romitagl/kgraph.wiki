@@ -8,6 +8,7 @@
 
 ## SW Design
 
+* Twelve-factor application principles: https://12factor.net
 * Design Diagrams: https://diagrams.mingrammer.com/
 * UML Diagrams: https://plantuml.com/
 * API Best Practices: https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
