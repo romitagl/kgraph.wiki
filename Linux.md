@@ -217,6 +217,7 @@ curl -X POST "localhost:9200/logs-my_app-default/_doc?pretty" -H 'Content-Type: 
 
 ## Vi
 
+- find and replace string: `:%s/<search_string>/<replace_string>/g`
 - delete all lines `:1,$d`
 - display line numbers: `set number`
 - enable syntax highlighting: `syntax on`
