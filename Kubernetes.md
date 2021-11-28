@@ -208,6 +208,11 @@ Kubernetes does not have cluster-wide logging yet. Instead, another CNCF project
 
 - Kubernetes Deployment: https://docs.fluentd.org/container-deployment/kubernetes
 
+## Networking
+
+Tim Hockin, one of the lead Kubernetes developers, has created a very useful [slide deck](https://speakerdeck.com/thockin/illustrated-guide-to-kubernetes-networking) to understand the Kubernetes networking.
+
+
 ## Additional Resources
 
 - SDK for rapidly building and publishing Kubernetes APIs in Go: https://kubebuilder.io/
