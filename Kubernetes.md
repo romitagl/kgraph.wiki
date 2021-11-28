@@ -202,6 +202,12 @@ evictionHard:
 
 Please note that specifying values for evictionHard will override the default values on kubelet which are of very high importance. For further reading please refer to [reserve-compute-resources](https://kubernetes.io/docs/tasks/administer-cluster/reserve-compute-resources/).
 
+## Logging
+
+Kubernetes does not have cluster-wide logging yet. Instead, another CNCF project is used, called [Fluentd](https://www.fluentd.org). When implemented, it provides a unified logging layer for the cluster, which filters, buffers, and routes messages.
+
+- Kubernetes Deployment: https://docs.fluentd.org/container-deployment/kubernetes
+
 ## Additional Resources
 
 - SDK for rapidly building and publishing Kubernetes APIs in Go: https://kubebuilder.io/
