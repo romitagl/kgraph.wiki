@@ -13,6 +13,7 @@ Keyboard Shortcuts:
 Strings:
 - to extract all characters in a string after a dot (.): `${string#*.}`
 - get the length of a string: `${#string}`
+- to replace characters (example a space ' ' with the url encoded version '%20') in the *TEST* variable: `"${TEST// /%20}"`. More complete example: `export TEST="a b c"; echo "${TEST// /%20}"`
 
 Debugging:
 - turn on shell debugging: `set -x`
