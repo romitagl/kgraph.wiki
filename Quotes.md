@@ -1,10 +1,10 @@
 ## Developer Facts
 
-*A clever person solves a problem. A wise person avoids it.* - Albert Einstein
+- A clever person solves a problem. A wise person avoids it.* - Albert Einstein
 
-*Premature optimization is the root of all evil.* - Donald Knuth
+- Premature optimisation is the root of all evil.* - Donald Knuth
 
-*Premature abstraction is probably worse than premature optimization.*
+- Premature abstraction is probably worse than premature optimization.*
 
 Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when doing SW estimates:
 
@@ -14,8 +14,12 @@ Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when
 
 ## Life
 
-*True happiness comes from the zest of creating new things.* - Antoinde De Saint-Exupery
+- True happiness comes from the zest of creating new things.* - Antoinde De Saint-Exupery
 
-*People do not decide to become extraordinary. They decide to accomplish extraordinary things.* - Edmund Hillary
+- People do not decide to become extraordinary. They decide to accomplish extraordinary things.* - Edmund Hillary
 
-*The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle.* - Steve Jobs
+- The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle.* - Steve Jobs
+
+## Resources
+
+- Visualisations of quotes, ideas and wisdom https://www.golimitless.xyz, https://twitter.com/GoLimitless, 
