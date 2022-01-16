@@ -219,7 +219,7 @@ Tim Hockin, one of the lead Kubernetes developers, has created a very useful [sl
 
 - SDK for rapidly building and publishing Kubernetes APIs in Go: https://kubebuilder.io/
 - collection of tools to discover, validate and evaluate your kubernetes storage options: https://kubestr.io/
-- open source toolkit to manage Kubernete Operators, in an effective, automated, and scalable way: https://github.com/operator-framework
+- open source toolkit to manage Kubernetes Operators, in an effective, automated, and scalable way: https://github.com/operator-framework
 
 ### Presentations
 
