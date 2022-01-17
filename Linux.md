@@ -22,7 +22,6 @@ Debugging:
 Redirection:
 - both stdout and stderr will be dumped into /dev/null: `ls -lR /tmp >& /dev/null`
 
-
 ### Processes
 
 - kill all python processes: `pkill -f "python"` or `for pid in $(ps -C python -o pid=); do kill -9 $pid ; done`
@@ -57,6 +56,13 @@ Redirection:
 
 - auto start service at boot: `sudo systemctl enable application.service`
 - check logs: `sudo journalctl -u application.service`
+
+### Sysctl
+
+Modify kernel parameters at runtime.
+
+- list all sysctl controlled parameters: `sudo sysctl -a`
+- persist config changes: `sudo vi /etc/sysctl.conf`
 
 ### Disk
 
