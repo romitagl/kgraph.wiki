@@ -43,10 +43,25 @@ cat bad.json | jq '. | setpath(["metadata","finalizers"]; [])' | curl -kD- -H "C
 
 - touch a file in a list of pods: `for name in pod1 pod2 pod3; do kubectl exec $name -- touch /tmp/file; done`
 
+## Debugging
+
+### Pods
+
+- official docs: <https://kubernetes.io/docs/tasks/debug-application-cluster/debug-application/#debugging-pods>
+- ephemeral containers: <https://kubernetes.io/docs/tasks/debug-application-cluster/debug-running-pod/#ephemeral-container>
+- configure process namespace sharing for a pod: <https://kubernetes.io/docs/tasks/configure-pod-container/share-process-namespace>
+
+### Nodes
+
+- create an interactive shell on a node: `kubectl debug node/mynode -it --image=busybox`
+ > When creating a debugging session on a node, keep in mind that:
+ > - kubectl debug automatically generates the name of the new Pod based on the name of the Node.
+ > - The container runs in the host IPC, Network, and PID namespaces.
+ > - The root filesystem of the Node will be mounted at /host.
+
 ## Images
 
 - list all images in the target namespace: `kubectl get pods -n namespace -o=jsonpath='{range .items[*]}{"\n"}{range .spec.containers[*]}{.image}{end}{end}' | sort`
-
 
 ## Dashboard
 
