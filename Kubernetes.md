@@ -45,9 +45,11 @@ cat bad.json | jq '. | setpath(["metadata","finalizers"]; [])' | curl -kD- -H "C
 
 ## Debugging
 
+Official Doc: <https://kubernetes.io/docs/tasks/debug-application-cluster/>
+
 ### Pods
 
-- official docs: <https://kubernetes.io/docs/tasks/debug-application-cluster/debug-application/#debugging-pods>
+- debugging pods: <https://kubernetes.io/docs/tasks/debug-application-cluster/debug-application/#debugging-pods>
 - ephemeral containers: <https://kubernetes.io/docs/tasks/debug-application-cluster/debug-running-pod/#ephemeral-container>
 - configure process namespace sharing for a pod: <https://kubernetes.io/docs/tasks/configure-pod-container/share-process-namespace>
 
