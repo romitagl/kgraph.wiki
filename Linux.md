@@ -51,7 +51,8 @@ rsync -a --delete $EMPTYDIR/ dir_to_be_emptied/
 ### Users
 
 - add user to sudo users: `sudo usermod -a -G sudo <username>`
-- turn off the login banner (message of the day => /etc/motd): `touch ~/.hushlogin` 
+- turn off the login banner (message of the day => /etc/motd): `touch ~/.hushlogin`
+- use “passwd” as a database to get the information of the <username>. It displays the username, user’s id, and folder name: `getent passwd <username>`
 
 ### Grep
 
