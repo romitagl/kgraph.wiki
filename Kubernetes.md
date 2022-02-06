@@ -61,6 +61,18 @@ Official Doc: <https://kubernetes.io/docs/tasks/debug-application-cluster/>
  > - The container runs in the host IPC, Network, and PID namespaces.
  > - The root filesystem of the Node will be mounted at /host.
 
+### Containers
+
+- Check the container capabilities:
+
+```bash
+kubectl exec -it pod -c container -- sh
+grep Cap /proc/1/status
+capsh --decode=00000000a80425fb
+```
+
+More info on the Linux capabilities at: <https://github.com/torvalds/linux/blob/master/include/uapi/linux/capability.h>
+
 ## Images
 
 - list all images in the target namespace: `kubectl get pods -n namespace -o=jsonpath='{range .items[*]}{"\n"}{range .spec.containers[*]}{.image}{end}{end}' | sort`
