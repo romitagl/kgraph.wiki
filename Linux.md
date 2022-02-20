@@ -114,6 +114,11 @@ Modify kernel parameters at runtime.
 - schedule a cron to execute at 2am daily: `0 2 * * * /bin/sh backup.sh`
 - schedule tasks to execute daily: `@daily /scripts/script.sh`
 
+### Network
+
+- verify access to a running webserver on port 80: `nc -vz www.linux.com 80`
+- check if remote file exists: `wget --spider --timeout=10 --tries=1 https://raw.githubusercontent.com/romitagl/kgraph/master/README.md`
+
 ## Scripts
 
 - make the parent process wait for its child:
@@ -161,15 +166,11 @@ if [[ $(wc -l <(echo "$file1") ) !=  $(wc -l <(echo "$file2") ) ]]; then echo "f
 
 # concatenate file2 column to file1 columns
 paste <(echo "$file1") <(echo "$file2")
-```
 
 # the three commands in the following example will all execute, even if the ones preceding them fail:
-```bash
 make ; make install ; make clean
-```
 
 # you may want to abort subsequent commands when an earlier one fails. You can do this using the && (and) operator as in:
-```bash
 make && make install && make clean
 ```
 
