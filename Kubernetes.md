@@ -86,6 +86,16 @@ More info on the Linux capabilities at: <https://github.com/torvalds/linux/blob/
    3. get the secret: `kubectl get secrets gian-token-ghh4l -o yaml`
    4. decode the token section: `echo -n token | base64 -d`
 
+## Helm
+
+- enable autocompletion in Linux (bash): `helm completion bash > /etc/bash_completion.d/helm`
+- search Hub for an ingress controller: `helm search hub ingress`
+- add NGINX to the repositories: `helm repo add ingress-nginx https://kubernetes.github.io/ingress-nginx`
+- pull the latest version: `helm repo update`
+- download the chart: `helm fetch ingress-nginx/ingress-nginx --untar`
+- install the chart: `helm install myingress .`
+
+
 ## ETCD
 
 Note that the examples refer to **etcd** version **3**.
