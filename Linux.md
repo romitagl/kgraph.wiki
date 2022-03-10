@@ -118,6 +118,7 @@ Modify kernel parameters at runtime.
 
 - verify access to a running webserver on port 80: `nc -vz www.linux.com 80`
 - check if remote file exists: `wget --spider --timeout=10 --tries=1 https://raw.githubusercontent.com/romitagl/kgraph/master/README.md`
+- print content to screen: `wget -qO- www.linux.com`
 
 ## Scripts
 
