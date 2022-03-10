@@ -5,7 +5,8 @@
 - create pod spec: `kubectl run podname --image=busybox -o yaml --dry-run=client --command sleep 4800\; > pod.yaml`
 - get pods sorted by creation timestamp: `kubectl get pods --sort-by=.metadata.creationTimestamp`
 - get pods with "Running" status: `kubectl get pods --field-selector=status.phase=Running`
-- get pods with status "!Running": `kubectl get pods --field-selector=status.phase!=Runnig`
+- get pods with status "!Running": `kubectl get pods --field-selector=status.phase!=Running`
+- get container images in a pod (podname): `kubectl get pod podname -o jsonpath='{.spec.containers[].image}{"\n"}'`
 - *DEBUGGING* - get pods with status "!Succeeded": `kubectl get pods --field-selector=status.phase!=Succeeded`
 - force delete: `kubectl delete pod nginx-0 --grace-period=0 --force`
 - after force deleting a pod, it might stay in an Unknown state, so a patch to the API server will delete the entry: `kubectl patch pod nginx-0 -p '{"metadata":{"finalizers":null}}'`
