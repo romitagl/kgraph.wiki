@@ -85,6 +85,11 @@
 ## Machine Learning
 
 * Machine Learning for Beginners - A Curriculum: https://github.com/microsoft/ML-For-Beginners
+* TensorFlow fundamentals: https://docs.microsoft.com/en-gb/learn/paths/tensorflow-fundamentals
+
+### MLOps
+
+* Model management, deployment, lineage, and monitoring with Azure Machine Learning: https://docs.microsoft.com/en-gb/azure/machine-learning/concept-model-management-and-deployment
 
 ## Mac
 
