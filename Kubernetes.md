@@ -6,6 +6,7 @@
 - get pods sorted by creation timestamp: `kubectl get pods --sort-by=.metadata.creationTimestamp`
 - get pods with "Running" status: `kubectl get pods --field-selector=status.phase=Running`
 - get pods with status "!Running": `kubectl get pods --field-selector=status.phase!=Running`
+- get pods with labels env=dev and env=prod: `kubectl get pods -l 'env in (dev,prod)' --show-labels`
 - get container images in a pod (podname): `kubectl get pod podname -o jsonpath='{.spec.containers[].image}{"\n"}'`
 - *DEBUGGING* - get pods with status "!Succeeded": `kubectl get pods --field-selector=status.phase!=Succeeded`
 - force delete: `kubectl delete pod nginx-0 --grace-period=0 --force`
