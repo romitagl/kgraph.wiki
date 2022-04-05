@@ -23,9 +23,7 @@ echo '{
         "name": "developer"
     },
     "spec": {
-        "finalizers": [
-            "kubernetes"
-        ]
+        "finalizers": null
     }
 }' > /tmp/namespace.json
 
