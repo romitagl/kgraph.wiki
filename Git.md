@@ -11,6 +11,7 @@
 ## Commit
 
 - reset last commit: `git reset --soft HEAD~1`
+- show commits where a particular file was changed: `git log --follow -- <filename>`
 
 ## Submodules
 
