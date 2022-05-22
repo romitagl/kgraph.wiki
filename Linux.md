@@ -47,6 +47,25 @@ rsync -a --delete $EMPTYDIR/ dir_to_be_emptied/
 
 - generate ssh keys: `ssh-keygen`
 - copy ssh key to another hosts to login without password: `ssh-copy-id -i .ssh/id_rsa.pub user@target-machine.com`
+- Multiple jumphost config `~/.ssh/ssh_config`:
+
+```text
+Host myserver
+	HostName myserver.example.com
+	User virag
+	IdentityFile /users/virag/keys/myserver-cert.pub
+	ProxyJump jump
+Host bastion
+	#Used because HostName is unreliable as IP address changes frequently
+	HostKeyAlias bastion.example
+	User external
+Host jump
+	HostName jump.example.com
+	User internal
+	IdentityFile /users/virag/keys/jump-cert.pub
+	ProxyJump bastion
+```
+
 
 ### Users
 
