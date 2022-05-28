@@ -89,8 +89,6 @@ Modify kernel parameters at runtime.
 
 - split file in 4G chunks `split -b 4096m CentOS7.tgz CentOS7.tgz-split-`
 - combine splitted file - double question marks(??) match any two-character extension in the file name:	`cat CentOS7.tgz-split-?? > CentOS7.tgz`
-- remove CTRL+M: `sed -e "s/\r//g" file > newfile`
-- convert 01/02/ to JAN/FEB/: `sed -e 's/01/JAN/' -e 's/02/FEB/'`
 - apply command to all files `.h` in the folder: `for file in *.h; do <command> $file; done`
 - append 2nd column from file2 to file1: `paste <(cat file1.txt) <(cat file2.txt | awk '{ print $2}')`
 - print first and seventh field of every line: `awk -F: '{ print $1 $7 }' /etc/passwd`
@@ -102,6 +100,12 @@ Modify kernel parameters at runtime.
 
 Redirection:
 - both stdout and stderr will be dumped into /dev/null: `ls -lR /tmp >& /dev/null`
+
+#### Sed
+
+- remove CTRL+M: `sed -e "s/\r//g" file > newfile`
+- convert 01/02/ to JAN/FEB/: `sed -e 's/01/JAN/' -e 's/02/FEB/'`
+- remove lines with string, (-i) for inline: `sed "/string/d" filename`, case insensitive: `sed "/string/Id" filename`
 
 ### Date
 
