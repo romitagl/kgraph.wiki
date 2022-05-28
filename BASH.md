@@ -45,3 +45,7 @@ echo ''$foo''
 # bar
 ```
 
+## Additional References:
+
+- https://github.com/onceupon/Bash-Oneliner
+
