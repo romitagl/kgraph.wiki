@@ -12,10 +12,18 @@
 - debugging: `pstack <pid>`
 - list services: `systemctl list-units --type=service`
 
+### Resources
+
+- display CPU and IO statistics for devices and partitions (refresh every second): `iostat -x -t 1`
+- print out number of cores/ processors: `nproc --all`
+- display file status (size; access, modify and change time, etc) of a file (e.g. filename.txt): `stat filename.txt`
+- collect and summarize all hardware info of your machine (json output): `lshw -json >report.json`
+
 ### File system
 
 - clone permissions from source folder to destination: `chmod --reference=source destination`
 - find files greater than 10 MB in size and running a command on those files: `find / -size +10M -exec command {} \;`
+- check which file make the device busy on umount: `lsof /mnt/dir`
 - list all files with alphabet in its filename: `ls -l [a-z]*`
 - list all .sh and .py files: `ls *.{sh,py}`
 - empty a big directory (`dir_to_be_emptied`):
@@ -28,6 +36,13 @@
 
 - generate ssh keys: `ssh-keygen`
 - copy ssh key to another hosts to login without password: `ssh-copy-id -i .ssh/id_rsa.pub user@target-machine.com`
+- create a ssh tunnel:
+  ```bash
+  ssh -f -L 9000:targetservername:8088 root@192.168.14.72 -N
+  #-f: run in background; -L: Listen; -N: do nothing
+  #the 9000 of your computer is now connected to the 8088 port of the targetservername through 192.168.14.72
+  #so that you can see the content of targetservername:8088 by entering localhost:9000 from your browser.
+  ```
 - Multiple jumphost config `~/.ssh/ssh_config`:
 
 ```text
@@ -84,6 +99,7 @@ Modify kernel parameters at runtime.
 - Diff creating a patch: `diff -Nur originalfile newfile > patchfile`
 - Apply the patch: `patch -p1 < patchfile`. Note, the `--dry-run` option can be used.
 - Diff compressed files: `zdiff file1.txt.gz file2.txt.gz`, `bzdiff` is associated with bzip2, and `xzdiff` associated with xz
+- find common/differing lines: `comm -12 fileA fileB`
 
 ### Utils
 
@@ -97,6 +113,7 @@ Modify kernel parameters at runtime.
 - rename all *.bak file as *.txt: `rename .bak .txt *.bak`
 - convert mystring to uppercase: `echo mystring | tr “[a-z]” “[A-Z]”` or `echo mystring | tr “[:lower:]” “[:upper:]”`
 - copy file while converting characters to upper-case: `dd if=/tmp/group of=/tmp/GROUP conv=ucase`
+- remove newline: `tr --delete '\n' <input.txt >output.txt`
 
 Redirection:
 - both stdout and stderr will be dumped into /dev/null: `ls -lR /tmp >& /dev/null`
@@ -121,21 +138,20 @@ Redirection:
 - schedule a cron to execute at 2am daily: `0 2 * * * /bin/sh backup.sh`
 - schedule tasks to execute daily: `@daily /scripts/script.sh`
 
-### Network
+## Network
 
 - verify access to a running webserver on port 80: `nc -vz www.linux.com 80`
 - check if remote file exists: `wget --spider --timeout=10 --tries=1 https://raw.githubusercontent.com/romitagl/kgraph/master/README.md`
 - print content to screen: `wget -qO- www.linux.com`
 
-
-## Curl
+### Curl
 
 - post data from file: `curl -X POST localhost:8080/admin/schema -d '@schema.graphql'`
 - authentication: `curl -u user:pass -O ftp://remote_url/file-to-download.zip`
 - download file (e.g. Amazon CLI): `curl -L "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"`
 - get with parameters: `curl -G --data-urlencode "key=value" --data-urlencode "key2=value2"  http://localhost:8000/endpoint`
 
-## Wget
+### Wget
 
 - follow original filename: `wget --content-disposition $url`
 
@@ -202,6 +218,95 @@ set tabstop=2
 - `sudo tcpdump -i eth0 'tcp port 8080' -nnvXSs 0`
 - `sudo tcpdump -i lo -s 65535 -A port 8080 -w /tmp/trace.cap`
 - `tcpdump -i eth0 dst platform.clickatell.com`
+
+### screen
+
+```bash
+# Create session and attach:
+screen
+
+# Create a screen and name it 'test'
+screen -S test
+
+# Detached session foo:
+screen: ^a^d
+
+# List sessions:
+screen -ls
+
+# Attach last session:
+screen -r
+
+# Attach to session foo:
+screen -r foo
+
+# Kill session foo:
+screen -r foo -X quit
+
+# Scroll:
+# Hit your screen prefix combination (C-a / control+A), then hit Escape.
+# Move up/down with the arrow keys (↑ and ↓).  
+
+# Redirect output of an already running process in Screen:
+# (C-a / control+A), then hit 'H'  
+
+# Store screen output for Screen:
+# Ctrl+A, Shift+H  
+# You will then find a screen.log file under current directory.  
+```
+
+### tumx
+
+```bash
+# Create session and attach:
+tmux
+
+# Attach to session foo:
+tmux attach -t foo
+
+# Detached session foo:
+^bd
+
+# List sessions:
+tmux ls
+
+# Attach last session:
+tmux attach
+
+# Kill session foo:
+tmux kill-session -t foo
+
+# Create detached session foo:
+tmux new -s foo -d
+
+# Send command to all panes in tmux:
+Ctrl-B
+:setw synchronize-panes
+
+# Some tmux pane control commands:
+Ctrl-B
+#   Panes (splits), Press Ctrl+B, then input the following symbol:
+#   %  horizontal split
+#   "  vertical split
+#   o  swap panes
+#   q  show pane numbers
+#   x  kill pane
+#   space - toggle between layouts
+
+#   Distribute Vertically (rows):
+select-layout even-vertical
+#   or
+Ctrl+b, Alt+2
+
+# Distribute horizontally (columns):
+select-layout even-horizontal
+#   or
+Ctrl+b, Alt+1
+
+# Scroll
+Ctrl-b then \[ then you can use your normal navigation keys to scroll around.
+Press q to quit scroll mode.
+```
 
 ## Docker
 
