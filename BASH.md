@@ -45,6 +45,116 @@ echo ''$foo''
 # bar
 ```
 
+## Scripts
+
+- make the parent process wait for its child:
+
+```bash
+sleep 30 &
+wait $!
+```
+
+- multiline text file:
+
+```bash
+cat << EOF > file.txt
+this is
+a text
+file
+EOF
+```
+
+- iterate all lines of a file:
+
+```bash
+while read p; do
+  echo $p
+done <file.txt
+```
+
+- for loop: `for i in {1..3}; do echo 'hello'; done`
+
+- append column from file2 to file1:
+
+```bash
+#!/bin/bash
+
+if [[ $# != 2 ]]; then echo "expected 2 input files"; exit 1; fi
+
+printf "params: %s\n" $*
+
+file1=$(sort $1)
+# take only 2nd column
+file2=$(sort $2 | awk '{ print $2}')
+
+# check that files have the same line count
+if [[ $(wc -l <(echo "$file1") ) !=  $(wc -l <(echo "$file2") ) ]]; then echo "files lines n. mismatch"; exit 1; fi
+
+# concatenate file2 column to file1 columns
+paste <(echo "$file1") <(echo "$file2")
+
+# the three commands in the following example will all execute, even if the ones preceding them fail:
+make ; make install ; make clean
+
+# you may want to abort subsequent commands when an earlier one fails. You can do this using the && (and) operator as in:
+make && make install && make clean
+```
+
+Bash provides a set of file conditionals, that can be used with the if statement, including those in the table:
+* `-e` checks if the file exists.
+* `-d` checks if the file is a directory.
+* `-f` checks if the file is a regular file (i.e. not a symbolic link, device node, directory, etc.)
+* `-s` checks if the file is of non-zero size.
+
+### IF
+
+```bash
+# if and else loop for string matching
+if [[ "$c" == "read" ]]; then outputdir="seq"; else outputdir="write" ; fi
+
+# Test if myfile contains the string 'test':
+if grep -q hello myfile; then echo -e "file contains the string!" ; fi
+
+# Test if mydir is a directory, change to it and do other stuff:
+if cd mydir; then
+  echo 'some content' >myfile
+else
+  echo >&2 "Fatal error. This script requires mydir."
+fi
+
+# if variable is null
+if [ ! -s "myvariable" ]; then echo -e "variable is null!" ; fi
+#True of the length if "STRING" is zero.
+
+# Using test command (same as []), to test if the length of variable is nonzero
+test -n "$myvariable" && echo myvariable is "$myvariable" || echo myvariable is not set
+
+# Test if file exist
+if [ -e 'filename' ]
+then
+  echo -e "file exists!"
+fi
+
+# Test if file exist but also including symbolic links:
+if [ -e myfile ] || [ -L myfile ]
+then
+  echo -e "file exists!"
+fi
+
+# Test if the value of x is greater or equal than 5
+if [ "$x" -ge 5 ]; then echo -e "greater or equal than 5!" ; fi
+
+# Test if the value of x is greater or equal than 5, in bash/ksh/zsh:
+if ((x >= 5)); then echo -e "greater or equal than 5!" ; fi
+
+# Use (( )) for arithmetic operation
+if ((j==u+2)); then echo -e "j==u+2!!" ; fi
+
+# Use [[ ]] for comparison
+if [[ $age -gt 21 ]]; then echo -e "forever 21!!" ; fi
+
+```
+
 ## Additional References:
 
 - https://github.com/onceupon/Bash-Oneliner
