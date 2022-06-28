@@ -25,6 +25,8 @@
 * Free Course: https://www.udemy.com/course/learn-devops/learn/lecture/10642018
 * Prometheus: https://github.com/in4it/prometheus-course
 * Docker: https://docs.microsoft.com/en-us/visualstudio/docker/tutorials/image-building-best-practices
+* Additional resources to explore:
+  - https://developers.redhat.com/articles/2022/04/05/automate-cicd-pull-requests-argo-cd-applicationsets#automate_builds_in_a_ci_cd_pipeline
 
 ### Kubernetes
 
