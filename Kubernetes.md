@@ -13,6 +13,8 @@
 - after force deleting a pod, it might stay in an Unknown state, so a patch to the API server will delete the entry: `kubectl patch pod nginx-0 -p '{"metadata":{"finalizers":null}}'`
 
 - check the resources section within the pod’s spec.containers: `kubectl explain pod.spec.containers.resources`
+- update resources of a container in a deployment: `kubectl set resources deployment/nginx-deployment -c=nginx --limits=cpu=200m,memory=512Mi`
+
 - force deletion of a stuck namespace (in this case `developer`):
 
 ```bash
