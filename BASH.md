@@ -158,4 +158,5 @@ if [[ $age -gt 21 ]]; then echo -e "forever 21!!" ; fi
 ## Additional References:
 
 - https://github.com/onceupon/Bash-Oneliner
+- https://github.com/tldr-pages/tldr
 
