@@ -31,6 +31,7 @@
   EMPTYDIR=$(mktemp -d)
   rsync -a --delete $EMPTYDIR/ dir_to_be_emptied/
   ```
+- replace symbolic links with a deep copy of the file: `find ./ -type l -exec sh -c 'cp --remove-destination $(readlink "{}") "{}"' \;`
 
 ### SSH
 
