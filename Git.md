@@ -13,6 +13,12 @@
 - reset last commit: `git reset --soft HEAD~1`
 - show commits where a particular file was changed: `git log --follow -- <filename>`
 
+## Clone
+
+- avoid "Are you sure you want to continue connecting (yes/no)?": `git clone -c core.sshCommand='ssh -o "StrictHostKeyChecking=no" -o "UserKnownHostsFile=/dev/null"' git@github.com:romitagl/kgraph.git`
+ 
+  or: `git config core.sshCommand "ssh -i /root/.ssh/id_rsa -o 'IdentitiesOnly yes'"`
+
 ## Submodules
 
 - adding an existing Git repository as a submodule of the repository that we’re working on: `git submodule add <git-repository> [folder-name]`
