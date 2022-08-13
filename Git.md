@@ -8,6 +8,10 @@
 - delete a local Git tag: `git tag -d <tag_name>`
 - list tags: `git tag -l`
 
+## Push
+
+- all first-time push on new branches will automatically set the default upstream: `git config --global push.autoSetupRemote true`
+
 ## Commit
 
 - reset last commit: `git reset --soft HEAD~1`
