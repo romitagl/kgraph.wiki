@@ -14,6 +14,46 @@
 - get the length of a string: `${#string}`
 - to replace characters (example a space ' ' with the url encoded version '%20') in the *TEST* variable: `"${TEST// /%20}"`. More complete example: `export TEST="a b c"; echo "${TEST// /%20}"`
 - change the case of the string stored in the variable to lowercase: `echo ${string,,}`
+- String Conditions:
+  - Equal: `[[ STRING == STRING ]]`
+  - Not Equal: `[[ STRING != STRING ]]`
+  - Empty string: `[[ -z STRING ]]`
+  - Not empty string: `[[ -n STRING ]]`
+  - Regular expression match: `[[ STRING =~ STRING ]]`
+
+## File Conditions
+
+Bash provides a set of file conditionals, that can be used with the if statement, including those in the table:
+* `-e` checks if the file exists.
+* `-d` checks if the file is a directory.
+* `-f` checks if the file is a regular file (i.e. not a symbolic link, device node, directory, etc.)
+* `-s` checks if the file is of non-zero size.
+
+- Is a file: `[[-f FILE]]`
+- Is a directory: `[[ -d FILE ]]`
+- Exists: `[[ -e FILE ]]`
+- Is readable, Writable, executable: `[[ -r -w -x FILE ]]`
+- Is symbolic link: `[[ -h FILE ]]`
+
+## Conditionals
+
+```bash
+if [[ $a -gt 4 ]]; then
+  echo "$a is greater than 4"
+elif [[ $a -lt 4 ]]; then
+  echo "$a less than 4"
+else
+  echo "$a is equal 4"
+fi
+```
+
+## Numeric Conditions
+
+- Equal: `[[ NUM -eq NUM ]]`
+- Not equal: `[[ NUM -ne NUM ]]`
+- Less than: `[[ NUM -lt NUM ]]`
+- Less than or equal to: `[[ NUM -le NUM a]]`
+- Greater than ore qual to: `[[NUM-gtNUM]] [[NUM-geNUM]]`
 
 ## Debugging
 
@@ -99,12 +139,6 @@ make ; make install ; make clean
 # you may want to abort subsequent commands when an earlier one fails. You can do this using the && (and) operator as in:
 make && make install && make clean
 ```
-
-Bash provides a set of file conditionals, that can be used with the if statement, including those in the table:
-* `-e` checks if the file exists.
-* `-d` checks if the file is a directory.
-* `-f` checks if the file is a regular file (i.e. not a symbolic link, device node, directory, etc.)
-* `-s` checks if the file is of non-zero size.
 
 ### IF
 
