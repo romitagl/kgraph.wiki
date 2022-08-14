@@ -251,6 +251,12 @@ Kubernetes does not have cluster-wide logging yet. Instead, another CNCF project
 
 - Kubernetes Deployment: https://docs.fluentd.org/container-deployment/kubernetes
 
+## Metrics
+
+- USE method: captures Utilization, Saturation, and Errors (USE) for each of the resources your application uses.
+- RED method: captures the Rate, Errors, and Durations of requests that the service handles. The RED method can be better suited for online services.
+- Four Golden Signals: Google suggests you measure four critical signals for every service (Latency, Traffic, Errors, and Saturation).
+
 ## Networking
 
 Tim Hockin, one of the lead Kubernetes developers, has created a very useful [slide deck](https://speakerdeck.com/thockin/illustrated-guide-to-kubernetes-networking) to understand the Kubernetes networking.
