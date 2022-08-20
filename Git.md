@@ -24,6 +24,12 @@
 
 - reset last commit: `git reset --soft HEAD~1`
 - show commits where a particular file was changed: `git log --follow -- <filename>`
+- squash all commits on `master`:
+```bash
+git reset --soft id-of-first-revision-of-master
+git commit --amend -m "single commit for master"
+git push --force
+```
 
 ## Clone
 
