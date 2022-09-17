@@ -27,6 +27,8 @@
 * Docker: https://docs.microsoft.com/en-us/visualstudio/docker/tutorials/image-building-best-practices
 * Additional resources to explore:
   - https://developers.redhat.com/articles/2022/04/05/automate-cicd-pull-requests-argo-cd-applicationsets#automate_builds_in_a_ci_cd_pipeline
+* CI/CD: [Dagger](https://docs.dagger.io/) is a portable devkit for CI/CD pipelines that helps you build powerful CI/CD pipelines quickly, then run them anywhere. Developed in the open by the creators of Docker.
+* CUE - Configuration Language: [CUE](https://cuelang.org/docs/about/) is an open-source data validation language and inference engine.
 
 ### Kubernetes
 
@@ -52,6 +54,10 @@
 ### Containers
 
 * Install runtime (for Kubernetes): https://kubernetes.io/docs/setup/production-environment/container-runtimes/
+
+## Workflow Orchestration
+
+* [Flyte](https://flyte.org/): The Workflow Automation Platform for Complex, Mission-Critical Data and Machine Learning Processes at Scale
 
 ## Programming
 
