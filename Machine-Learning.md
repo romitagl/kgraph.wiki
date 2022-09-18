@@ -17,3 +17,7 @@
 
 - deep face analysis library: https://insightface.ai, https://github.com/deepinsight/insightface
 
+## Image generation
+
+- [Stable Diffusion](https://github.com/CompVis/stable-diffusion): an image generation model that takes a text prompt and produces an image. Stable Diffusion can be freely downloaded.
+- [DALL·E](https://openai.com/dall-e-2/): DALL·E 2 is an AI system that can create realistic images and art from a description in natural language.
