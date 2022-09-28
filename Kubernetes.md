@@ -261,6 +261,14 @@ Kubernetes does not have cluster-wide logging yet. Instead, another CNCF project
 
 Tim Hockin, one of the lead Kubernetes developers, has created a very useful [slide deck](https://speakerdeck.com/thockin/illustrated-guide-to-kubernetes-networking) to understand the Kubernetes networking.
 
+## Clusters Federation
+
+- [KubeFed](https://github.com/kubernetes-sigs/kubefed): Kubernetes Cluster Federation allows you to coordinate the configuration of multiple Kubernetes clusters from a single set of APIs in a hosting cluster.
+- [multicluster-scheduler](https://github.com/admiraltyio/admiralty): Admiralty is a system of Kubernetes controllers that intelligently schedules workloads across clusters.
+- [Cilium Multi-cluster](https://cilium.io/blog/2019/03/12/clustermesh/): Cilium's multi-cluster implementation - ClusterMesh.
+- [Virtual Kubelet](https://virtual-kubelet.io): Virtual Kubelet is an open-source implementation that masquerades as a kubelet.
+
+This allows Kubernetes nodes to be backed by Virtual Kubelet [providers](https://virtual-kubelet.io/docs/providers) such as serverless cloud container platforms
 
 ## Additional Resources
 
