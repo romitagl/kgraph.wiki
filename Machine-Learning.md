@@ -21,3 +21,11 @@
 
 - [Stable Diffusion](https://github.com/CompVis/stable-diffusion): an image generation model that takes a text prompt and produces an image. Stable Diffusion can be freely downloaded.
 - [DALL·E](https://openai.com/dall-e-2/): DALL·E 2 is an AI system that can create realistic images and art from a description in natural language.
+
+## Transformers
+
+- [Transformers-Tutorials](https://github.com/NielsRogge/Transformers-Tutorials): Demos made with the [Transformers library](https://github.com/huggingface/transformers) by 🤗 HuggingFace
+
+## Infrastructure
+
+- [META’S AI PERFORMANCE PROFILING](https://pytorch.org/blog/performance-debugging-of-production-pytorch-models-at-meta/?utm_source=organic_social&utm_medium=twitter&utm_campaign=performance_debugging): Performance tuning for PyTorch in production environments
