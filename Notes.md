@@ -101,6 +101,10 @@
 
 * Model management, deployment, lineage, and monitoring with Azure Machine Learning: https://docs.microsoft.com/en-gb/azure/machine-learning/concept-model-management-and-deployment
 
+## Web 3.0
+
+- [Odysee](https://odysee.com): Odysee is a video sharing platform that runs on the LBRY decentralized blockchain, which allows creators to earn tokens without being censored or controlled by a central authority.
+
 ## Mac
 
 * Homebrew The Missing Package Manager for macOS: https://brew.sh
