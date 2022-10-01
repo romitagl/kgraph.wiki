@@ -12,7 +12,7 @@
 * Design Diagrams: https://diagrams.mingrammer.com/
 * UML Diagrams: https://plantuml.com/
 * API Best Practices: https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
-* (FastAPI)[https://github.com/tiangolo/fastapi]: FastAPI is a modern, fast (high-performance), web framework for building APIs 
+* [FastAPI](https://github.com/tiangolo/fastapi): FastAPI is a modern, fast (high-performance), web framework for building APIs 
 * Kubernetes API Conventions: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
 * Data Lake: https://azure.github.io/Storage/docs/analytics/hitchhikers-guide-to-the-datalake/
 
