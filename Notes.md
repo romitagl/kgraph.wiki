@@ -28,6 +28,7 @@
 * Free Course: https://www.udemy.com/course/learn-devops/learn/lecture/10642018
 * Prometheus: https://github.com/in4it/prometheus-course
 * Docker: https://docs.microsoft.com/en-us/visualstudio/docker/tutorials/image-building-best-practices
+* Best practices for writing Dockerfiles: https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
 * Additional resources to explore:
   - https://developers.redhat.com/articles/2022/04/05/automate-cicd-pull-requests-argo-cd-applicationsets#automate_builds_in_a_ci_cd_pipeline
 * CI/CD: [Dagger](https://docs.dagger.io/) is a portable devkit for CI/CD pipelines that helps you build powerful CI/CD pipelines quickly, then run them anywhere. Developed in the open by the creators of Docker.
