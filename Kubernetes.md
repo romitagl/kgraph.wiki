@@ -270,6 +270,10 @@ Tim Hockin, one of the lead Kubernetes developers, has created a very useful [sl
 
 This allows Kubernetes nodes to be backed by Virtual Kubelet [providers](https://virtual-kubelet.io/docs/providers) such as serverless cloud container platforms
 
+## Stateful workloads
+
+- [PostgreSQL Operator](https://stackgres.io): StackGres is a stack of software components built on standard Postgres. With Patroni for high availability, connection pooling, automated backups, monitoring, centralized logging, and a fully-featured management web console
+
 ## Additional Resources
 
 - SDK for rapidly building and publishing Kubernetes APIs in Go: https://kubebuilder.io/
