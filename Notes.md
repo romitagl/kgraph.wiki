@@ -9,8 +9,6 @@
 ## SW Design
 
 * Twelve-factor application principles: https://12factor.net
-* Design Diagrams: https://diagrams.mingrammer.com/
-* UML Diagrams: https://plantuml.com/
 * API Best Practices: https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
 * [HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status): HTTP response status codes indicate whether a specific request has been successfully completed. Responses are grouped in five classes
 * [FastAPI](https://github.com/tiangolo/fastapi): FastAPI is a modern, fast (high-performance), web framework for building APIs 
@@ -18,6 +16,18 @@
 * Data Lake: https://azure.github.io/Storage/docs/analytics/hitchhikers-guide-to-the-datalake/
 * AI Products Design: [Catalog of requirements for AI products](https://github.com/ttzt/catalog_of_requirements_for_ai_products)
 * MLOps: [Awesome MLOps](https://github.com/visenger/awesome-mlops)
+
+### Diagrams
+
+* Diagramming with diagrams.net/draw.io:
+  - https://www.diagrams.net/doc/
+  - https://www.diagrams.net/features
+  - https://www.diagrams.net/example-diagrams
+  - Cloud Infrastructure example: https://viewer.diagrams.net/index.html?lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fjgraph%2Fdrawio-diagrams%2Fdev%2Ftemplates%2Fcloud%2Faws_10.xml
+* Online whiteboard: https://sketch.diagrams.net/
+* Design Diagrams: https://diagrams.mingrammer.com/
+* UML Diagrams: https://plantuml.com/
+
 
 ### Message Queues
 
