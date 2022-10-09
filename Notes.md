@@ -14,8 +14,6 @@
 * [FastAPI](https://github.com/tiangolo/fastapi): FastAPI is a modern, fast (high-performance), web framework for building APIs 
 * Kubernetes API Conventions: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
 * Data Lake: https://azure.github.io/Storage/docs/analytics/hitchhikers-guide-to-the-datalake/
-* AI Products Design: [Catalog of requirements for AI products](https://github.com/ttzt/catalog_of_requirements_for_ai_products)
-* MLOps: [Awesome MLOps](https://github.com/visenger/awesome-mlops)
 
 ### Diagrams
 
@@ -28,6 +26,10 @@
 * Design Diagrams: https://diagrams.mingrammer.com/
 * UML Diagrams: https://plantuml.com/
 
+## AI/ML
+
+* AI Products Design: [Catalog of requirements for AI products](https://github.com/ttzt/catalog_of_requirements_for_ai_products)
+* MLOps: [Awesome MLOps](https://github.com/visenger/awesome-mlops)
 
 ### Message Queues
 
