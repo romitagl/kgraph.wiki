@@ -97,7 +97,6 @@ More info on the Linux capabilities at: <https://github.com/torvalds/linux/blob/
 - download the chart: `helm fetch ingress-nginx/ingress-nginx --untar`
 - install the chart: `helm install myingress .`
 
-
 ## ETCD
 
 Note that the examples refer to **etcd** version **3**.
@@ -107,6 +106,12 @@ Note that the examples refer to **etcd** version **3**.
 
 - Delete a key (example `/registry/your-key`):
 `ETCDCTL_API=3 etcdctl --endpoints 127.0.0.1:2379 --cacert /etc/kubernetes/pki/etcd/ca.crt --cert /etc/kubernetes/pki/etcd/server.crt --key /etc/kubernetes/pki/etcd/server.key del /registry/your-key`
+
+### Metrics
+
+- Official metrics Documentation: https://github.com/coreos/etcd/blob/v3.2.17/Documentation/metrics.md
+- Getting Access to etcd Metrics: https://blog.freshtracks.io/a-deep-dive-into-kubernetes-metrics-part-5-etcd-metrics-6502693fa58
+
 
 ## Schedule Pods on preferred nodes
 
