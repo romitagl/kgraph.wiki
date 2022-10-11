@@ -9,11 +9,14 @@
 ## SW Design
 
 * Twelve-factor application principles: https://12factor.net
+* Data Lake: https://azure.github.io/Storage/docs/analytics/hitchhikers-guide-to-the-datalake/
+
+### API 
+
 * API Best Practices: https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
 * [HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status): HTTP response status codes indicate whether a specific request has been successfully completed. Responses are grouped in five classes
 * [FastAPI](https://github.com/tiangolo/fastapi): FastAPI is a modern, fast (high-performance), web framework for building APIs 
 * Kubernetes API Conventions: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
-* Data Lake: https://azure.github.io/Storage/docs/analytics/hitchhikers-guide-to-the-datalake/
 
 ### Diagrams
 
@@ -121,13 +124,6 @@
 ## Web 3.0
 
 - [Odysee](https://odysee.com): Odysee is a video sharing platform that runs on the LBRY decentralized blockchain, which allows creators to earn tokens without being censored or controlled by a central authority.
-
-## Mac
-
-* Homebrew The Missing Package Manager for macOS: https://brew.sh
-* System emulator and virtual machine host for iOS and macOS based off of QEMU. Allows you to run Windows, Linux, and more on Mac, iPhone, and iPad: https://github.com/utmapp/UTM
-* To set **bash** as the default shell on your Mac: `chsh -s /bin/bash`
-* To set **zsh** as the default shell on your Mac: `chsh -s /bin/zsh`
 
 ## Tools
 
