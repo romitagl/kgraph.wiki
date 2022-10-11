@@ -313,7 +313,7 @@ Press q to quit scroll mode.
 
 ## Docker
 
-- run as non root user: `sudo groupadd docker; sudo usermod -aG docker $USER`
+- run as non root user: `sudo groupadd docker; sudo usermod -aG docker $USER; newgrp docker`
 - remove unused data: `docker system prune -a`
 - remove all unused local volumes: `docker volume prune -f`
 - remove dangling images: `docker rmi $(docker images --filter "dangling=true" -q --no-trunc)`
