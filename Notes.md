@@ -50,6 +50,7 @@
   - https://developers.redhat.com/articles/2022/04/05/automate-cicd-pull-requests-argo-cd-applicationsets#automate_builds_in_a_ci_cd_pipeline
 * CI/CD: [Dagger](https://docs.dagger.io/) is a portable devkit for CI/CD pipelines that helps you build powerful CI/CD pipelines quickly, then run them anywhere. Developed in the open by the creators of Docker.
 * CUE - Configuration Language: [CUE](https://cuelang.org/docs/about/) is an open-source data validation language and inference engine.
+* [Configure Terraform in Azure Cloud Shell with Bash](https://learn.microsoft.com/en-us/azure/developer/terraform/get-started-cloud-shell-bash?tabs=bash)
 
 ### Kubernetes
 
