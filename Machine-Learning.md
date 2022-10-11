@@ -26,6 +26,11 @@
 
 - [Transformers-Tutorials](https://github.com/NielsRogge/Transformers-Tutorials): Demos made with the [Transformers library](https://github.com/huggingface/transformers) by 🤗 HuggingFace
 
+## Model explainability
+
+- LIME: Local Interpretable Model-agnostic Explanations. It is an explanation technique that interprets an individual prediction locally.
+- SHAP: Shapley Additive Explanations. The key idea of SHAP is to calculate the Shapley values for each feature of the sample to be interpreted, where each Shapley value represents the impact that the feature to which it is associated, generates in the prediction.
+
 ## Infrastructure
 
 - [META’S AI PERFORMANCE PROFILING](https://pytorch.org/blog/performance-debugging-of-production-pytorch-models-at-meta/?utm_source=organic_social&utm_medium=twitter&utm_campaign=performance_debugging): Performance tuning for PyTorch in production environments
