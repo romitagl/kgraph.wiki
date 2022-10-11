@@ -6,6 +6,11 @@
 
 - [PyCaret](https://pycaret.org/): PyCaret is an open-source, low-code machine learning library in Python that automates machine learning workflows. It is an end-to-end machine learning and model management tool that exponentially speeds up the experiment cycle and makes you more productive.
 
+## Testing
+
+- Testing Machine Learning Systems: https://madewithml.com/courses/mlops/testing/?utm_campaign=ml4devs-newsletter&utm_medium=email&utm_source=Revue+newsletter
+- Effective testing for machine learning systems: https://www.jeremyjordan.me/testing-ml/?utm_campaign=ml4devs-newsletter&utm_medium=email&utm_source=Revue%20newsletter
+
 ## Deep Learning
 
 - Intro to Deep Learning: https://www.kaggle.com/learn/intro-to-deep-learning?utm_campaign=Machine%20Learning%20for%20Developers&utm_medium=email&utm_source=Revue%20newsletter
