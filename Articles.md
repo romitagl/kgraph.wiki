@@ -6,4 +6,5 @@
 
 ## Work
 
+- Interview the interviewer: https://github.com/readme/guides/technical-interviews
 - Good work: https://www.robinrendle.com/notes/work-ethics/
