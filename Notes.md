@@ -92,6 +92,7 @@
 * Awesome Vue: https://github.com/vuejs/awesome-vue
 * React vs Vue: https://flatlogic.com/blog/vue-vs-react-what-is-easier-what-is-trending-detailed-guide-with-all-2021/
 * Front-end development toolkit: https://www.fetoolkit.io/
+* [Astro](https://astro.build): Astro is an all-in-one web framework for building fast, content-focused websites.
 
 #### Libraries
 
