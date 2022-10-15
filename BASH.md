@@ -94,6 +94,24 @@ sleep 30 &
 wait $!
 ```
 
+- display animation until a specific time-consuming task completes:
+
+```bash
+#!/bin/bash
+sleep 5 &
+pid=$!
+frames="/ | \\ -"
+while kill -0 $pid 2&>1 > /dev/null;
+do
+    for frame in $frames;
+    do
+        printf "\r$frame Loading..." 
+        sleep 0.5
+    done
+done
+printf "\n"
+```
+
 - multiline text file:
 
 ```bash
@@ -113,6 +131,25 @@ done <file.txt
 ```
 
 - for loop: `for i in {1..3}; do echo 'hello'; done`
+
+- parallel command executions:
+
+```bash
+#!/bin/bash
+function task1() {
+    echo "Running task1..."
+    sleep 5
+}
+function task2() {
+    echo "Running task2..."
+    sleep 5
+}
+task1 &
+task2 &
+# keep the script instance active until background jobs complete their execution
+wait
+echo "All done!"
+```
 
 - append column from file2 to file1:
 
@@ -187,6 +224,26 @@ if ((j==u+2)); then echo -e "j==u+2!!" ; fi
 # Use [[ ]] for comparison
 if [[ $age -gt 21 ]]; then echo -e "forever 21!!" ; fi
 
+```
+
+## Terminal Output Text Styles
+
+The `tput` Unix program offers commands to control the current terminal screen. It provides commands to change the terminal cursor position, retrieve terminal information, and change text styles.
+
+Example that prints different text styles:
+
+```bash
+#!/bin/bash
+bold=$(tput bold)
+underline=$(tput smul)
+italic=$(tput sitm)
+info=$(tput setaf 2)
+error=$(tput setaf 160)
+warn=$(tput setaf 214)
+reset=$(tput sgr0)
+echo "${info}INFO${reset}: This is an ${bold}info${reset} message"
+echo "${error}ERROR${reset}: This is an ${underline}error${reset} message"
+echo "${warn}WARN${reset}: This is a ${italic}warning${reset} message"
 ```
 
 ## Additional References:
