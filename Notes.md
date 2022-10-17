@@ -29,11 +29,6 @@
 * Design Diagrams: https://diagrams.mingrammer.com/
 * UML Diagrams: https://plantuml.com/
 
-## AI/ML
-
-* AI Products Design: [Catalog of requirements for AI products](https://github.com/ttzt/catalog_of_requirements_for_ai_products)
-* MLOps: [Awesome MLOps](https://github.com/visenger/awesome-mlops)
-
 ### Message Queues
 
 * Theory: https://sudhir.io/the-big-little-guide-to-message-queues/?utm_source=programmingdigest&utm_medium=email&utm_campaign=401
@@ -113,14 +108,17 @@
 
 * https://docs.microsoft.com/en-us/learn/modules/intro-to-python/
 
-## Machine Learning
+## AI/ML
 
 * Machine Learning for Beginners - A Curriculum: https://github.com/microsoft/ML-For-Beginners
 * TensorFlow fundamentals: https://docs.microsoft.com/en-gb/learn/paths/tensorflow-fundamentals
+* AI Products Design: [Catalog of requirements for AI products](https://github.com/ttzt/catalog_of_requirements_for_ai_products)
 
 ### MLOps
 
 * Model management, deployment, lineage, and monitoring with Azure Machine Learning: https://docs.microsoft.com/en-gb/azure/machine-learning/concept-model-management-and-deployment
+* MLOps: [Awesome MLOps](https://github.com/visenger/awesome-mlops)
+* Operationalizing Machine Learning: An Interview Study: https://arxiv.org/pdf/2209.09125.pdf
 
 ## Web
 
