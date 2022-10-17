@@ -71,9 +71,21 @@
 
 * Install runtime (for Kubernetes): https://kubernetes.io/docs/setup/production-environment/container-runtimes/
 
-## Workflow Orchestration
+### Workflow Orchestration
 
 * [Flyte](https://flyte.org/): The Workflow Automation Platform for Complex, Mission-Critical Data and Machine Learning Processes at Scale
+
+## AI/ML
+
+* Machine Learning for Beginners - A Curriculum: https://github.com/microsoft/ML-For-Beginners
+* TensorFlow fundamentals: https://docs.microsoft.com/en-gb/learn/paths/tensorflow-fundamentals
+* AI Products Design: [Catalog of requirements for AI products](https://github.com/ttzt/catalog_of_requirements_for_ai_products)
+
+### MLOps
+
+* Model management, deployment, lineage, and monitoring with Azure Machine Learning: https://docs.microsoft.com/en-gb/azure/machine-learning/concept-model-management-and-deployment
+* MLOps: [Awesome MLOps](https://github.com/visenger/awesome-mlops)
+* Operationalizing Machine Learning: An Interview Study: https://arxiv.org/pdf/2209.09125.pdf
 
 ## Programming
 
@@ -107,18 +119,6 @@
 ### Python
 
 * https://docs.microsoft.com/en-us/learn/modules/intro-to-python/
-
-## AI/ML
-
-* Machine Learning for Beginners - A Curriculum: https://github.com/microsoft/ML-For-Beginners
-* TensorFlow fundamentals: https://docs.microsoft.com/en-gb/learn/paths/tensorflow-fundamentals
-* AI Products Design: [Catalog of requirements for AI products](https://github.com/ttzt/catalog_of_requirements_for_ai_products)
-
-### MLOps
-
-* Model management, deployment, lineage, and monitoring with Azure Machine Learning: https://docs.microsoft.com/en-gb/azure/machine-learning/concept-model-management-and-deployment
-* MLOps: [Awesome MLOps](https://github.com/visenger/awesome-mlops)
-* Operationalizing Machine Learning: An Interview Study: https://arxiv.org/pdf/2209.09125.pdf
 
 ## Web
 
