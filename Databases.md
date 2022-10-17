@@ -48,3 +48,29 @@ pg_ctl stop
 # Start
 pg_ctl start
 ```
+
+# MySQL
+
+## Take dump
+
+- Take a dump of `dbname` connecting to `hostname`: `mysqldump -h hostname -P 3306 --hex-blob --single-transaction -u root dbname > /path-to-dump-$(date +"%Y-%m-%d").sql`
+
+## Errors management
+
+- Access denied for user 'root' (using password: NO)
+
+```bash
+mysql -u root
+# ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '';
+# use mysql
+INSERT INTO mysql.user(user,ssl_cipher,x509_issuer,x509_subject,authentication_string,host) VALUES ('root','','','','','%');
+SELECT user,authentication_string,plugin,host FROM mysql.user;
+SELECT `User`, `Grant_priv` FROM `mysql`.`user` WHERE `User` = 'root';
+UPDATE `mysql`.`user` SET `Grant_priv` = 'Y' WHERE `User` = 'root';
+FLUSH PRIVILEGES;
+# replace dbname with the target database
+GRANT ALL PRIVILEGES ON `dbname`.* TO root;
+GRANT ALL PRIVILEGES ON `dbname`.* TO 'root'@'%';
+```
+
+- enable utf8mb4 Character Set (4-Byte UTF-8 Unicode Encoding) on `tablename` and `column`: `ALTER TABLE tablename MODIFY column VARCHAR(384) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;`
