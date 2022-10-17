@@ -38,6 +38,10 @@
 
 - deep face analysis library: https://insightface.ai, https://github.com/deepinsight/insightface
 
+## Automatic Speech Recognition
+
+- [OpenAI's Whisper](https://huggingface.co/openai/whisper-base)
+
 ## Image generation
 
 - [Stable Diffusion](https://github.com/CompVis/stable-diffusion): an image generation model that takes a text prompt and produces an image. Stable Diffusion can be freely downloaded.
