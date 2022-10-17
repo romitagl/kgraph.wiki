@@ -40,7 +40,7 @@
 
 ## Automatic Speech Recognition
 
-- [OpenAI's Whisper](https://huggingface.co/openai/whisper-base)
+- [OpenAI's Whisper](https://huggingface.co/openai/whisper-base): The Whisper models are trained for speech recognition and translation tasks, capable of transcribing speech audio into the text in the language it is spoken (ASR) as well as translated into English (speech translation).
 
 ## Image generation
 
