@@ -294,6 +294,10 @@ This allows Kubernetes nodes to be backed by Virtual Kubelet [providers](https:/
 - collection of tools to discover, validate and evaluate your kubernetes storage options: https://kubestr.io/
 - open source toolkit to manage Kubernetes Operators, in an effective, automated, and scalable way: https://github.com/operator-framework
 
+### MutatingAdmissionWebhook
+
+- MutatingAdmissionWebhook that injects a nginx sidecar container into pod: https://github.com/morvencao/kube-sidecar-injector
+
 ### Presentations
 
 - Tim Hockin: https://speakerdeck.com/thockin
