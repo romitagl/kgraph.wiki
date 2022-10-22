@@ -11,10 +11,6 @@
 - [PyCaret](https://pycaret.org/): PyCaret is an open-source, low-code machine learning library in Python that automates machine learning workflows. It is an end-to-end machine learning and model management tool that exponentially speeds up the experiment cycle and makes you more productive.
 - [Gradio](https://gradio.app): Gradio is an open-source Python library that is used to build machine learning and data science demos and web applications. Gradio is useful for demoing your machine learning models and deploying your models quickly with automatic shareable links.
 
-## App Building
-
-- [Gradio](https://www.gradio.app/): Gradio is the fastest way to demo your machine learning model with a friendly web interface
-
 ## Testing
 
 - Testing Machine Learning Systems: https://madewithml.com/courses/mlops/testing/?utm_campaign=ml4devs-newsletter&utm_medium=email&utm_source=Revue+newsletter
