@@ -112,7 +112,6 @@ Note that the examples refer to **etcd** version **3**.
 - Official metrics Documentation: https://github.com/coreos/etcd/blob/v3.2.17/Documentation/metrics.md
 - Getting Access to etcd Metrics: https://blog.freshtracks.io/a-deep-dive-into-kubernetes-metrics-part-5-etcd-metrics-6502693fa58
 
-
 ## Schedule Pods on preferred nodes
 
 - [x] avoid that non core pods gets executed on the core nodes -> Taint nodes
@@ -261,6 +260,10 @@ Kubernetes does not have cluster-wide logging yet. Instead, another CNCF project
 - USE method: captures Utilization, Saturation, and Errors (USE) for each of the resources your application uses.
 - RED method: captures the Rate, Errors, and Durations of requests that the service handles. The RED method can be better suited for online services.
 - Four Golden Signals: Google suggests you measure four critical signals for every service (Latency, Traffic, Errors, and Saturation).
+
+## Observability
+
+- Kubernetes observability: https://www.cncf.io/blog/2020/11/11/the-top-kubernetes-apis-for-cloud-native-observability-part-1-the-kubernetes-metrics-service-container-apis/
 
 ## Networking
 
