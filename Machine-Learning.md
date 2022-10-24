@@ -11,6 +11,15 @@
 - [PyCaret](https://pycaret.org/): PyCaret is an open-source, low-code machine learning library in Python that automates machine learning workflows. It is an end-to-end machine learning and model management tool that exponentially speeds up the experiment cycle and makes you more productive.
 - [Gradio](https://gradio.app): Gradio is an open-source Python library that is used to build machine learning and data science demos and web applications. Gradio is useful for demoing your machine learning models and deploying your models quickly with automatic shareable links.
 
+## Frameworks
+
+- [Ludwig](https://github.com/ludwig-ai/ludwig): Ludwig is a [declarative machine learning framework](https://ludwig-ai.github.io/ludwig-docs/latest/user_guide/what_is_ludwig/#why-declarative-machine-learning-systems) that makes it easy to define machine learning pipelines using a simple and flexible data-driven configuration system.
+
+### Distributed training
+
+- [Horovod](https://github.com/horovod/horovod): Horovod is a distributed deep learning training framework for TensorFlow, Keras, PyTorch, and Apache MXNet.
+
+
 ## Testing
 
 - Testing Machine Learning Systems: https://madewithml.com/courses/mlops/testing/?utm_campaign=ml4devs-newsletter&utm_medium=email&utm_source=Revue+newsletter
@@ -19,6 +28,7 @@
 ## Deep Learning
 
 - Intro to Deep Learning: https://www.kaggle.com/learn/intro-to-deep-learning?utm_campaign=Machine%20Learning%20for%20Developers&utm_medium=email&utm_source=Revue%20newsletter
+
 
 ## CNN
 
