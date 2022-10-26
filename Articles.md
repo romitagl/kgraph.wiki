@@ -6,6 +6,10 @@
 - Measuring and Optimising How Engineering Teams Deliver: https://www.infoq.com/articles/measure-optimise-delivery
 - How to Outperform a 10x Developer: https://betterprogramming.pub/how-to-outperform-a-10x-developer-fa1132807934
 
+### DevOps
+
+- [Rotating DevOps role improves engineering service quality](https://www.microsoft.com/en-us/insidetrack/rotating-devops-role-improves-engineering-service-quality): Microsoft added the role of Directly Responsible Individual (DRI). With a focus on incident management, service availability, and service health.
+
 ### MLOps
 
 - MLOps podcast (ML SRE Management/Engineering): https://podcasts.apple.com/ie/podcast/mlops-community/id1505372978?i=1000581918210
