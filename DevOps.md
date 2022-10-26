@@ -35,6 +35,8 @@ export AWS_SECRET_ACCESS_KEY='your-secret-access-key'
 
 ### S3
 
+- [s3fs](https://github.com/s3fs-fuse/s3fs-fuse): s3fs allows Linux, macOS, and FreeBSD to mount an S3 bucket via FUSE. s3fs preserves the native object format for files, allowing use of other tools like [AWS CLI](https://github.com/aws/aws-cli)
+
 **Note**: Examples using a min.io server, `--endpoint-url` can be removed for standard S3.
 
 - To list your buckets: `aws --endpoint-url https://play.min.io:9000 s3 ls`
