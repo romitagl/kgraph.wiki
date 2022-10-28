@@ -91,6 +91,8 @@
 
 * Machine Learning for Beginners - A Curriculum: https://github.com/microsoft/ML-For-Beginners
 * TensorFlow fundamentals: https://docs.microsoft.com/en-gb/learn/paths/tensorflow-fundamentals
+* PyTorch and Deep Learning for Decision Makers: https://training.linuxfoundation.org/training/pytorch-and-deep-learning-for-decision-makers-lfs116x
+* Data and AI Fundamentals: https://www.edx.org/course/data-and-ai-fundamentals
 * AI Products Design: [Catalog of requirements for AI products](https://github.com/ttzt/catalog_of_requirements_for_ai_products)
 
 ### MLOps
