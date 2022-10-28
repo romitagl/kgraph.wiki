@@ -68,6 +68,7 @@ Host jump
 ### Users
 
 - add user to sudo users: `sudo usermod -a -G sudo <username>`
+- enable passwordless for members of group sudo: `sudo visudo` => `%sudo   ALL=(ALL:ALL) NOPASSWD:ALL`
 - turn off the login banner (message of the day => /etc/motd): `touch ~/.hushlogin`
 - use “passwd” as a database to get the information of the <username>. It displays the username, user’s id, and folder name: `getent passwd <username>`
 
