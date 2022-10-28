@@ -38,6 +38,10 @@
 * Theory: https://sudhir.io/the-big-little-guide-to-message-queues/?utm_source=programmingdigest&utm_medium=email&utm_campaign=401
 * Real-time streaming Kafka replacement: https://github.com/vectorizedio/redpanda
 
+### Search
+
+- [Sonic](https://crates.io/crates/sonic-server): Sonic is a fast, lightweight and schema-less search backend. It ingests search texts and identifier tuples that can then be queried against in a microsecond's time.
+
 ## DevOps
 
 * Course: https://kodekloud.com/p/kodekloud-engineer
