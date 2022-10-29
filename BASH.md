@@ -87,6 +87,42 @@ echo ''$foo''
 
 ## Scripts
 
+### Template
+
+```bash
+#!/usr/bin/env bash
+
+# when a command fails, bash exits instead of continuing with the rest of the script
+set -o errexit
+# this will make the script fail, when accessing an unset variable
+set -o nounset
+# this will ensure that a pipeline command is treated as failed, even if one command in the pipeline fails
+set -o pipefail
+# enable debug mode, by running your script as TRACE=1 ./script.sh
+if [[ "${TRACE-0}" == "1" ]]; then
+    set -o xtrace
+fi
+
+if [[ "${1-}" =~ ^-*h(elp)?$ ]]; then
+    echo 'Usage: ./script.sh arg-one arg-two
+
+This is an awesome bash script to make your life better.
+
+'
+    exit
+fi
+
+cd "$(dirname "$0")"
+
+main() {
+    echo do awesome stuff
+}
+
+main "$@"
+```
+
+### Examples
+
 - make the parent process wait for its child:
 
 ```bash
