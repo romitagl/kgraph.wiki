@@ -150,3 +150,4 @@
 * Free app to remove unnecessary files from your computer: https://github.com/qarmin/czkawka
 * Database Schema migration: https://flywaydb.org/
 * No Code Automator - Browser based: https://axiom.ai/
+* A better way to read academic papers: https://www.explainpaper.com/
