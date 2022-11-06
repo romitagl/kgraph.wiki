@@ -6,8 +6,15 @@
 - `commit`: A commit is a snapshot of your working tree at some point in time. The state of HEAD (see below) at the time your commit is made becomes that commit’s parent. This is what creates the notion of a “revision history”.
 -  `HEAD`: is used by your repository to define what is currently checked out. If you checkout a branch, HEAD symbolically refers to that branch, indicating that the branch name should be updated after the next commit operation. If you checkout a specific commit, HEAD refers to that commit only. This is referred to as a **detached HEAD**, and occurs, for example, if you check out a tag name.
 
+![Git](https://user-images.githubusercontent.com/7878798/200166767-37c4ad50-4c8a-4247-b7c6-889d4f71433b.png)
+
+## Status
+
+- show status including untracked files: `git status -u`
+
 ## Log
 
+- show history: `git log --graph --decorate --oneline`
 - show history with graph: `git log --graph --abbrev-commit --decorate`
 
 ## Tags
@@ -15,6 +22,9 @@
 - delete a remote Git tag: `git push --delete origin <tag_name>`
 - delete a local Git tag: `git tag -d <tag_name>`
 - list tags: `git tag -l`
+- creating an annotated tag in Git is simple. The easiest way is to specify -a when you run the tag command: `git tag -a v1.4 -m 'my version 1.4'`. The `-m` specifies a tagging message, which is stored with the tag. If you donít specify a message for an annotated tag, Git launches your editor so you can type it in.
+- push your tags to your remote repo: `git push origin --tags`
+- if you just want to push a single tag: `git push origin <tag>`
 
 ## Push
 
@@ -29,6 +39,24 @@
 git reset --soft id-of-first-revision-of-master
 git commit --amend -m "single commit for master"
 git push --force
+```
+
+## REBASE
+
+To squash commits together:
+
+```bash
+git rebase -i starting_commit_hash
+
+# Let the name of the Release branch be release and the name of the Feature branch be feature.
+# Rebasing can be done using the following commands:
+
+git checkout feature
+git rebase release
+
+# if there is a conflict, Git will notify you, and you will have to resolve the conflict manually. After the conflict is resolved use the following commands to continue rebasing
+git add fixedfile
+git rebase --continue
 ```
 
 ## Clone
@@ -70,3 +98,29 @@ git push origin feature-x
 ```
 
 Once the feature is ready, create a pull request from your fork to the main repo.
+
+## Create Archive
+
+```bash
+git archive --format=tar.gz -o branch.tar.gz -v branch
+
+git archive master | bzip2 > source-tree.tar.bz2
+```
+
+## Large Repo Management
+
+First, turn off compression:
+
+`git config --global core.compression 0`
+
+Next, let's do a partial clone to truncate the amount of info coming down:
+
+`git clone --depth 1 <repo_URI>`
+
+When that works, go into the new directory and retrieve the rest of the clone:
+
+`git fetch --unshallow`
+
+Now, do a regular pull:
+
+`git pull --all`
