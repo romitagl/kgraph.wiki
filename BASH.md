@@ -10,7 +10,9 @@
 
 ## Parenthesis
 
-- Double parentheses `(( ))` are used for arithmetic. Variables used inside double parentheses do not need to be prefixed
+### Parenthesis ()
+
+Double parentheses `(( ))` are used for arithmetic. Variables used inside double parentheses do not need to be prefixed
 with '$':
 
 ```bash
@@ -20,7 +22,9 @@ for ((i = 0; i < VAL; i++))
 echo $((var + 2))
 ```
 
-- Square brackets [] are used for test construct
+### Brackets [] 
+
+Square brackets [] are used for test construct:
 
 ```bash
 VAR=2
@@ -28,7 +32,7 @@ if [ $VAR -eq 2 ] ; then echo 'yes'; fi
 # yes
 ```
 
-- Double square brackets `[[]]` offer extended functionality to single square brackets, useful for the regular expression operator =~
+Double square brackets `[[]]` offer extended functionality to single square brackets, useful for the regular expression operator `=~`:
 
 ```bash
 VAR='some string'
@@ -36,7 +40,9 @@ if [[ $VAR =~ [a-z] ]]; then echo 'is alphabetic'; fi
 # is alphabetic
 ```
 
-- Curly braces {} are used to delimit a variable:
+### Braces {} 
+
+Curly braces {} are used to delimit a variable:
 
 ```bash
 foo='stage'
@@ -46,7 +52,7 @@ echo ${foo}one
 # stageone
 ```
 
-- Curly braces are also used for parameter expansion:
+Curly braces are also used for parameter expansion:
 
 ```bash
 var="abcdefg"; echo ${var%d*}
