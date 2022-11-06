@@ -21,6 +21,9 @@
   - Not empty string: `[[ -n STRING ]]`
   - Regular expression match: `[[ STRING =~ STRING ]]`
 
+![bash](https://user-images.githubusercontent.com/7878798/200167628-2d1085b1-3b0c-440b-b02a-e60e284d4fd9.jpg)
+
+
 ## File Conditions
 
 Bash provides a set of file conditionals, that can be used with the if statement, including those in the table:
