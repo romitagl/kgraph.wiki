@@ -14,6 +14,10 @@
 
 * Twelve-factor application principles: https://12factor.net
 * Data Lake: https://azure.github.io/Storage/docs/analytics/hitchhikers-guide-to-the-datalake/
+* 10 Advanced Algorithms you should learn before System Design Interview:
+
+![sw](https://user-images.githubusercontent.com/7878798/200167720-67d1e525-1b70-474f-97d9-6526cadf7c29.jpeg)
+
 
 ### API 
 
