@@ -2,7 +2,7 @@
 
 ## Commands
 
-![Linux](https://user-images.githubusercontent.com/7878798/200168272-6d63c7ac-cc4a-40e1-8c2a-bbbea6bc5421.jpg)
+[![Linux Cheat Sheet](https://user-images.githubusercontent.com/7878798/200168272-6d63c7ac-cc4a-40e1-8c2a-bbbea6bc5421.jpg)](https://www.loggly.com/wp-content/uploads/2015/05/Linux-Cheat-Sheet-Sponsored-By-Loggly.pdf)
 
 ### Processes
 
