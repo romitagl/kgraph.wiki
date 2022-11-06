@@ -2,6 +2,8 @@
 
 ## Commands
 
+![Linux](https://user-images.githubusercontent.com/7878798/200168272-6d63c7ac-cc4a-40e1-8c2a-bbbea6bc5421.jpg)
+
 ### Processes
 
 - kill all python processes: `pkill -f "python"` or `for pid in $(ps -C python -o pid=); do kill -9 $pid ; done`
