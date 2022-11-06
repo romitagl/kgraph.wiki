@@ -23,7 +23,8 @@
 
 * API Best Practices: https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
 * [HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status): HTTP response status codes indicate whether a specific request has been successfully completed. Responses are grouped in five classes
-* [FastAPI](https://github.com/tiangolo/fastapi): FastAPI is a modern, fast (high-performance), web framework for building APIs 
+* [FastAPI](https://github.com/tiangolo/fastapi): FastAPI is a modern, fast (high-performance), web framework for building APIs
+* [Directus](https://github.com/directus/directus): Directus is an instant REST+GraphQL API and intuitive no-code data collaboration app for any SQL database.
 * Kubernetes API Conventions: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
 
 ### Diagrams
