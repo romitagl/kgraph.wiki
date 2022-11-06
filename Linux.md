@@ -118,6 +118,7 @@ Modify kernel parameters at runtime.
 - rename all *.bak file as *.txt: `rename .bak .txt *.bak`
 - convert mystring to uppercase: `echo mystring | tr “[a-z]” “[A-Z]”` or `echo mystring | tr “[:lower:]” “[:upper:]”`
 - copy file while converting characters to upper-case: `dd if=/tmp/group of=/tmp/GROUP conv=ucase`
+- backup device: `dd if=/dev/input/DEVICE-HERE of=/dev/OUTPUT/DEVICE-HERE bs=64K conv=noerror,sync`
 - remove newline: `tr --delete '\n' <input.txt >output.txt`
 
 Redirection:
