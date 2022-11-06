@@ -8,6 +8,51 @@
 - **CTRL-u** Deletes from beginning of line to cursor position
 - **CTRL-k** Deletes all text from the cursor to the end of line
 
+## Parenthesis
+
+- Double parentheses `(( ))` are used for arithmetic. Variables used inside double parentheses do not need to be prefixed
+with '$':
+
+```bash
+((var++))
+((var = 3))
+for ((i = 0; i < VAL; i++))
+echo $((var + 2))
+```
+
+- Square brackets [] are used for test construct
+
+```bash
+VAR=2
+if [ $VAR -eq 2 ] ; then echo 'yes'; fi
+# yes
+```
+
+- Double square brackets `[[]]` offer extended functionality to single square brackets, useful for the regular expression operator =~
+
+```bash
+VAR='some string'
+if [[ $VAR =~ [a-z] ]]; then echo 'is alphabetic'; fi
+# is alphabetic
+```
+
+- Curly braces {} are used to delimit a variable:
+
+```bash
+foo='stage'
+echo $fooone
+# ... returns empty line
+echo ${foo}one
+# stageone
+```
+
+- Curly braces are also used for parameter expansion:
+
+```bash
+var="abcdefg"; echo ${var%d*}
+# abc
+```
+
 ## Strings
 
 - to extract all characters in a string after a dot (.): `${string#*.}`
