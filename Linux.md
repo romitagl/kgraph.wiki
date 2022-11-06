@@ -148,6 +148,14 @@ Redirection:
 - print content to screen: `wget -qO- www.linux.com`
 - check process using port 9000: `sudo lsof -i:9000`
 
+![ip](https://user-images.githubusercontent.com/7878798/200167287-9a8e5171-6c46-43e8-915d-c3f03d4d7b01.jpg)
+
+### Tcpdump
+
+- `sudo tcpdump -i eth0 'tcp port 8080' -nnvXSs 0`
+- `sudo tcpdump -i lo -s 65535 -A port 8080 -w /tmp/trace.cap`
+- `tcpdump -i eth0 dst platform.clickatell.com`
+
 ### Curl
 
 - post data from file: `curl -X POST localhost:8080/admin/schema -d '@schema.graphql'`
@@ -158,45 +166,6 @@ Redirection:
 ### Wget
 
 - follow original filename: `wget --content-disposition $url`
-
-### GraphQL
-
-- query: `curl --request POST -v -d '{"query": "query {profile {id name} }"}' http://localhost:8080/v1/graphql`
-- mutation with variables: `curl -H "X-Hasura-Admin-Secret:hasura-admin-secret" --data '{ "query" : "mutation Login($username: String!) { Login(loginParams: {password: $username, username: $username}) { token } }", "variables": { "username" : "test1" }}' http://127.0.0.1:8080/v1/graphql`
-
-### Prometheus
-
-- query for errors: `curl -g 'localhost:9090/api/v1/query?' --data-urlencode 'query=metric{result="error"}' | jq`
-- pushgateway: `echo "metric 1.0" | curl --data-binary @- http://localhost:9091/metrics/job/job_name`
-
-### Elasticsearch
-
-- run on Docker: https://www.elastic.co/guide/en/elasticsearch/reference/current/docker.html#_c_customized_image
-- nodes in the cluster: `curl -X GET "localhost:9200/_cat/nodes?v=true&pretty"`
-- list the indices: `curl http://127.0.0.1:9200/_cat/indices?v=true&s=index`
-  - get indices and sort by the 7th column: `curl http://127.0.0.1:9200/_cat/indices | sort -s -n -k 7,7`
-  - get only some columns: `curl http://127.0.0.1:9200/_cat/indices?h=index,store.size`
-- get the status of an index: `curl -XGET "localhost:9200/index?pretty=true"`
-- retrieve index data: `curl -XGET http://localhost:9200/index/_search?pretty=true&q=*:*`
-- `curl -XGET 'http://localhost:9200/_cluster/health?level=indices'`
-- `curl http://localhost:9200/_aliases`
-- cluster settings: `http://localhost:9200/_cluster/settings?pretty&include_defaults`
-- node stats: `http://localhost:9200/_nodes/stats?metric=adaptive_selection,breaker,discovery,fs,http,indices,jvm,os,process,thread_pool,transport`
-- add a single document:
-```bash
-curl -X POST "localhost:9200/logs-my_app-default/_doc?pretty" -H 'Content-Type: application/json' -d'
-{
-  "@timestamp": "2099-05-06T16:21:15.000Z",
-  "event": {
-    "original": "192.0.2.42 - - [06/May/2099:16:21:15 +0000] \"GET /images/bg.jpg HTTP/1.0\" 200 24736"
-  }
-}
-'
-```
-
-### Telegraf
-
-- `curl -u user:password -G 'https://host:port/query?db=telegraf&pretty=true' --data-urlencode 'q=show measurements'`
 
 ## Vi
 
@@ -215,13 +184,7 @@ set shiftwidth=2
 set tabstop=2
 ```
 
-## Networking
-
-### Tcpdump
-
-- `sudo tcpdump -i eth0 'tcp port 8080' -nnvXSs 0`
-- `sudo tcpdump -i lo -s 65535 -A port 8080 -w /tmp/trace.cap`
-- `tcpdump -i eth0 dst platform.clickatell.com`
+## Sessions Management
 
 ### screen
 
@@ -311,14 +274,4 @@ Ctrl+b, Alt+1
 Ctrl-b then \[ then you can use your normal navigation keys to scroll around.
 Press q to quit scroll mode.
 ```
-
-## Docker
-
-- run as non root user: `sudo groupadd docker; sudo usermod -aG docker $USER; newgrp docker`
-- remove unused data: `docker system prune -a`
-- remove all unused local volumes: `docker volume prune -f`
-- remove dangling images: `docker rmi $(docker images --filter "dangling=true" -q --no-trunc)`
-- remove all Docker containers at once: `docker rm -f $(docker ps -a -q)`
-- run as daemon and restart automatically: `docker run -d --restart=always -v $PWD/telegraf.conf:/etc/telegraf/telegraf.conf:ro telegraf`
-
 
