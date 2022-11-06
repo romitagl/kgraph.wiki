@@ -1,6 +1,8 @@
 # Docker
 
-- Best practices for writing Dockerfiles: https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
+- Best practices for writing Dockerfiles:
+  - https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
+  - https://docs.microsoft.com/en-us/visualstudio/docker/tutorials/image-building-best-practices
 
 ## Commands
 
@@ -9,6 +11,7 @@
 - remove all unused local volumes: `docker volume prune -f`
 - remove dangling images: `docker rmi $(docker images --filter "dangling=true" -q --no-trunc)`
 - remove all Docker containers at once: `docker rm -f $(docker ps -a -q)`
+- view image layers: `docker image history <imagename>`, or: `docker image history --no-trunc <imagename>`
 - run as daemon and restart automatically: `docker run -d --restart=always -v $PWD/telegraf.conf:/etc/telegraf/telegraf.conf:ro telegraf`
 
 # Terraform
