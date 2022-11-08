@@ -338,6 +338,8 @@ echo "${warn}WARN${reset}: This is a ${italic}warning${reset} message"
 
 ## Additional References:
 
+- https://github.com/jlevy/the-art-of-command-line
+- https://explainshell.com/
 - https://github.com/onceupon/Bash-Oneliner
 - https://github.com/tldr-pages/tldr
 
