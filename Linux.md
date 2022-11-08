@@ -179,7 +179,7 @@ Redirection:
 - display line numbers: `set number`
 - enable syntax highlighting: `syntax on`
 - highlight the current line: `set cursorline`
-- yaml settings	in ~./vimrc - append the following lines:
+- yaml settings	in ~/.vimrc - append the following lines:
 
 ```text
 set nu
