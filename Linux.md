@@ -125,6 +125,9 @@ Modify kernel parameters at runtime.
 
 Redirection:
 - both stdout and stderr will be dumped into /dev/null: `ls -lR /tmp >& /dev/null`
+- pipe string message: `printf "message\n" | cat /dev/stdin`
+- process substitution (which generates a file): `cat <(printf "message\n")`
+- pipe `yes` to another `command` that prompts for confirmation: `yes | command`
 
 #### Sed
 
