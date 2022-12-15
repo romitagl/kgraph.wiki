@@ -1,10 +1,10 @@
 ## Developer Facts
 
 - A clever person solves a problem. A wise person avoids it. - Albert Einstein
-
 - Premature optimisation is the root of all evil. - Donald Knuth
-
 - Premature abstraction is probably worse than premature optimization.
+- Measure twice, cut once. - John Florio
+- We learn nothing from being right. - Elizabeth Bibesco
 
 Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when doing SW estimates:
 
