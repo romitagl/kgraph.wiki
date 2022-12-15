@@ -257,8 +257,8 @@ Kubernetes does not have cluster-wide logging yet. Instead, another CNCF project
 
 ## Metrics
 
-- USE method: captures Utilization, Saturation, and Errors (USE) for each of the resources your application uses.
-- RED method: captures the Rate, Errors, and Durations of requests that the service handles. The RED method can be better suited for online services.
+- Resources -> USE method: captures Utilization, Saturation, and Errors (USE) for each of the resources your application uses.
+- Services -> RED method: captures the Rate/Requests, Errors, and Durations of requests that the service handles.
 - Four Golden Signals: Google suggests you measure four critical signals for every service (Latency, Traffic, Errors, and Saturation).
 
 ## Observability
