@@ -9,6 +9,7 @@
 ### Programming
 
 - Faster hardware is a bad first solution to slow software: https://pythonspeed.com/articles/fixing-performance-with-hardware
+- The Bitter Truth: Python 3.11 vs Cython vs C++ Performance for Simulations: https://medium.com/agents-and-robots/the-bitter-truth-python-3-11-vs-cython-vs-c-performance-for-simulations-babc85cdfef5
 
 ### DevOps
 
