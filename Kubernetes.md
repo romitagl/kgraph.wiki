@@ -265,6 +265,54 @@ Kubernetes does not have cluster-wide logging yet. Instead, another CNCF project
 
 - Kubernetes observability: https://www.cncf.io/blog/2020/11/11/the-top-kubernetes-apis-for-cloud-native-observability-part-1-the-kubernetes-metrics-service-container-apis/
 
+### Prometheus
+
+Prometheus is a popular open-source monitoring and alerting tool that can be used to scrape metrics from your applications running in a Kubernetes cluster. One way to configure Prometheus to scrape metrics from a new application is to use labels or annotations in your Kubernetes deployment.
+
+Here is an example of how to configure a Prometheus scrape target for a new application using labels:
+
+In your Kubernetes deployment file, add the following label to the pod template:
+```yaml
+    labels:
+      prometheus: "true"
+```
+
+In your Prometheus configuration file, add a new scrape configuration for the pods with the prometheus label:
+```yaml
+    - job_name: 'kubernetes-pods'
+      kubernetes_sd_configs:
+      - role: pod
+      relabel_configs:
+      - source_labels: [__meta_kubernetes_pod_label_prometheus]
+        action: keep
+```
+
+This configuration tells Prometheus to scrape metrics from all pods that have the label prometheus: "true". The relabel_configs section is used to filter the pods based on their labels.
+
+You can also configure Prometheus scrape target using annotations. The process is very similar.
+
+In your Kubernetes deployment file, add the following annotation to the pod template:
+```yaml
+    annotations:
+      prometheus.io/scrape: "true"
+```
+
+In your Prometheus configuration file, add a new scrape configuration for the pods with the prometheus.io/scrape annotation:
+```yaml
+    - job_name: 'kubernetes-pods'
+      kubernetes_sd_configs:
+      - role: pod
+      relabel_configs:
+      - source_labels: [__meta_kubernetes_pod_annotation_prometheus_io_scrape]
+        action: keep
+```
+
+This configuration tells Prometheus to scrape metrics from all pods that have the annotation prometheus.io/scrape: "true".
+
+Note that the above configurations are just examples, you can customize it to your exact needs and set other rules like relabelling.
+
+You will also need to have prometheus-operator installed on your kubernetes cluster, this is the tool that does the discovery of pods and other objects, this allows you to configure the scrape target using labels and annotations.
+
 ## Networking
 
 Tim Hockin, one of the lead Kubernetes developers, has created a very useful [slide deck](https://speakerdeck.com/thockin/illustrated-guide-to-kubernetes-networking) to understand the Kubernetes networking.
