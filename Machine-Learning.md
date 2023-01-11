@@ -28,6 +28,7 @@
 ## Deep Learning
 
 - Intro to Deep Learning: https://www.kaggle.com/learn/intro-to-deep-learning?utm_campaign=Machine%20Learning%20for%20Developers&utm_medium=email&utm_source=Revue%20newsletter
+- Train your data analysis model with PyTorch: https://learn.microsoft.com/en-us/windows/ai/windows-ml/tutorials/pytorch-analysis-train-model
 
 
 ## CNN
