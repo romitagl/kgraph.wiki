@@ -14,6 +14,20 @@
 - view image layers: `docker image history <imagename>`, or: `docker image history --no-trunc <imagename>`
 - run as daemon and restart automatically: `docker run -d --restart=always -v $PWD/telegraf.conf:/etc/telegraf/telegraf.conf:ro telegraf`
 
+## Customizations
+
+- Change where Docker stores its files including volumes by changing one of its [startup parameters](https://docs.docker.com/engine/reference/commandline/dockerd/) called --data-root, example:
+
+```bash
+sudo vi /etc/systemd/system/docker.service
+# string to edit
+ExecStart=/usr/bin/dockerd --data-root /new_location/ -H fd:// $DOCKER_OPTS
+# restart the Daemon
+sudo systemctl daemon-reload
+sudo systemctl restart docker
+sudo systemctl status docker
+```
+
 # Terraform
 
 - [Configure Terraform in Azure Cloud Shell with Bash](https://learn.microsoft.com/en-us/azure/developer/terraform/get-started-cloud-shell-bash?tabs=bash)
