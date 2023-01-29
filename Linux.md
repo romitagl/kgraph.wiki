@@ -155,6 +155,7 @@ Redirection:
 - check if remote file exists: `wget --spider --timeout=10 --tries=1 https://raw.githubusercontent.com/romitagl/kgraph/master/README.md`
 - print content to screen: `wget -qO- www.linux.com`
 - check process using port 9000: `sudo lsof -i:9000`
+- display routing table: `netstat -rn`
 
 ![ip](https://user-images.githubusercontent.com/7878798/200167287-9a8e5171-6c46-43e8-915d-c3f03d4d7b01.jpg)
 
