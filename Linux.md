@@ -171,6 +171,7 @@ Redirection:
 - authentication: `curl -u user:pass -O ftp://remote_url/file-to-download.zip`
 - download file (e.g. Amazon CLI): `curl -L "https://awscli.amazonaws.com/awscli-exe-linux-x86_64.zip" -o "awscliv2.zip"`
 - get with parameters: `curl -G --data-urlencode "key=value" --data-urlencode "key2=value2"  http://localhost:8000/endpoint`
+- SSL certificate problem - unable to get local issuer certificate: `export CURL_CA_BUNDLE='/etc/ssl/certs/ca-certificates.crt'`. More info at: https://curl.se/docs/sslcerts.html
 
 ### Wget
 
