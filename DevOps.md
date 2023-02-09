@@ -31,6 +31,7 @@ sudo systemctl status docker
 # Terraform
 
 - [Configure Terraform in Azure Cloud Shell with Bash](https://learn.microsoft.com/en-us/azure/developer/terraform/get-started-cloud-shell-bash?tabs=bash)
+- Terraform examples to provision Kubernetes clusters with all the major Cloud providers: https://github.com/ElliotG/coder-oss-tf
 
 # Grafana
 
