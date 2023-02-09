@@ -177,6 +177,12 @@ Redirection:
 
 - follow original filename: `wget --content-disposition $url`
 
+### Certificates
+
+- extract the CA cert for a particular server: `openssl s_client -showcerts -servername server -connect server:443 > cacert.pem`
+type "quit", followed by the "ENTER" key
+- to see the data in the certificate: `openssl x509 -inform PEM -in certfile -text -out certdata`
+
 ## Vi
 
 - find and replace string: `:%s/<search_string>/<replace_string>/g`
