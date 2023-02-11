@@ -291,3 +291,6 @@ Ctrl-b then \[ then you can use your normal navigation keys to scroll around.
 Press q to quit scroll mode.
 ```
 
+## Distros
+
+- [Vanilla OS](https://vanillaos.org) is an **immutable** and **atomic** Ubuntu Linux-based distribution
