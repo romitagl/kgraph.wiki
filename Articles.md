@@ -5,6 +5,7 @@
 - [Aging programmer](https://world.hey.com/jorge/aging-programmer-d448bdec?utm_source=programmingdigest&utm_medium=email&utm_campaign=492): good article from JORGE MANRUBIA describing a programmer in his 40s.
 - Measuring and Optimising How Engineering Teams Deliver: https://www.infoq.com/articles/measure-optimise-delivery
 - How to Outperform a 10x Developer: https://betterprogramming.pub/how-to-outperform-a-10x-developer-fa1132807934
+- As a Staff+ engineer leading multi-team projects, when do you code?: https://medium.com/staff-engineering-learnings/as-a-staff-engineer-leading-multi-team-projects-when-do-you-code-b37c6ae8ac7c
 
 ### Programming
 
