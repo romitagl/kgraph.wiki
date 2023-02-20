@@ -45,6 +45,10 @@ cat bad.json | jq '. | setpath(["metadata","finalizers"]; [])' | curl -kD- -H "C
 
 - touch a file in a list of pods: `for name in pod1 pod2 pod3; do kubectl exec $name -- touch /tmp/file; done`
 
+## Secrets
+
+- get decoded secret: `kubectl get secrets/<secret-name> --template='{{.data.<target-key> | base64decode}}'`
+
 ## Debugging
 
 Official Doc: <https://kubernetes.io/docs/tasks/debug-application-cluster/>
