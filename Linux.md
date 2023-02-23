@@ -159,6 +159,8 @@ Redirection:
 
 ![ip](https://user-images.githubusercontent.com/7878798/200167287-9a8e5171-6c46-43e8-915d-c3f03d4d7b01.jpg)
 
+**Linux Networking & Security Fundamentals Course**: https://github.com/daveprowse/lnsf
+
 ### Tcpdump
 
 - `sudo tcpdump -i eth0 'tcp port 8080' -nnvXSs 0`
