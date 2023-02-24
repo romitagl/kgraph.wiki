@@ -122,6 +122,7 @@ Modify kernel parameters at runtime.
 - copy file while converting characters to upper-case: `dd if=/tmp/group of=/tmp/GROUP conv=ucase`
 - backup device: `dd if=/dev/input/DEVICE-HERE of=/dev/OUTPUT/DEVICE-HERE bs=64K conv=noerror,sync`
 - remove newline: `tr --delete '\n' <input.txt >output.txt`
+- sleep indefinitely until a signal is received: `trap 'echo "Interrupted"; exit' INT; sleep infinity`
 
 Redirection:
 - both stdout and stderr will be dumped into /dev/null: `ls -lR /tmp >& /dev/null`
