@@ -222,6 +222,8 @@ done <file.txt
 
 - for loop: `for i in {1..3}; do echo 'hello'; done`
 
+- busy infinite loop: `while :; do : ; done`
+
 - parallel command executions:
 
 ```bash
