@@ -20,6 +20,10 @@
 
 - MLOps podcast (ML SRE Management/Engineering): https://podcasts.apple.com/ie/podcast/mlops-community/id1505372978?i=1000581918210
 
+### SRE
+
+- SRE book (Google): https://sre.google/workbook/table-of-contents/
+
 ### WebAssembly
 
 - Software Engineering podcast (Cloud-native WebAssembly): https://podcasts.apple.com/ie/podcast/software-engineering-daily/id1019576853?i=1000587538281
