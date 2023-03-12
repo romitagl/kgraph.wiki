@@ -3,6 +3,7 @@
 - Best practices for writing Dockerfiles:
   - https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
   - https://docs.microsoft.com/en-us/visualstudio/docker/tutorials/image-building-best-practices
+  - https://github.com/sidpalas/devops-directive-docker-course/tree/main/06-building-container-images
 
 ## Commands
 
