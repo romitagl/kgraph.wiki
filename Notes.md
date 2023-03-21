@@ -59,6 +59,8 @@
 * CI/CD: [Dagger](https://docs.dagger.io/) is a portable devkit for CI/CD pipelines that helps you build powerful CI/CD pipelines quickly, then run them anywhere. Developed in the open by the creators of Docker.
 * CUE - Configuration Language: [CUE](https://cuelang.org/docs/about/) is an open-source data validation language and inference engine.
 
+![FrrJQKCagAAllie](https://user-images.githubusercontent.com/7878798/226725068-f6c78515-daff-4626-ba4e-ae5c9c2890a3.jpeg)
+
 ### Kubernetes
 
 * Courses:
