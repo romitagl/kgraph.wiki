@@ -7,9 +7,10 @@
 - How to Outperform a 10x Developer: https://betterprogramming.pub/how-to-outperform-a-10x-developer-fa1132807934
 - As a Staff+ engineer leading multi-team projects, when do you code?: https://medium.com/staff-engineering-learnings/as-a-staff-engineer-leading-multi-team-projects-when-do-you-code-b37c6ae8ac7c
 
-### Productivity
+### Maverick
 
 - How not to do Agile: https://emaggiori.com/employed-in-tech-for-years-but-almost-never-worked/?utm_source=tldrnewsletter
+- Why I Will Never Use Alpine Linux Ever Again: https://martinheinz.dev/blog/92
 
 ### Programming
 
