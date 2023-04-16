@@ -298,3 +298,7 @@ Press q to quit scroll mode.
 ## Distros
 
 - [Vanilla OS](https://vanillaos.org) is an **immutable** and **atomic** Ubuntu Linux-based distribution
+
+## Books
+
+- Advanced Linux Programming: https://mentorembedded.github.io/advancedlinuxprogramming/alp-folder/
