@@ -352,6 +352,7 @@ This allows Kubernetes nodes to be backed by Virtual Kubelet [providers](https:/
 ### Articles
 
 - Scaling Kubernetes to 7,500 Nodes: https://openai.com/blog/scaling-kubernetes-to-7500-nodes/
+- Kubernetes Failure Stories: https://k8s.af/
 
 ### MutatingAdmissionWebhook
 
