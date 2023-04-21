@@ -70,6 +70,7 @@
 - [META’S AI PERFORMANCE PROFILING](https://pytorch.org/blog/performance-debugging-of-production-pytorch-models-at-meta/?utm_source=organic_social&utm_medium=twitter&utm_campaign=performance_debugging): Performance tuning for PyTorch in production environments
 - The true cost of building a Data Science platform: https://f.hubspotusercontent40.net/hubfs/6816846/The%20True%20Cost%20of%20Building%20a%20Data%20Science%20Platform_April%202021.pdf
 - Storage Performance Basics for Deep Learning: https://developer.nvidia.com/blog/storage-performance-basics-for-deep-learning/
+- Kubernetes GPU sharing with [MetaGPU](https://github.com/cnvrg/metagpu/tree/main). YouTube talk [Fractional GPU Allocations With MetaGPU Device Plugin](https://youtu.be/bG8ZSzucJXo).
 
 ## Projects
 
