@@ -114,17 +114,17 @@ fi
 - turn on shell debugging: `set -x`
 - turn off shell debugging: `set +x`
 
-## Variables
-
--  check if a variable is set: `if [ -z ${var+x} ]; then echo "var is unset"; else echo "var is set to '$var'"; fi`. `${var+x}` is a [parameter expansion](http://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html#tag_18_06_02) which evaluates to nothing if var is unset, and substitutes the string x otherwise.
-
 ## Change case
 
 - converts text from cursor to the end of the word to uppercase: `Esc + u`
 - converts text from cursor to the end of the word to lowercase: `Esc + l`
 - converts letter under the cursor to uppercase, rest of the word to lowercase: `Esc + c`
 
-## Variable substitution within quotes
+## Variables
+
+-  check if a variable is set: `if [ -z ${var+x} ]; then echo "var is unset"; else echo "var is set to '$var'"; fi`. `${var+x}` is a [parameter expansion](http://pubs.opengroup.org/onlinepubs/9699919799/utilities/V3_chap02.html#tag_18_06_02) which evaluates to nothing if var is unset, and substitutes the string x otherwise.
+
+### substitution within quotes
 
 ```bash
 foo=bar
