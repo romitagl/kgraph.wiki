@@ -157,3 +157,7 @@ OBJS = $(SRCS:.py=.zip)
 .PHONY: run_target
 run_target:: $(OBJS)
 ```
+
+# Additional Resources
+
+- [InfraCopilot](https://infracopilot.io): Infra-as-Code Editor
