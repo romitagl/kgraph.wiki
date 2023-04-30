@@ -85,6 +85,7 @@
 ### Identity and Access Management
 
 * [Keycloak](https://www.keycloak.org): Keycloak is an Open Source Identity and Access Management solution for modern Applications and Services.
+* [Nango](https://github.com/nangoHQ/nango): Get OAuth tokens for APIs - contains everything you need to work with APIs that use OAuth.
 
 ### Containers
 
