@@ -50,6 +50,7 @@ sudo systemctl status docker
 ## Load Testing
 
 - [Grafana k6](https://k6.io/open-source/): A modern load testing tool built for developer happiness
+- [Gatling](https://gatling.io): Modern Load Testing as Code. GitHub: https://github.com/gatling/gatling
 
 ## Linux Performance Observability Tools
 
