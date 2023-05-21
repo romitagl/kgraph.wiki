@@ -6,6 +6,7 @@
 - Measuring and Optimising How Engineering Teams Deliver: https://www.infoq.com/articles/measure-optimise-delivery
 - How to Outperform a 10x Developer: https://betterprogramming.pub/how-to-outperform-a-10x-developer-fa1132807934
 - As a Staff+ engineer leading multi-team projects, when do you code?: https://medium.com/staff-engineering-learnings/as-a-staff-engineer-leading-multi-team-projects-when-do-you-code-b37c6ae8ac7c
+- Dropbox Engineering Career Framework: https://dropbox.github.io/dbx-career-framework/overview.html?utm_source=techleaddigest&utm_medium&utm_campaign=1644
 
 ### Maverick
 
