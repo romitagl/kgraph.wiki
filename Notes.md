@@ -77,6 +77,7 @@
 * Commands: http://www.pixelbeat.org/cmdline.html
 * Cheat - create and view interactive cheatsheets on the command line: https://github.com/cheat/cheat
 * Linux Foundation (free): https://training.linuxfoundation.org/resources/?_sft_content_type=free-course&utm_source=lftraining
+* CRIU (Checkpoint and Restore in Userspace) is a utility to checkpoint/restore Linux tasks: https://github.com/checkpoint-restore/criu
 
 ### TLS - Certificate Authority
 
