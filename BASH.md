@@ -226,6 +226,8 @@ done <file.txt
 
 - for loop: `for i in {1..3}; do echo 'hello'; done`
 
+- for loop with timeout: `timeout 0.3s bash -c 'for i in {1..10}; do sleep 0.1; echo $i; done'`
+
 - busy infinite loop: `while :; do : ; done`
 
 - parallel command executions:
