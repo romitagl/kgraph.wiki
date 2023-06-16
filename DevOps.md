@@ -14,6 +14,7 @@
 - remove all Docker containers at once: `docker rm -f $(docker ps -a -q)`
 - view image layers: `docker image history <imagename>`, or: `docker image history --no-trunc <imagename>`
 - run as daemon and restart automatically: `docker run -d --restart=always -v $PWD/telegraf.conf:/etc/telegraf/telegraf.conf:ro telegraf`
+- create a cron job to cleanup docker images not used in the last hour: `(crontab -l ; echo '*/10 * * * * docker system prune -af --filter "until=1h"') | crontab`
 
 ## Customizations
 
