@@ -163,3 +163,4 @@ run_target:: $(OBJS)
 # Additional Resources
 
 - [InfraCopilot](https://infracopilot.io): Infra-as-Code Editor
+- [OpenObserve](https://github.com/openobserve/openobserve): OpenObserve is a cloud native observability platform built specifically for logs, metrics, traces and analytics designed to work at petabyte scale.
