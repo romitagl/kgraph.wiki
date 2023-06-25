@@ -20,6 +20,10 @@ Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when
 
 - The only way to do great work is to love what you do. If you haven't found it yet, keep looking. Don't settle. - Steve Jobs
 
+## Tech
+
+- In 2021, Tesla CEO Elon Musk [pressured](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VWHSwt62R53TW25DrLf4kyN9_W1KLHGL504H-2N7jDJv_3q3n_V1-WJV7CgHpCN2c3sbJjR6w6W7k8kJQ10dTBtW2yHZJK5Gh87tW7bkWBF1qHL3hW7fGl-B52nsK7W71ylGF28vjBjW2X4Wkg5MPnDCVqnPJB9fpRRgW6lrF3S1MCQlLN8D23XdmCQkjW4D1gCF8-v_KQW5qBMcd7z72-BW1xZqY84gFB2MVvVPlX82plNWW2y6xW81m68GnW8T0pBd8D3jNxW1Hf92Z697LZMW4X0JMb1xxxQPW67H5rm2PMj4bW5-HVh639Vgk6W7-QDhZ7VCPt2W2dbVCQ8cbDbXN554Gl-V54nCN5FpWfnZhW2zVFJtZX5n-Jq-W1WgK-Q78ykTW2jt1) engineers to stop installing radars, which served as a backup for the vehicles’ eight visible-light cameras, to cut costs. Tesla [reinstated](https://info.deeplearning.ai/e3t/Ctc/LX+113/cJhC404/VWHSwt62R53TW25DrLf4kyN9_W1KLHGL504H-2N7jDJwh3q3phV1-WJV7CgVZCVPPz6R9k8ZTDN99h-fyCJBBkW4NnvNl6bMnZ1W4Rck3C7x1YY0W5zd4wt3gc85XVnjzJ53psGWSW7ftfJ-13ff4bW7Jyjj314fqkGW1b9cSB6C6q1zW3n3ynL17JRX2W4hhG6z6bxWKnW5vTh_m1B8QX2V6Gf2g64Yg4zW1FTnvm4bHdqjW7zx9801zsxV7W95_xBP1XCzRVW1tG1yR5SWpDjVc77Pl4cB0FZW1m8LP08872xBW1g3ps773TdqvW2vLQcT8gRGjPW7Pm5Y-6hFSDCW1VNbZD2hKK9kW4fZRzf5KKFrFW9ctKKz9bd00rW5FtMVv1q4qxMW5XzM9s94DyhVVlFrRb35LxlB3m4C1) radars in January 2023, and crashes fell in that quarter
+
 ## Resources
 
 - Visualisations of quotes, ideas and wisdom https://www.golimitless.xyz, https://twitter.com/GoLimitless
