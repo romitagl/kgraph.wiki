@@ -39,3 +39,4 @@
 
 - Interview the interviewer: https://github.com/readme/guides/technical-interviews
 - Good work: https://www.robinrendle.com/notes/work-ethics/
+- Speed matters. Why working quickly is more important than it seems: https://jsomers.net/blog/speed-matters
