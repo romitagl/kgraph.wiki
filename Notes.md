@@ -6,9 +6,11 @@
 
   > A knowledge graph is a directed labeled graph in which we have associated domain specific meanings with nodes and edges. Anything can act as a node, for example, people, company, computer, etc. An edge label captures the relationship of interest between the nodes, for example, a friendship relationship between two people, a customer relationship between a company and person, or a network connection between two computers, etc.
 
-## Blogging
+## Content Creation
 
 * [Hashnode](https://hashnode.com): blogging platform with automatic GitHub backup, Markdown editor, custom domain support.
+* [MkDocs](https://www.mkdocs.org): MkDocs is a static site generator that's geared towards building project documentation. Documentation source files are written in Markdown.
+
 
 ## SW Design
 
