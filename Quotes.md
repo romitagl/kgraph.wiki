@@ -1,6 +1,7 @@
 ## Developer Facts
 
 - A clever person solves a problem. A wise person avoids it. - Albert Einstein
+- Everything should be made as simple as possible, but no simpler. - Albert Einstein
 - Premature optimisation is the root of all evil. - Donald Knuth
 - Premature abstraction is probably worse than premature optimization.
 - Measure twice, cut once. - John Florio
