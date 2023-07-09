@@ -99,6 +99,8 @@ curl -X POST "localhost:9200/logs-my_app-default/_doc?pretty" -H 'Content-Type: 
 
 # AWS
 
+**AI-powered Search & Chat for AWS Documentation**: https://www.awsdocsgpt.com
+
 ## CLI
 
 ### Configuration
