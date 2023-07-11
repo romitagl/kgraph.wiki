@@ -57,7 +57,13 @@
 - [Stable Diffusion](https://github.com/CompVis/stable-diffusion): an image generation model that takes a text prompt and produces an image. Stable Diffusion can be freely downloaded.
 - [DALL·E](https://openai.com/dall-e-2/): DALL·E 2 is an AI system that can create realistic images and art from a description in natural language.
 
-## Transformers
+## LLMs
+
+### Edge inference
+
+- [Web LLM](https://github.com/mlc-ai/web-llm): WebLLM is a modular, customizable javascript package that directly brings language model chats directly onto web browsers with hardware acceleration. Everything runs inside the browser with no server support and accelerated with WebGPU. 
+
+### Transformers
 
 - [Transformers-Tutorials](https://github.com/NielsRogge/Transformers-Tutorials): Demos made with the [Transformers library](https://github.com/huggingface/transformers) by 🤗 HuggingFace
 
