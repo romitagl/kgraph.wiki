@@ -6,6 +6,7 @@
 - Premature abstraction is probably worse than premature optimization.
 - Measure twice, cut once. - John Florio
 - We learn nothing from being right. - Elizabeth Bibesco
+- There is nothing more uncommon than common sense. – Frank Lloyd Wright
 
 Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when doing SW estimates:
 
