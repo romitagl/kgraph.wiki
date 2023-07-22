@@ -70,6 +70,7 @@
 ### Transformers
 
 - [Transformers-Tutorials](https://github.com/NielsRogge/Transformers-Tutorials): Demos made with the [Transformers library](https://github.com/huggingface/transformers) by 🤗 HuggingFace
+- [FastEdit](https://github.com/hiyouga/FastEdit): inject fresh and customized knowledge into large language models efficiently
 
 ## Model explainability
 
