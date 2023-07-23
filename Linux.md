@@ -126,11 +126,15 @@ Modify kernel parameters at runtime.
 - allocate 1GB ram: `cat /dev/zero | head -c 1G | tail`
 - run a command with a time limit. Example, run top for 5 seconds: `timeout 5s top`
 
-Redirection:
+#### Redirection
 - both stdout and stderr will be dumped into /dev/null: `ls -lR /tmp >& /dev/null`
 - pipe string message: `printf "message\n" | cat /dev/stdin`
 - process substitution (which generates a file): `cat <(printf "message\n")`
 - pipe `yes` to another `command` that prompts for confirmation: `yes | command`
+
+#### Shell
+
+- change the default shell to bash: `chsh -s /bin/bash`
 
 #### Sed
 
