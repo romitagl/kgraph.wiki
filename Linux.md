@@ -163,6 +163,7 @@ Modify kernel parameters at runtime.
 - print content to screen: `wget -qO- www.linux.com`
 - check process using port 9000: `sudo lsof -i:9000`
 - display routing table: `netstat -rn` or `ip -c r | column -t`
+- monitor network bandwidth utilization and rate estimator: `bmon`
 
 ![ip](https://user-images.githubusercontent.com/7878798/200167287-9a8e5171-6c46-43e8-915d-c3f03d4d7b01.jpg)
 
