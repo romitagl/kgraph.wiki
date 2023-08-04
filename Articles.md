@@ -35,6 +35,10 @@
 
 - Software Engineering podcast (Cloud-native WebAssembly): https://podcasts.apple.com/ie/podcast/software-engineering-daily/id1019576853?i=1000587538281
 
+### Databases
+
+- Postgres vs. MySQL: a Complete Comparison in 2023: https://www.bytebase.com/blog/postgres-vs-mysql/
+
 ## Work
 
 - Interview the interviewer: https://github.com/readme/guides/technical-interviews
