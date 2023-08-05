@@ -10,7 +10,8 @@
 
 ### Maverick
 
-- How not to do Agile: https://emaggiori.com/employed-in-tech-for-years-but-almost-never-worked/?utm_source=tldrnewsletter
+- How not to do Agile: https://emaggiori.com/employed-in-tech-for-years-but-almost-never-worked/
+- If agile isn’t dead, why is it still not working?: https://leaddev.com/process/if-agile-isnt-dead-why-it-still-not-working
 - Why I Will Never Use Alpine Linux Ever Again: https://martinheinz.dev/blog/92
 
 ### Programming
