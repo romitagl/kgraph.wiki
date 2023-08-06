@@ -41,6 +41,11 @@ sudo systemctl status docker
 
 # Tools
 
+## Network
+
+- IPv4 Subnetting:
+![F2lb2iDXMAAV1Ug copy](https://github.com/romitagl/kgraph/assets/7878798/3040ad63-69b5-4fac-875f-38680ebdd5a2)
+
 ## HTTP
 
 - Server Responses Cheat Sheet:
