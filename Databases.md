@@ -1,6 +1,10 @@
-# Postgresql 
+# Databases
 
-## Debugging commands
+![Databases](https://github.com/romitagl/kgraph/assets/7878798/4138a4fc-354e-48be-9daa-ed2cc6184fcb)
+
+## Postgresql 
+
+### Debugging commands
 
 ```bash
 # login using the postgres user
@@ -49,13 +53,13 @@ pg_ctl stop
 pg_ctl start
 ```
 
-# MySQL
+## MySQL
 
-## Take dump
+### Take dump
 
 - Take a dump of `dbname` connecting to `hostname`: `mysqldump -h hostname -P 3306 --hex-blob --single-transaction -u root dbname > /path-to-dump-$(date +"%Y-%m-%d").sql`
 
-## Errors management
+### Errors management
 
 - Access denied for user 'root' (using password: NO)
 
