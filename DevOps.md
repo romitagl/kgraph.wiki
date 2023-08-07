@@ -43,6 +43,7 @@ sudo systemctl status docker
 
 ## Network
 
+- Best practices for segmentation of the corporate network: [Network-segmentation-cheat-sheet](https://github.com/sergiomarotco/Network-segmentation-cheat-sheet)
 - IPv4 Subnetting:
 ![F2lb2iDXMAAV1Ug copy](https://github.com/romitagl/kgraph/assets/7878798/3040ad63-69b5-4fac-875f-38680ebdd5a2)
 
