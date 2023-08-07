@@ -106,6 +106,12 @@
 * Data and AI Fundamentals: https://www.edx.org/course/data-and-ai-fundamentals
 * AI Products Design: [Catalog of requirements for AI products](https://github.com/ttzt/catalog_of_requirements_for_ai_products)
 
+### Generative AI
+
+* Encoder-Decoder Architecture: https://www.cloudskillsboost.google/course_templates/543
+* Transformer Models and BERT Model: https://www.cloudskillsboost.google/course_templates/538
+* Create Image Captioning Models: https://www.cloudskillsboost.google/course_templates/542
+
 ### MLOps
 
 * Model management, deployment, lineage, and monitoring with Azure Machine Learning: https://docs.microsoft.com/en-gb/azure/machine-learning/concept-model-management-and-deployment
