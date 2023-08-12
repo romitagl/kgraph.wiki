@@ -14,6 +14,10 @@ Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when
     The first 90 percent of the code accounts for the first 90 percent of the development time. The remaining 10 percent of the code accounts for the other 90 percent of the development time.
     — Tom Cargill, Bell Labs
 
+Pareto principle:
+
+> 80% of a piece of software can be written in 20% of the total allocated time. Conversely, the hardest 20% of the code takes 80% of the time. 
+
 ## Life
 
 - True happiness comes from the zest of creating new things. - Antoinde De Saint-Exupery
