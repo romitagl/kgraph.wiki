@@ -1,5 +1,20 @@
 # BASH
 
+## Shebang
+
+`#!/bin/bash`
+
+When a text file with a [shebang](https://en.m.wikipedia.org/wiki/Shebang_(Unix)) is used as if it is an executable in a [Unix-like](https://en.m.wikipedia.org/wiki/Unix-like) operating system, the [program loader](https://en.m.wikipedia.org/wiki/Loader_(computing)) mechanism parses the rest of the file's initial line as an [interpreter directive](https://en.m.wikipedia.org/wiki/Interpreter_directive).
+
+### Examples
+
+Some typical shebang lines:
+
+- `#!/bin/sh` – Execute the file using the [Bourne shell](https://en.m.wikipedia.org/wiki/Bourne_shell), or a compatible shell, assumed to be in the /bin directory
+- `#!/bin/bash` – Execute the file using the [Bash shell](https://en.m.wikipedia.org/wiki/Bash_shell)
+- `#!/usr/bin/env python3` – Execute with a [Python](https://en.m.wikipedia.org/wiki/Python_(programming_language)) interpreter, using the [env](https://en.m.wikipedia.org/wiki/Env) program search path to find it
+- `#!/bin/false` – Do nothing, but return a non-zero [exit status](https://en.m.wikipedia.org/wiki/Exit_status), indicating failure. Used to prevent stand-alone execution of a script file intended for execution in a specific context, such as by the . command from sh/bash, source from csh/tcsh, or as a .profile, .cshrc, or .login file.
+
 ## Keyboard Shortcuts
 
 - **CTRL-a** Goes to the beginning of the line
