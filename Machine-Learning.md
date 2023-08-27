@@ -66,6 +66,7 @@
 ### Code Generation
 
 - [CodeGen](https://github.com/salesforce/CodeGen): CodeGen is an open-source model for program synthesis. Trained on TPU-v4. Competitive with OpenAI Codex.
+- [Code Llama](https://github.com/facebookresearch/codellama): Code Llama is a family of large language models for code based on [Llama 2](https://github.com/facebookresearch/llama) providing state-of-the-art performance among open models, infilling capabilities, support for large input contexts, and zero-shot instruction following ability for programming tasks.
 
 ### Transformers
 
