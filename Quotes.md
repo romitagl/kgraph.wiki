@@ -8,6 +8,12 @@
 - We learn nothing from being right. - Elizabeth Bibesco
 - There is nothing more uncommon than common sense. – Frank Lloyd Wright
 
+Keep it simple. 
+> Steve Jobs has a good quote on this:
+‘Simple can be harder than complex. You have to work hard to get your thinking clean, to make it simple. But it’s worth it in the end because once you get there, you can move mountains.’
+
+Simplicity is hard and requires being ruthless, but it allows so much scale.”
+
 Remember the [90-90 rule](https://en.wikipedia.org/wiki/Ninety-ninety_rule) when doing SW estimates:
 
 > In computer programming and software engineering, the ninety-ninety rule is a humorous aphorism that states:
