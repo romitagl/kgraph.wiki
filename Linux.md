@@ -36,7 +36,8 @@
   rsync -a --delete $EMPTYDIR/ dir_to_be_emptied/
   ```
 - replace symbolic links with a deep copy of the file: `find ./ -type l -exec sh -c 'cp --remove-destination $(readlink "{}") "{}"' \;`
-- syncs your files [to cloud storage](https://rclone.org/): `rclone` 
+- syncs your files [to cloud storage](https://rclone.org/): `rclone`
+- copy a large folder: `rclone copy  --transfers 15 --checkers 15 --drive-chunk-size=16384 --fast-list --size-only --progress --buffer-size 500M --multi-thread-streams=20 --stats-one-line source destination`
 
 ### SSH
 
