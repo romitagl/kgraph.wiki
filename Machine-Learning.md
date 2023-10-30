@@ -73,7 +73,12 @@
 - [Transformers-Tutorials](https://github.com/NielsRogge/Transformers-Tutorials): Demos made with the [Transformers library](https://github.com/huggingface/transformers) by 🤗 HuggingFace
 - [FastEdit](https://github.com/hiyouga/FastEdit): inject fresh and customized knowledge into large language models efficiently
 
-## Vector Databases
+### LLM Frameworks
+
+- [LangChain](https://github.com/langchain-ai/langchain) is a framework for developing applications powered by language models: https://python.langchain.com/docs/get_started/introduction
+  - Retrieval-augmented generation (RAG): https://python.langchain.com/docs/use_cases/question_answering/
+
+### Vector Databases
 
 - [Milvus](https://milvus.io): Milvus is an open-source vector database built to power embedding similarity search and AI applications.
 
