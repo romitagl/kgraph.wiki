@@ -105,6 +105,7 @@
 * PyTorch and Deep Learning for Decision Makers: https://training.linuxfoundation.org/training/pytorch-and-deep-learning-for-decision-makers-lfs116x
 * Data and AI Fundamentals: https://www.edx.org/course/data-and-ai-fundamentals
 * AI Products Design: [Catalog of requirements for AI products](https://github.com/ttzt/catalog_of_requirements_for_ai_products)
+* Practical Deep Learning - A free course designed for people with some coding experience, who want to learn how to apply deep learning and machine learning to practical problems: https://course.fast.ai
 
 ### Generative AI
 
