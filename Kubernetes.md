@@ -15,7 +15,7 @@
 
 - check the resources section within the pod’s spec.containers: `kubectl explain pod.spec.containers.resources`
 - update resources of a container in a deployment: `kubectl set resources deployment/nginx-deployment -c=nginx --limits=cpu=200m,memory=512Mi`
-
+- delete a stuck CRD: `kubectl patch crd/crd-name -p '{"metadata":{"finalizers":[]}}' --type=merge`
 - force deletion of a stuck namespace (in this case `developer`):
 
 ```bash
