@@ -23,6 +23,8 @@
 
 ### API 
 
+* API protocols in 2023: https://blog.postman.com/api-protocols-in-2023
+![01_API_protocols](https://github.com/romitagl/kgraph/assets/7878798/a2ec9808-6919-4977-9401-799e22453fef)
 * API Best Practices: https://docs.microsoft.com/en-us/azure/architecture/best-practices/api-design
 * [HTTP response status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status): HTTP response status codes indicate whether a specific request has been successfully completed. Responses are grouped in five classes
 * [FastAPI](https://github.com/tiangolo/fastapi): FastAPI is a modern, fast (high-performance), web framework for building APIs
