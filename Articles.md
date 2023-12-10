@@ -23,6 +23,7 @@
 
 - [Rotating DevOps role improves engineering service quality](https://www.microsoft.com/en-us/insidetrack/rotating-devops-role-improves-engineering-service-quality): Microsoft added the role of Directly Responsible Individual (DRI). With a focus on incident management, service availability, and service health.
 - How to Build an On-Call Culture in a Data Engineering Team: https://towardsdatascience.com/how-to-build-an-on-call-culture-in-a-data-engineering-team-7856fac0c99
+- Platform Engineering maturity model: https://www.cncf.io/blog/2023/11/20/announcing-the-platform-engineering-maturity-model/
 
 ### MLOps
 
