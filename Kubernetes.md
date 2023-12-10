@@ -84,14 +84,16 @@ More info on the Linux capabilities at: <https://github.com/torvalds/linux/blob/
 
 - list all images in the target namespace: `kubectl get pods -n namespace -o=jsonpath='{range .items[*]}{"\n"}{range .spec.containers[*]}{.image}{end}{end}' | sort`
 
-## Dashboard
+## UI
 
-- login to localhost:12345: `kubectl port-forward svc/kubernetes-dashboard  -n kubernetes-dashboard 12345:80`
+- Dashboard: login to localhost:12345: `kubectl port-forward svc/kubernetes-dashboard  -n kubernetes-dashboard 12345:80`
   - to get the auth token:
    1. list the service accounts: `kubectl get serviceaccounts`
    2. get the target service account and check the secret name: ` kubectl get serviceaccounts user -o yaml`
    3. get the secret: `kubectl get secrets gian-token-ghh4l -o yaml`
    4. decode the token section: `echo -n token | base64 -d`
+
+- Headlamp is an easy-to-use and extensible Kubernetes web UI: https://headlamp.dev/
 
 ## Helm
 
