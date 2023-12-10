@@ -63,6 +63,10 @@
 
 - [Web LLM](https://github.com/mlc-ai/web-llm): WebLLM is a modular, customizable javascript package that directly brings language model chats directly onto web browsers with hardware acceleration. Everything runs inside the browser with no server support and accelerated with WebGPU. 
 
+### Run locally
+
+- [https://ollama.ai](https://github.com/jmorganca/ollama): Ollama makes it easy to host large language models locally. 
+
 ### Code Generation
 
 - [CodeGen](https://github.com/salesforce/CodeGen): CodeGen is an open-source model for program synthesis. Trained on TPU-v4. Competitive with OpenAI Codex.
