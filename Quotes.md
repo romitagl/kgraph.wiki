@@ -7,6 +7,7 @@
 - Measure twice, cut once. - John Florio
 - We learn nothing from being right. - Elizabeth Bibesco
 - There is nothing more uncommon than common sense. – Frank Lloyd Wright
+- A little copying is better than a little dependency. - [Go Proverbs from @rob_pike](https://dev.to/chenge/go-proverbs-from-robpike-34gl)
 
 Keep it simple. 
 > Steve Jobs has a good quote on this:
