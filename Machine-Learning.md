@@ -65,7 +65,8 @@
 
 ### Run locally
 
-- [https://ollama.ai](https://github.com/jmorganca/ollama): Ollama makes it easy to host large language models locally. 
+- [https://ollama.ai](https://github.com/jmorganca/ollama): Ollama makes it easy to host large language models locally.
+- [gpt4all](https://github.com/nomic-ai/gpt4all): A free-to-use, locally running, privacy-aware chatbot. No GPU or internet required: https://gpt4all.io
 
 ### Code Generation
 
