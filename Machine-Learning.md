@@ -88,6 +88,10 @@
 
 - https://github.blog/2023-10-30-the-architecture-of-todays-llm-applications/
 
+### LLM Models
+
+- Ferret - Refer and Ground Anything: https://github.com/apple/ml-ferret
+
 ### Vector Databases
 
 - [Milvus](https://milvus.io): Milvus is an open-source vector database built to power embedding similarity search and AI applications.
