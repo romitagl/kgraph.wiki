@@ -5,6 +5,7 @@
 ## Datasets
 
 - [Cleanlab](https://cleanlab.ai/): Automatically find and fix errors in your ML datasets.
+- [Label Studio](https://labelstud.io): Label Studio is a multi-type data labeling and annotation tool with standardized output format.
 
 ## Libraries
 
