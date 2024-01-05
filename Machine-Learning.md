@@ -84,6 +84,10 @@
 - [LangChain](https://github.com/langchain-ai/langchain) is a framework for developing applications powered by language models: https://python.langchain.com/docs/get_started/introduction
   - Retrieval-augmented generation (RAG): https://python.langchain.com/docs/use_cases/question_answering/
 
+### LLM Architectures
+
+- https://github.blog/2023-10-30-the-architecture-of-todays-llm-applications/
+
 ### Vector Databases
 
 - [Milvus](https://milvus.io): Milvus is an open-source vector database built to power embedding similarity search and AI applications.
