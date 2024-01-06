@@ -216,6 +216,22 @@ status: {}
 
 ## Resource Reservation
 
+### Pods
+
+#### DRA
+
+[Dynamic Resource Allocation](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/) is an API for requesting and sharing resources between pods and containers inside a pod. Kubernetes v1.29 includes cluster-level API support for dynamic resource allocation, but it [needs to be enabled](https://kubernetes.io/docs/concepts/scheduling-eviction/dynamic-resource-allocation/#enabling-dynamic-resource-allocation) explicitly.
+
+The fundamental components of DRA are:
+- **ResourceClass**: Identifies the resource driver handling a particular kind of resource.
+- **ResourceClaim**: Specifies a particular resource instance needed by a workload.
+- **ResourceClaimTemplate**: Defines the specs for creating ResourceClaims.
+- **PodSchedulingContext**: Facilitates coordination in pod scheduling.
+
+DRA with NVIDIA GPUs: https://github.com/NVIDIA/k8s-dra-driver
+
+### System
+
 Kubernetes offers two variables that can be configured as part of kubelet configuration file:
 - systemReserved
 - kubeReserved
@@ -344,7 +360,6 @@ This allows Kubernetes nodes to be backed by Virtual Kubelet [providers](https:/
 ### AKS
 
 - Quick troubleshooting for your Azure Kubernetes Service (AKS) cluster: https://github.com/Azure/aks-periscope
-
 
 ## Additional Resources
 
