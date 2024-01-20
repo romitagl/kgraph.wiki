@@ -17,6 +17,7 @@
 ## Frameworks
 
 - [Ludwig](https://github.com/ludwig-ai/ludwig): Ludwig is a [declarative machine learning framework](https://ludwig-ai.github.io/ludwig-docs/latest/user_guide/what_is_ludwig/#why-declarative-machine-learning-systems) that makes it easy to define machine learning pipelines using a simple and flexible data-driven configuration system.
+- [Candle](https://github.com/huggingface/candle): Candle is a minimalist ML framework for Rust with a focus on performance (including GPU support) and ease of use.
 
 ### Distributed training
 
