@@ -59,6 +59,17 @@ sudo systemctl status docker
 - [Grafana k6](https://k6.io/open-source/): A modern load testing tool built for developer happiness
 - [Gatling](https://gatling.io): Modern Load Testing as Code. GitHub: https://github.com/gatling/gatling
 
+## Storage
+
+- IOP/s = Input or Output operations per second
+- Throughput = How many MB/s can you read/write continuously
+
+*What About Block and File Sizes?*
+
+The goal when benchmarking is really to see if the storage system has been optimized to suit your intended use case. For example a system optimized for Writing/Reading lots of small files (i.e. documents, logs) will benefit from a smaller block size but Writing/Reading large files (i.e. videos, large backups) benefit from a larger block size. Another example would be a database server which may have a large database but due to the way the transactions are committed it may be better to have a smaller block size.
+
+`fio --randrepeat=1 --ioengine=libaio --direct=1 --name=test --filename=test --bs=4k --size=4G --readwrite=readwrite --ramp_time=4`
+
 ## Linux Performance Observability Tools
 
 ![perf](https://user-images.githubusercontent.com/7878798/200167500-44b51432-fc6e-4e95-b43a-c74d36f73748.jpeg)
