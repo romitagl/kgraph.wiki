@@ -57,6 +57,7 @@ Official Doc: <https://kubernetes.io/docs/tasks/debug-application-cluster/>
 ### Pods
 
 - debugging pods: <https://kubernetes.io/docs/tasks/debug-application-cluster/debug-application/#debugging-pods>
+- `kubectl debug pod/myapp-pod -it --copy-to=myapp-debug --container=myapp-container --image=busybox`: this command creates a copy of myapp-pod, replacing myapp-container with a busybox image for debugging purposes.
 - ephemeral containers: <https://kubernetes.io/docs/tasks/debug-application-cluster/debug-running-pod/#ephemeral-container>
 - configure process namespace sharing for a pod: <https://kubernetes.io/docs/tasks/configure-pod-container/share-process-namespace>
 
