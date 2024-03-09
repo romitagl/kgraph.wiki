@@ -67,6 +67,7 @@ Official Doc: <https://kubernetes.io/docs/tasks/debug-application-cluster/>
  > - kubectl debug automatically generates the name of the new Pod based on the name of the Node.
  > - The container runs in the host IPC, Network, and PID namespaces.
  > - The root filesystem of the Node will be mounted at /host.
+- autoscaling: [Karpenter](https://karpenter.sh) automatically launches just the right compute resources to handle your cluster's applications.
 
 ### Containers
 
