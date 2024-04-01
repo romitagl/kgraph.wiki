@@ -115,3 +115,7 @@
 ## Projects
 
 - Self-hosted AI coding assistant: https://github.com/TabbyML/tabby
+
+## Tools
+
+- Domain-Specific Computer Vision Applications - Large Vision Models (LVMs): https://landing.ai
