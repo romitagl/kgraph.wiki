@@ -119,3 +119,4 @@
 ## Tools
 
 - Domain-Specific Computer Vision Applications - Large Vision Models (LVMs): https://landing.ai
+- OpenUI lets you describe UI using your imagination, then see it rendered live. You can ask for changes and convert HTML to React, Svelte, Web Components: https://github.com/wandb/openui
