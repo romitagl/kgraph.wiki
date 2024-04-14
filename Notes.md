@@ -118,6 +118,7 @@
 ### MLOps
 
 * Machine Learning Operations: https://ml-ops.org
+* LF AI & Data Foundation Interactive Landscape: https://landscape.lfai.foundation
 * Model management, deployment, lineage, and monitoring with Azure Machine Learning: https://docs.microsoft.com/en-gb/azure/machine-learning/concept-model-management-and-deployment
 * MLOps: [Awesome MLOps](https://github.com/visenger/awesome-mlops)
 * Operationalizing Machine Learning: An Interview Study: https://arxiv.org/pdf/2209.09125.pdf
