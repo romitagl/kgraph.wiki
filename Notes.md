@@ -117,9 +117,11 @@
 
 ### MLOps
 
+* Machine Learning Operations: https://ml-ops.org
 * Model management, deployment, lineage, and monitoring with Azure Machine Learning: https://docs.microsoft.com/en-gb/azure/machine-learning/concept-model-management-and-deployment
 * MLOps: [Awesome MLOps](https://github.com/visenger/awesome-mlops)
 * Operationalizing Machine Learning: An Interview Study: https://arxiv.org/pdf/2209.09125.pdf
+* Machine Learning Operations (MLOps): Overview, Definition, and Architecture: https://arxiv.org/ftp/arxiv/papers/2205/2205.02302.pdf
 
 ## Programming
 
