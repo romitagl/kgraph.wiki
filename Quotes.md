@@ -8,6 +8,10 @@
 - We learn nothing from being right. - Elizabeth Bibesco
 - There is nothing more uncommon than common sense. – Frank Lloyd Wright
 - A little copying is better than a little dependency. - [Go Proverbs from @rob_pike](https://dev.to/chenge/go-proverbs-from-robpike-34gl)
+- Done Is Better Than Perfect.
+- By failing to prepare; you are preparing to fail.
+- Have patience; all things are difficult before they become easy.
+
 
 Keep it simple. 
 > Steve Jobs has a good quote on this:
@@ -37,6 +41,14 @@ Pareto principle:
 
 - The _hedonic treadmill_, also known as hedonic adaptation, is the observed tendency of humans to quickly return to a relatively stable level of happiness despite major positive or negative events or life changes.
 According to this theory, as a person makes more money, expectations and desires rise in tandem, which results in no permanent gain in happiness.
+
+- Striving for success without hard work is like trying to harvest where you haven't planted.
+
+- What comes easy won't last, what lasts won't come easy.
+
+- Winners focus on winning, losers focus on winners.
+
+- Don't get burned twice by the same flame.
 
 ## Tech
 
