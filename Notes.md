@@ -176,3 +176,4 @@
 * A better way to read academic papers: https://www.explainpaper.com/
 * Online Image generator: https://imagine.meta.com
 * Coding assistant (Copilot alternative): https://codeium.com
+* Perplexity AI is an AI-powered search engine that provides direct, up-to-date answers to user queries. It searches the web in real-time. https://www.perplexity.ai
