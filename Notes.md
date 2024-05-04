@@ -172,6 +172,7 @@
 * The Open Source Airtable alternative - Powered by Vue.js: https://github.com/nocodb/nocodb
 * Free app to remove unnecessary files from your computer: https://github.com/qarmin/czkawka
 * Database Schema migration: https://flywaydb.org/
+* Puter is an advanced, open-source internet operating system. Can run in the browser: https://github.com/HeyPuter/puter
 * No Code Automator - Browser based: https://axiom.ai/
 * A better way to read academic papers: https://www.explainpaper.com/
 * Online Image generator: https://imagine.meta.com
