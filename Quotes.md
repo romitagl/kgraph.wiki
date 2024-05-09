@@ -72,3 +72,6 @@ According to this theory, as a person makes more money, expectations and desires
 ## Resources
 
 - Visualisations of quotes, ideas and wisdom https://www.golimitless.xyz, https://twitter.com/GoLimitless
+
+![Eisenhower matrix](https://github.com/romitagl/kgraph/assets/7878798/ab4d5dea-f5dc-4dc6-ba53-160fdde10397)
+
