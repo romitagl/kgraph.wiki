@@ -50,7 +50,7 @@ According to this theory, as a person makes more money, expectations and desires
 
 - Don't get burned twice by the same flame.
 
-## Tech
+## Work
 
 - A bad system will beat a good person every time. - W. Edwards Deming
 
@@ -62,6 +62,8 @@ According to this theory, as a person makes more money, expectations and desires
   3. Simplify and optimize. This should come after step two. common mistake is to simplify and optimize a part or a process that should not exist.
   4. Accelerate cycle time. Every process can be speeded up. But only do this after you have followed the first three steps. In the Tesla factory, I mistakenly spent a lot of time accelerating processes that I later realized should have been deleted. 
   5. Automate. That comes last. The big mistake in Nevada and at Fremont was that I began by trying to automate every step. We should have waited until all the requirements had been questioned, parts and processes deleted, and the bugs were shaken out.
+
+- [The Peter principle](https://en.m.wikipedia.org/wiki/Peter_principle) is a concept in management developed by [Laurence J. Peter](https://en.m.wikipedia.org/wiki/Laurence_J._Peter) which observes that people in a hierarchy tend to rise to "a level of respective incompetence": employees are promoted based on their success in previous jobs until they reach a level at which they are no longer competent, as skills in one job do not necessarily translate to another.
 
 - Tech Lead
 
