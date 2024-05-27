@@ -11,7 +11,7 @@
 - Done Is Better Than Perfect.
 - By failing to prepare; you are preparing to fail.
 - Have patience; all things are difficult before they become easy.
-
+- Rare things become common at scale
 
 Keep it simple. 
 > Steve Jobs has a good quote on this:
