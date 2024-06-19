@@ -50,6 +50,8 @@ According to this theory, as a person makes more money, expectations and desires
 
 - Don't get burned twice by the same flame.
 
+- The world is full of obvious things which nobody by any chance observes - Sherlock Holmes
+
 ## Work
 
 - A bad system will beat a good person every time. - W. Edwards Deming
