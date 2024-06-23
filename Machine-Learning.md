@@ -78,6 +78,7 @@
 - [CodeGen](https://github.com/salesforce/CodeGen): CodeGen is an open-source model for program synthesis. Trained on TPU-v4. Competitive with OpenAI Codex.
 - [Code Llama](https://github.com/facebookresearch/codellama): Code Llama is a family of large language models for code based on [Llama 2](https://github.com/facebookresearch/llama) providing state-of-the-art performance among open models, infilling capabilities, support for large input contexts, and zero-shot instruction following ability for programming tasks.
 - [Stable Code 3B](https://stability.ai/news/stable-code-2024-llm-code-completion-release): Stable Code 3B is a 3 billion parameter Large Language Model (LLM), at a level on par with models such as CodeLLaMA 7b that are 2.5x larger. Operates offline even without a GPU on common laptops such as a MacBook Air.
+- [OpenDevin](https://github.com/OpenDevin/OpenDevin):  a platform for autonomous software engineers, powered by AI and LLMs. OpenDevin agents collaborate with human developers to write code, fix bugs, and ship features.
 
 ### Transformers
 
