@@ -50,6 +50,7 @@
   #the 9000 of your computer is now connected to the 8088 port of the targetservername through 192.168.14.72
   #so that you can see the content of targetservername:8088 by entering localhost:9000 from your browser.
   ```
+- Tunnel all your traffic over Websocket or HTTP2 - Bypass firewalls/DPI: https://github.com/erebe/wstunnel
 - Multiple jumphost config `~/.ssh/ssh_config`:
 
 ```text
