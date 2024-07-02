@@ -50,7 +50,10 @@ According to this theory, as a person makes more money, expectations and desires
 
 - Don't get burned twice by the same flame.
 
-- The world is full of obvious things which nobody by any chance observes - Sherlock Holmes
+- The world is full of obvious things which nobody by any chance observes. - Sherlock Holmes
+
+- Beauty perishes in life, but is immortal in art. - Leonardo da Vinci
+
 
 ## Work
 
