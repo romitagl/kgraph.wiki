@@ -4,6 +4,10 @@
   - https://docs.docker.com/develop/develop-images/dockerfile_best-practices/
   - https://docs.microsoft.com/en-us/visualstudio/docker/tutorials/image-building-best-practices
   - https://github.com/sidpalas/devops-directive-docker-course/tree/main/06-building-container-images
+- Republish images (also in Kubernetes): https://github.com/containers/skopeo
+  > skopeo is a command line utility that performs various operations on container images and image repositories,
+  > does not require the user to be running as root to do most of its operations,
+  > does not require a daemon to be running to perform its operations.
 
 ## Commands
 
