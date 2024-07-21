@@ -124,3 +124,7 @@ When that works, go into the new directory and retrieve the rest of the clone:
 Now, do a regular pull:
 
 `git pull --all`
+
+# Markdown
+
+- GitHub formatting: https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting
