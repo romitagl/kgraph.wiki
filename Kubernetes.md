@@ -97,6 +97,10 @@ More info on the Linux capabilities at: <https://github.com/torvalds/linux/blob/
 
 - Headlamp is an easy-to-use and extensible Kubernetes web UI: https://headlamp.dev/
 
+## Werf
+
+- CLI tool to implement full-cycle CI/CD to Kubernetes: https://werf.io
+
 ## Helm
 
 - enable autocompletion in Linux (bash): `helm completion bash > /etc/bash_completion.d/helm`
