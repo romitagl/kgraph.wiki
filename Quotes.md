@@ -86,3 +86,5 @@ According to this theory, as a person makes more money, expectations and desires
 
 ![Eisenhower matrix](https://github.com/romitagl/kgraph/assets/7878798/ab4d5dea-f5dc-4dc6-ba53-160fdde10397)
 
+![Ikigai](https://github.com/user-attachments/assets/6c0548f0-363f-4ee7-8861-5a564661f0ea)
+
