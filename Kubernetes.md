@@ -362,6 +362,7 @@ This allows Kubernetes nodes to be backed by Virtual Kubelet [providers](https:/
 ## Troubleshooting
 
 - node-problem-detector: https://github.com/kubernetes/node-problem-detector
+- Descheduler for Kubernetes. Descheduler, based on its policy, finds pods that can be moved and evicts them: https://github.com/kubernetes-sigs/descheduler
 
 ### AKS
 
