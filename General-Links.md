@@ -1,3 +1,9 @@
+# Business
+
+## VC
+
+- Ireland: https://www.deltapartners.com
+
 # Food
 
 ## Sweets
