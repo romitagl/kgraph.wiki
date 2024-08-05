@@ -373,6 +373,9 @@ This allows Kubernetes nodes to be backed by Virtual Kubelet [providers](https:/
 - SDK for rapidly building and publishing Kubernetes APIs in Go: https://kubebuilder.io/
 - collection of tools to discover, validate and evaluate your kubernetes storage options: https://kubestr.io/
 - open source toolkit to manage Kubernetes Operators, in an effective, automated, and scalable way: https://github.com/operator-framework
+- Kubernetes WithOut Kubelet - Simulates thousands of Nodes and Clusters: https://github.com/kubernetes-sigs/kwok
+- The simulator for the Kubernetes scheduler: https://github.com/kubernetes-sigs/kube-scheduler-simulator
+- JobSet, a k8s native API for distributed ML training and HPC workloads: https://github.com/kubernetes-sigs/jobset
 
 ### Articles
 
