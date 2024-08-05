@@ -6,6 +6,6 @@
 
 # Food
 
-## Sweets
+## Panettone
 
 - Italian Bakery: https://shop.loison.com/en/
