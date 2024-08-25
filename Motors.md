@@ -7,6 +7,12 @@
 
 - http://www.kgmotorsport.com
 
+# Bikes
+
+## Supermoto
+
+- https://www.ktm.com/en-ie/models/supermoto/2025-ktm-450-smr.html
+
 # Countries
 
 ## Japan
