@@ -114,6 +114,8 @@
 - Storage Performance Basics for Deep Learning: https://developer.nvidia.com/blog/storage-performance-basics-for-deep-learning/
 - Kubernetes GPU sharing with [MetaGPU](https://github.com/cnvrg/metagpu/tree/main). YouTube talk [Fractional GPU Allocations With MetaGPU Device Plugin](https://youtu.be/bG8ZSzucJXo).
 - NVIDIA GPU Sharing - Kubernetes: https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/gpu-sharing.html, YouTube talk: https://youtu.be/1QfShSQLsbs?si=C1Ic5JKmr-cfViv9
+- The Missing Guide to the H100 GPU Market: https://blog.lepton.ai/the-missing-guide-to-the-h100-gpu-market-91ebfed34516
+-  GPUd, an AI-native GPU management utility that reduces GPU cluster unavailability by 4x. Developed at Lepton AI by experts with experience at Meta, Alibaba, and Uber, GPUd automates monitoring, diagnostics, and issue identification for GPUs: https://github.com/leptonai/gpud
 
 ## Projects
 
