@@ -9,6 +9,10 @@
 - Dropbox Engineering Career Framework: https://dropbox.github.io/dbx-career-framework/overview.html?utm_source=techleaddigest&utm_medium&utm_campaign=1644
 - What Makes a Great Software Engineer?: https://www.microsoft.com/en-us/research/uploads/prod/2019/03/Paul-Li-MSR-Tech-Report.pdf
 
+### Engineering Manager
+
+- Duties: Shift from being a creator to an enabler, adapting to constant interruptions, addressing conflicts head-on, and focusing on long-term strategic planning.  As manager, you need to be highly available for your team and your leaders. Article: https://emdiary.substack.com/p/what-i-gave-up-to-become-an-em
+
 ### Maverick
 
 - How not to do Agile: https://emaggiori.com/employed-in-tech-for-years-but-almost-never-worked/
