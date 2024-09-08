@@ -109,13 +109,17 @@
 
 ## Infrastructure
 
-- [META’S AI PERFORMANCE PROFILING](https://pytorch.org/blog/performance-debugging-of-production-pytorch-models-at-meta): Performance tuning for PyTorch in production environments
 - The true cost of building a Data Science platform: https://f.hubspotusercontent40.net/hubfs/6816846/The%20True%20Cost%20of%20Building%20a%20Data%20Science%20Platform_April%202021.pdf
-- Storage Performance Basics for Deep Learning: https://developer.nvidia.com/blog/storage-performance-basics-for-deep-learning/
 - Kubernetes GPU sharing with [MetaGPU](https://github.com/cnvrg/metagpu/tree/main). YouTube talk [Fractional GPU Allocations With MetaGPU Device Plugin](https://youtu.be/bG8ZSzucJXo).
 - NVIDIA GPU Sharing - Kubernetes: https://docs.nvidia.com/datacenter/cloud-native/gpu-operator/latest/gpu-sharing.html, YouTube talk: https://youtu.be/1QfShSQLsbs?si=C1Ic5JKmr-cfViv9
 - The Missing Guide to the H100 GPU Market: https://blog.lepton.ai/the-missing-guide-to-the-h100-gpu-market-91ebfed34516
 -  GPUd, an AI-native GPU management utility that reduces GPU cluster unavailability by 4x. Developed at Lepton AI by experts with experience at Meta, Alibaba, and Uber, GPUd automates monitoring, diagnostics, and issue identification for GPUs: https://github.com/leptonai/gpud
+
+### Performance
+
+- PyTorch profiler: https://pytorch.org/blog/pytorch-profiler-1.9-released/#gpu-metric-on-timeline
+- [META’S AI PERFORMANCE PROFILING](https://pytorch.org/blog/performance-debugging-of-production-pytorch-models-at-meta): Performance tuning for PyTorch in production environments
+- Storage Performance Basics for Deep Learning: https://developer.nvidia.com/blog/storage-performance-basics-for-deep-learning/
 
 ## Projects
 
