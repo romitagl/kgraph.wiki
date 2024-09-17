@@ -126,6 +126,12 @@
 
 ## Programming
 
+### Competitions
+
+- Code golf is a type of recreational computer programming competition in which participants strive to achieve the shortest possible source code that solves a certain problem: https://en.wikipedia.org/wiki/Code_golf
+
+- The International Obfuscated C Code Contest: https://www.ioccc.org
+
 ### Git & Markdown
 
 * Mastering Markdown: https://guides.github.com/features/mastering-markdown/
