@@ -14,6 +14,7 @@
 - [Gradio](https://gradio.app): Gradio is an open-source Python library that is used to build machine learning and data science demos and web applications. Gradio is useful for demoing your machine learning models and deploying your models quickly with automatic shareable links.
 - [Composer](https://docs.mosaicml.com/en/v0.12.0/index.html): Composer is a library for training neural networks better, faster, and cheaper. Note: `num_workers`: usually set this to the number of CPU cores in your machine divided by the number of GPUs.
 - [DeepSpeed ](https://github.com/microsoft/DeepSpeed): DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
+- [FairScale](https://github.com/facebookresearch/fairscale): FairScale is a PyTorch extension library for high performance and large scale training.
 
 ## Frameworks
 
