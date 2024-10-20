@@ -12,6 +12,7 @@
 ### Engineering Manager
 
 - Duties: Shift from being a creator to an enabler, adapting to constant interruptions, addressing conflicts head-on, and focusing on long-term strategic planning.  As manager, you need to be highly available for your team and your leaders. Article: https://emdiary.substack.com/p/what-i-gave-up-to-become-an-em
+- So you want to be a manager - Part 5: Why it’s worth every step: https://www.thecaringtechie.com/p/so-you-want-to-be-a-manager-p5
 
 ### Maverick
 
