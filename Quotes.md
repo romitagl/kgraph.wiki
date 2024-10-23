@@ -12,6 +12,7 @@
 - By failing to prepare; you are preparing to fail.
 - Have patience; all things are difficult before they become easy.
 - Rare things become common at scale
+- Bending Spoons believes, as a principle, that they should seek out the most radically simple solution and approach and. When adding complexity, the person or team approaching should bring proof why this complexity is beneficial. Those who retain the simpler status should not have to defend this, unless there is evidence and data that adding more complexity truly helps.
 
 Keep it simple. 
 > Steve Jobs has a good quote on this:
