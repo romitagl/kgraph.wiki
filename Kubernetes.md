@@ -371,6 +371,7 @@ This allows Kubernetes nodes to be backed by Virtual Kubelet [providers](https:/
 
 ## Additional Resources
 
+- Kubernetes API Conventions: https://github.com/kubernetes/community/blob/master/contributors/devel/sig-architecture/api-conventions.md
 - SDK for rapidly building and publishing Kubernetes APIs in Go: https://kubebuilder.io/
 - collection of tools to discover, validate and evaluate your kubernetes storage options: https://kubestr.io/
 - open source toolkit to manage Kubernetes Operators, in an effective, automated, and scalable way: https://github.com/operator-framework
