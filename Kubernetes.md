@@ -382,6 +382,7 @@ This allows Kubernetes nodes to be backed by Virtual Kubelet [providers](https:/
 
 - Scaling Kubernetes to 7,500 Nodes: https://openai.com/blog/scaling-kubernetes-to-7500-nodes/
 - Kubernetes Failure Stories: https://k8s.af/
+- Why did we transition from Gatekeeper to Kyverno: https://medium.com/adevinta-tech-blog/why-did-we-transition-from-gatekeeper-to-kyverno-for-kubernetes-policy-management-42bc2c4523d0
 
 ### MutatingAdmissionWebhook
 
