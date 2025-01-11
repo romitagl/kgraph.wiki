@@ -14,6 +14,7 @@
 - Duties: Shift from being a creator to an enabler, adapting to constant interruptions, addressing conflicts head-on, and focusing on long-term strategic planning.  As manager, you need to be highly available for your team and your leaders. Article: https://emdiary.substack.com/p/what-i-gave-up-to-become-an-em
 - TECHNICAL LEADERSHIP Beyond Staff Engineer: https://blog.alexewerlof.com/p/beyond-staff-engineer
 - So you want to be a manager - Part 5: Why it’s worth every step: https://www.thecaringtechie.com/p/so-you-want-to-be-a-manager-p5
+- https://zaidesanton.substack.com/p/the-slow-death-of-the-hands-on-engineering
 
 ### Maverick
 
@@ -25,6 +26,10 @@
 
 - Faster hardware is a bad first solution to slow software: https://pythonspeed.com/articles/fixing-performance-with-hardware
 - The Bitter Truth: Python 3.11 vs Cython vs C++ Performance for Simulations: https://medium.com/agents-and-robots/the-bitter-truth-python-3-11-vs-cython-vs-c-performance-for-simulations-babc85cdfef5
+
+#### AI
+
+- Building an Internal Chatbot That Knows All Your Docs: https://medium.com/taranis-ag/building-an-internal-chatbot-that-knows-all-your-docs-a-step-by-step-guide-d910dfb26041
 
 ### DevOps
 
