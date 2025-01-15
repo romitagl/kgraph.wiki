@@ -132,6 +132,10 @@
 - Domain-Specific Computer Vision Applications - Large Vision Models (LVMs): https://landing.ai
 - OpenUI lets you describe UI using your imagination, then see it rendered live. You can ask for changes and convert HTML to React, Svelte, Web Components: https://github.com/wandb/openui
 
+## Reference
+
+- GPU Glossary - CUDA: https://modal.com/gpu-glossary/readme
+
 ## Venture Capital
 
 - https://aifund.ai: AI Fund is a venture studio for AI-based companies.
