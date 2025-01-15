@@ -18,6 +18,17 @@
 - https://tmukonline.com/4t-smr-450fi-es/
 - https://www.sherco.com/en/moto/500-sm-factory-2
 
+### Courses
+
+#### Italy
+
+- https://www.scuolamotociclismo.com/
+- https://www.perotcamp43.com
+- https://www.robyrolfo.it/scuola-rr44/#pit-bike
+- https://jteamracing.it/supermotard/
+- https://www.beracingacademy.com
+- https://adrenalinainpista.it/products/gira-in-minimoto-gp-12-pollici-110cc?variant=50903501046091
+
 # Countries
 
 ## Japan
