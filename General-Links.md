@@ -2,8 +2,13 @@
 
 ## VC
 
-- Ireland: https://www.deltapartners.com
+- Crowdcube EU: https://www.crowdcube.eu/explore/why-crowdcube
 - ANDREW NG: https://aifund.ai
+
+## Loans
+
+- Peer-to-peer lender: https://www.lendingclub.com
+- Peer-to-peer fundraising: https://www.fundingcircle.com/uk/
 
 # Food
 
