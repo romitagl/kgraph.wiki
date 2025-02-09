@@ -16,11 +16,16 @@
 ## Buy/Sell
 
 - https://www.houseofbikers.it
+- https://www.camerclub.it/mostra-scambio/
+- https://en.parcoesposizioninovegro.it
+- https://www.automotoretro.it
 
 ## Supermoto
 
 - https://tmukonline.com/4t-smr-450fi-es/
 - https://www.sherco.com/en/moto/500-sm-factory-2
+- https://www.fbmondial.com/en/smx-motard/
+- https://www.fantic.com/ii-en/moto/motard/37
 
 ### Courses
 
