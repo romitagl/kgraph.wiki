@@ -19,6 +19,7 @@
 - https://www.camerclub.it/mostra-scambio/
 - https://en.parcoesposizioninovegro.it
 - https://www.automotoretro.it
+- https://www.duetempibeitempi.it/event/moto-expo-piacenza-2025/
 
 ## Supermoto
 
