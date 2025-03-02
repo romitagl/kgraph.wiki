@@ -83,6 +83,12 @@ According to this theory, as a person makes more money, expectations and desires
 
 ![1689117748607](https://github.com/romitagl/kgraph/assets/7878798/7006673b-056e-4b81-ae49-bd87794dbeaf)
 
+## Motors
+
+- Adding power makes you faster on the straights. Subtracting weight makes you faster everywhere. - Colin Chapman
+- If everything seems under control, you’re just not going fast enough. – Mario Andretti
+- Straight roads are for fast cars, turns are for fast drivers. — Colin McRae
+
 ## Resources
 
 - Visualisations of quotes, ideas and wisdom https://www.golimitless.xyz, https://twitter.com/GoLimitless
