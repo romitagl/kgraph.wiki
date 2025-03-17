@@ -35,9 +35,9 @@
 - https://www.fbmondial.com/en/smx-motard/
 - https://www.fantic.com/ii-en/moto/motard/37
 
-### Courses
+## Courses
 
-#### Italy
+### Italy
 
 - https://www.scuolamotociclismo.com/
 - https://www.perotcamp43.com
@@ -46,10 +46,9 @@
 - https://www.beracingacademy.com
 - https://adrenalinainpista.it/products/gira-in-minimoto-gp-12-pollici-110cc?variant=50903501046091
 
+## Tracks
 
-### Tracks
-
-#### Italy
+### Italy
 
 - Dorno (Pavia): https://www.motocrossdorno.com
 - Ottobiano (Pavia): https://www.southmilanokarting.com
