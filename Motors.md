@@ -64,6 +64,7 @@
 - https://www.adventurepark.ie/calendar/
 - Cross - https://www.watergrasshillmotoxpark.com/
 - Cross - https://doonmotoparc.ie/the-track, https://dirtbikeireland.com/tracks/mx-tracks/doon-mx-parc/
+- Cross - Clonroche, Co. Wexford - https://www.facebook.com/Wexford-Off-Road-Motorcycle-Quad-Club-296957700362132/
 - Car/Bike - Naas, Co. Kildare - https://mondellopark.ie
 - Pit Bike/Kart - https://www.kiltorcan.com/pitbike-test-day
 - Pit Bike/Kart - https://athboykartingcentre.ie/
