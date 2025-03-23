@@ -51,13 +51,23 @@
 
 ### Italy
 
-- Dorno (Pavia): https://www.motocrossdorno.com
+- Cross - Dorno (Pavia): https://www.motocrossdorno.com
 - Ottobiano (Pavia): https://www.southmilanokarting.com
-- Castelletto di Branduzzo (Pavia): https://motodromo.it/
+- Car/Bike - Castelletto di Branduzzo (Pavia): https://motodromo.it/
 - Busca (Cuneo): https://kartplanet.it/
 - Gerbolina (Mantova): http://www.racingpark.it
-- Forli': http://www.gallianopark.com
-- Ferrara: https://xbikes20circuit.com
+- Pit Bike - Forli': http://www.gallianopark.com
+- Pit Bike/Kart - Ferrara: https://xbikes20circuit.com
 
+### Ireland
 
+- https://www.adventurepark.ie/calendar/
+- Cross - https://www.watergrasshillmotoxpark.com/
+- Cross - https://doonmotoparc.ie/the-track, https://dirtbikeireland.com/tracks/mx-tracks/doon-mx-parc/
+- Car/Bike - Naas, Co. Kildare - https://mondellopark.ie
+- Pit Bike/Kart - https://www.kiltorcan.com/pitbike-test-day
+- Pit Bike/Kart - https://athboykartingcentre.ie/
+- https://whiteriver.ie/
+- https://www.nuttscornercircuit.com/about.html
+- Bike - https://www.kirkistowntrackdays.co.uk/
 
