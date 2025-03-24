@@ -36,6 +36,10 @@
 - https://www.fbmondial.com/en/smx-motard/
 - https://www.fantic.com/ii-en/moto/motard/37
 
+## Clothing
+
+- RACING SUITS: https://viruspower.it/tute-racing/
+
 ## Courses
 
 ### Italy
