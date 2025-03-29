@@ -76,3 +76,46 @@
 - https://www.nuttscornercircuit.com/about.html
 - Bike - https://www.kirkistowntrackdays.co.uk/
 
+# Maintenance
+
+## Understanding SAE Engine Oil Classifications
+
+The Society of Automotive Engineers (SAE) has established a standardized classification system for engine oils that describes their viscosity characteristics under different temperature conditions.
+
+### Oil Grade Numbering System Explained
+
+An oil's SAE grade (such as 5W-30) tells you two important things:
+
+- **The number before the "W"** indicates the oil's cold-temperature performance. This "W" stands for Winter, and the number reflects how the oil flows during cold starts (tested at temperatures between -10°C and -35°C depending on the grade). The lower this number, the better the oil performs in cold conditions, allowing faster oil circulation throughout the engine during cold starts.
+
+- **The number after the "W"** represents the oil's viscosity at normal engine operating temperature (100°C). All oils become thinner as they heat up, but oils with higher second numbers maintain more of their thickness at high temperatures compared to oils with lower second numbers.
+
+### What Makes Multigrade Oils Special
+
+A multigrade oil, such as 10W-40, meets both cold-temperature requirements (the 10W part) and high-temperature operating requirements (the 40 part). This dual performance allows a single oil to provide adequate protection across a wide temperature range, from cold starts to full operating temperature.
+
+### Practical Advice for Choosing the Right Oil
+
+#### Cold Climate Considerations
+- **For very cold regions (-20°C and below)**: Choose oils with the lowest first number possible, such as 0W-20, 0W-30, or 5W-30. These provide superior cold-start protection when temperatures drop significantly.
+- **For moderately cold climates (-10°C to -20°C)**: 5W-30 or 10W-30 typically offer good cold-start protection while maintaining adequate operating viscosity.
+
+#### Hot Climate Considerations
+- **For very hot regions (consistently above 35°C)**: Consider oils with higher second numbers like 10W-40 or 5W-40, which resist thinning at high temperatures.
+- **For stop-and-go driving in hot weather**: A slightly higher second number (like 30 or 40) helps maintain oil pressure during extended idle periods when engines can overheat.
+
+#### Year-Round Recommendations
+- **For temperate climates with moderate seasonal changes**: 5W-30 and 10W-30 are excellent all-season choices for most passenger vehicles.
+- **For older engines with higher mileage**: Often benefit from slightly thicker oils (like 10W-40) that can better seal aging components and maintain oil pressure.
+
+#### Always Follow Manufacturer Specifications
+- **The vehicle manual takes precedence**: Always prioritize the manufacturer's recommended oil grade over general guidelines, as engines are designed for specific viscosity ranges.
+- **Modern engines often require specific synthetic oils**: Many newer vehicles require special low-viscosity synthetic oils (like 0W-20) for fuel efficiency, regardless of climate.
+
+### What Makes Multigrade Oils Special
+
+A multigrade oil, such as 10W-40, meets both cold-temperature requirements (the 10W part) and high-temperature operating requirements (the 40 part). This dual performance allows a single oil to provide adequate protection across a wide temperature range, from cold starts to full operating temperature.
+
+
+![SAE-Viscosity-1-1030x894](https://github.com/user-attachments/assets/7f8ddd7c-c9fb-4d5b-86d8-d741ef41f2ba)
+
