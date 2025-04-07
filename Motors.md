@@ -28,6 +28,7 @@
 - https://www.duetempibeitempi.it/event/moto-expo-piacenza-2025/
 - https://www.ruotedasogno.com/
 - https://www.motofoceracing.it
+- https://www.motoargento.com
 
 ## Supermoto
 
