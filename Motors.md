@@ -51,6 +51,7 @@
 - https://jteamracing.it/supermotard/
 - https://www.beracingacademy.com
 - https://adrenalinainpista.it/products/gira-in-minimoto-gp-12-pollici-110cc?variant=50903501046091
+- https://motart.it/flat-track/
 
 ## Tracks
 
