@@ -63,6 +63,7 @@
 - Gerbolina (Mantova): http://www.racingpark.it
 - Pit Bike - Forli': http://www.gallianopark.com
 - Pit Bike/Kart - Ferrara: https://xbikes20circuit.com
+- Cross/Flat Track - Boves (Cuneo): https://www.facebook.com/BisaltaMotorpark/, https://mcdrivers.wordpress.com
 
 ### Ireland
 
