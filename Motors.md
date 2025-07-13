@@ -1,3 +1,11 @@
+# Events
+
+Stay up to date with upcoming trade shows, rallies, and motorsport events.
+
+📅 **Google Calendar**: [View Full Calendar](https://calendar.google.com/calendar/u/0?cid=NzAzZDlkZGUxZTZjNTIxMjcxODYwNTEyYTA4N2JkOTU2MzljMzhhOGQ3MTkzZjhjMTA3NDNlM2ExMWU4N2E4ZUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
+
+---
+
 # Auctions
 
 - https://www.iconicauctioneers.com
