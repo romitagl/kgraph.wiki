@@ -2,7 +2,7 @@
 
 Stay up to date with upcoming trade shows, rallies, and motorsport events.
 
-📅 **Google Calendar**: [View Full Calendar](https://calendar.google.com/calendar/u/0?cid=NzAzZDlkZGUxZTZjNTIxMjcxODYwNTEyYTA4N2JkOTU2MzljMzhhOGQ3MTkzZjhjMTA3NDNlM2ExMWU4N2E4ZUBncm91cC5jYWxlbmRhci5nb29nbGUuY29t)
+📅 **Google Calendar**: [View Full Calendar](https://calendar.google.com/calendar/embed?src=703d9dde1e6c521271860512a087bd95639c38a8d7193f8c10743e3a11e87a8e%40group.calendar.google.com&ctz=Europe%2FRome)
 
 ---
 
