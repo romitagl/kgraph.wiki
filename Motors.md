@@ -69,6 +69,7 @@ Stay up to date with upcoming trade shows, rallies, and motorsport events.
 - Cross - Dorno (Pavia): https://www.motocrossdorno.com
 - Ottobiano (Pavia): https://www.southmilanokarting.com
 - Car/Bike - Castelletto di Branduzzo (Pavia): https://motodromo.it/
+- Car/Bike - Cervesina (Pavia): https://www.circuitotazionuvolari.it
 - Pit Bike/Kart - Bergamo: https://www.kartodromo.it
 - Busca (Cuneo): https://kartplanet.it/
 - Cross/Flat Track - Boves (Cuneo): https://www.facebook.com/BisaltaMotorpark/, https://mcdrivers.wordpress.com
