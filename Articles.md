@@ -15,6 +15,7 @@
 - TECHNICAL LEADERSHIP Beyond Staff Engineer: https://blog.alexewerlof.com/p/beyond-staff-engineer
 - So you want to be a manager - Part 5: Why it’s worth every step: https://www.thecaringtechie.com/p/so-you-want-to-be-a-manager-p5
 - https://zaidesanton.substack.com/p/the-slow-death-of-the-hands-on-engineering
+- https://medium.com/engineering-managers-journal/how-to-manage-yourself-as-an-engineering-manager-1a57939199aa
 
 ### Maverick
 
